@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 96,
+      "artistName": "Natacha Quentin & Marie De Monti",
+      "id": "1686401050",
+      "name": "100 % Bio - Einstein vu par un ado",
+      "releaseDate": "2023-05-25",
+      "kind": "audio-books",
+      "artistId": "1453251309",
+      "artistUrl": "https://books.apple.com/fr/author/natacha-quentin/id1453251309",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/de/5c/a9/de5ca9c1-bcd0-fb93-3a39-f0d72bce5b2e/9791036626623.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000044",
+          "name": "Jeunesse",
+          "url": "https://itunes.apple.com/fr/genre/id50000044"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/100-bio-einstein-vu-par-un-ado/id1686401050"
+    }
+  ]
+}

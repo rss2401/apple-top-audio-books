@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 87,
+      "artistName": "Michel Houellebecq",
+      "id": "1879478824",
+      "name": "Combat toujours perdant",
+      "releaseDate": "2026-03-04",
+      "kind": "audio-books",
+      "artistId": "79433706",
+      "artistUrl": "https://books.apple.com/fr/author/michel-houellebecq/id79433706",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/ad/54/c7ad5473-9efd-1f81-d4f9-9fdabd90e5fd/9782073165428.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/combat-toujours-perdant/id1879478824"
+    }
+  ]
+}

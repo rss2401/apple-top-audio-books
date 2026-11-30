@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 16,
+      "artistName": "Jean-Christophe Grangé",
+      "id": "1440761482",
+      "name": "La Terre des morts",
+      "releaseDate": "2018-09-12",
+      "kind": "audio-books",
+      "artistId": "269443337",
+      "artistUrl": "https://books.apple.com/fr/author/jean-christophe-grang%C3%A9/id269443337",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/04/4a/7d044ae3-bfa4-fcbb-28e7-64dae0b42066/9782367627250.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000051",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id50000051"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/la-terre-des-morts/id1440761482"
+    }
+  ]
+}

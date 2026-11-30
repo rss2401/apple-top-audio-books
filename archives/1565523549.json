@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 70,
+      "artistName": "François Reynaert",
+      "id": "1565523549",
+      "name": "Nos ancêtres les Gaulois et autres fadaises",
+      "releaseDate": "2021-05-26",
+      "kind": "audio-books",
+      "artistId": "397350352",
+      "artistUrl": "https://books.apple.com/fr/author/fran%C3%A7ois-reynaert/id397350352",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/01/d2/96/01d296d4-91fa-8985-7db7-bb2fc91e768c/9791035405618.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000049",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id50000049"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/nos-anc%C3%AAtres-les-gaulois-et-autres-fadaises/id1565523549"
+    }
+  ]
+}

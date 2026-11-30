@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 98,
+      "artistName": "Suzanne Collins & Die Tribute von Panem",
+      "id": "1514193895",
+      "name": "Die Tribute von Panem X. Das Lied von Vogel und Schlange",
+      "releaseDate": "2020-05-19",
+      "kind": "audio-books",
+      "artistId": "110188933",
+      "artistUrl": "https://books.apple.com/de/author/suzanne-collins/id110188933",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/98/99/cf/9899cf31-02df-b27f-776c-efed3c38b6b7/9783837367058.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000044",
+          "name": "Kinder und Jugend",
+          "url": "https://itunes.apple.com/de/genre/id50000044"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/die-tribute-von-panem-x-das-lied-von-vogel-und-schlange/id1514193895"
+    }
+  ]
+}

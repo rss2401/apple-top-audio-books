@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 49,
+      "artistName": "Arnaldur Indridason",
+      "id": "1578463661",
+      "name": "La Pierre du remords",
+      "releaseDate": "2021-08-11",
+      "kind": "audio-books",
+      "artistId": "1425245487",
+      "artistUrl": "https://books.apple.com/fr/author/arnaldur-indridason/id1425245487",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/e7/c6/b9e7c679-1e52-7231-f0ae-feaa1c67817c/9791035406769.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000051",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id50000051"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/la-pierre-du-remords/id1578463661"
+    }
+  ]
+}

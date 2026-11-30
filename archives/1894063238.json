@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 77,
+      "artistName": "Tobias Haberl",
+      "id": "1894063238",
+      "name": "Mut",
+      "releaseDate": "2026-11-16",
+      "kind": "audio-books",
+      "artistId": "423420160",
+      "artistUrl": "https://books.apple.com/de/author/tobias-haberl/id423420160",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/b3/30/a1b33035-20e2-0145-f8e4-1192589e4cc5/9783844557732.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "Sachbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/mut/id1894063238"
+    }
+  ]
+}

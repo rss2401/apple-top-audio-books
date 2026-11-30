@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "gb",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 92,
+      "artistName": "John Grisham",
+      "id": "1439870268",
+      "name": "The King of Torts",
+      "releaseDate": "2014-11-20",
+      "kind": "audio-books",
+      "artistId": "2023891",
+      "artistUrl": "https://books.apple.com/gb/author/john-grisham/id2023891",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3e/7f/a1/3e7fa15f-5961-2cc0-10ce-0f9734f310dd/9781473605879.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/gb/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/gb/audiobook/the-king-of-torts/id1439870268"
+    }
+  ]
+}

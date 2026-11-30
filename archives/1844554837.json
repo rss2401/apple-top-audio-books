@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 76,
+      "artistName": "Rina Kent, Florian Leumund & Gonzales Indigo",
+      "id": "1844554837",
+      "name": "God of Fury – Verhängnisvolle Liebe",
+      "releaseDate": "2025-10-08",
+      "kind": "audio-books",
+      "artistId": "1472501789",
+      "artistUrl": "https://books.apple.com/de/author/rina-kent/id1472501789",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9a/ce/1a/9ace1a4c-ced4-81d6-154b-321d0d08b451/4069828120082.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/god-of-fury-verh%C3%A4ngnisvolle-liebe/id1844554837"
+    }
+  ]
+}

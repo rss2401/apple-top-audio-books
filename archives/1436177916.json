@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 70,
+      "artistName": "Nicholas Sparks",
+      "id": "1436177916",
+      "name": "Kein Ort ohne dich",
+      "releaseDate": "2013-11-25",
+      "kind": "audio-books",
+      "artistId": "2087693",
+      "artistUrl": "https://books.apple.com/de/author/nicholas-sparks/id2087693",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/a7/77/a5a777eb-a4e5-2b1a-1c51-80e702d67158/9783837123920.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/kein-ort-ohne-dich/id1436177916"
+    }
+  ]
+}

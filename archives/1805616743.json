@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 29,
+      "artistName": "Émile Zola",
+      "id": "1805616743",
+      "name": "Germinal (Version Originale)",
+      "releaseDate": "2025-03-25",
+      "kind": "audio-books",
+      "artistId": "1425655182",
+      "artistUrl": "https://books.apple.com/fr/author/%C3%A9mile-zola/id1425655182",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/2e/c4/fc2ec45b-e6e4-3666-a051-816c96bb5ef1/9798347341207_3000.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/germinal-version-originale/id1805616743"
+    }
+  ]
+}

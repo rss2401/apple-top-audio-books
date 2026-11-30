@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 64,
+      "artistName": "Mord und Meer, Lea Jansen & Felicity Grist",
+      "id": "1860012851",
+      "name": "MORD UND MEER - Ostsee Erbe",
+      "releaseDate": "2026-02-01",
+      "kind": "audio-books",
+      "artistId": "1815205950",
+      "artistUrl": "https://books.apple.com/de/author/mord-und-meer/id1815205950",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/21/cc/65/21cc654d-443c-5702-1f50-a20897ee9f4b/9783982737775.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/mord-und-meer-ostsee-erbe/id1860012851"
+    }
+  ]
+}

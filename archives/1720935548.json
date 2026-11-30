@@ -6,7 +6,7 @@
       "country": "fr",
       "mediaType": "audio-books",
       "feed": "top-audio-books",
-      "rank": 36,
+      "rank": 35,
       "artistName": "Sarah Rivens",
       "id": "1720935548",
       "name": "Lakestone, tome 1",
@@ -30,11 +30,6 @@
           "genreId": "50000069",
           "name": "Romance",
           "url": "https://itunes.apple.com/fr/genre/id50000069"
-        },
-        {
-          "genreId": "50000051",
-          "name": "Policier et suspense",
-          "url": "https://itunes.apple.com/fr/genre/id50000051"
         }
       ],
       "url": "https://books.apple.com/fr/audiobook/lakestone-tome-1/id1720935548"

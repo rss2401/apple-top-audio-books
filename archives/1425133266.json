@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 71,
+      "artistName": "Diana Gabaldon",
+      "id": "1425133266",
+      "name": "Outlander – Ferne Ufer",
+      "releaseDate": "2016-10-27",
+      "kind": "audio-books",
+      "artistId": "2024268",
+      "artistUrl": "https://books.apple.com/de/author/diana-gabaldon/id2024268",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/14/20/89142010-5c7c-01d8-733f-b89eef8d913f/9783732415120.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/outlander-ferne-ufer/id1425133266"
+    }
+  ]
+}

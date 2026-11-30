@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 27,
+      "artistName": "Stephen King",
+      "id": "1555018895",
+      "name": "Si ça saigne",
+      "releaseDate": "2021-03-17",
+      "kind": "audio-books",
+      "artistId": "2024797",
+      "artistUrl": "https://books.apple.com/fr/author/stephen-king/id2024797",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/74/ee/cc74ee57-6170-d7e0-5f37-27fb1ce563b3/9791035405342.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/si-%C3%A7a-saigne/id1555018895"
+    }
+  ]
+}

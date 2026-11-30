@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 75,
+      "artistName": "Kevin Hearne",
+      "id": "1502630262",
+      "name": "Verhext (Die Chronik des Eisernen Druiden 2)",
+      "releaseDate": "2014-04-26",
+      "kind": "audio-books",
+      "artistId": "422541279",
+      "artistUrl": "https://books.apple.com/de/author/kevin-hearne/id422541279",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/17/95/42179555-dd9d-6415-254a-e6e89e1931b8/9783844909708.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000055",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id50000055"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/verhext-die-chronik-des-eisernen-druiden-2/id1502630262"
+    }
+  ]
+}

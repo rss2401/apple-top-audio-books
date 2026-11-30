@@ -6,7 +6,7 @@
       "country": "de",
       "mediaType": "audio-books",
       "feed": "top-audio-books",
-      "rank": 18,
+      "rank": 100,
       "artistName": "Martin Suter",
       "id": "6803196353",
       "name": "Ein und Alles",
@@ -14,7 +14,7 @@
       "kind": "audio-books",
       "artistId": "250076409",
       "artistUrl": "https://books.apple.com/de/author/martin-suter/id250076409",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/28/32/642832cd-e854-b60c-77ea-6262dff17dc2/9783257696769.jpg/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/07/57/1207576d-d2aa-0c7f-6151-6a2487ae0be6/9783257696769.jpg/100x100bb.png",
       "genres": [
         {
           "genreId": "50000040",

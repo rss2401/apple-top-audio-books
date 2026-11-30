@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 95,
+      "artistName": "Barbara Alderwood",
+      "id": "6808292978",
+      "name": "Portley - Tödliche Christmas Carols - Cornwall Cosy Crime, Folge 3",
+      "releaseDate": "2026-10-01",
+      "kind": "audio-books",
+      "artistId": "6790176846",
+      "artistUrl": "https://books.apple.com/de/author/barbara-alderwood/id6790176846",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/8d/5c/868d5c73-2cb4-66d8-349f-06af6e5053f4/cover.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/portley-t%C3%B6dliche-christmas-carols-cornwall-cosy-crime/id6808292978"
+    }
+  ]
+}

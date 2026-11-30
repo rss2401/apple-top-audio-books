@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 72,
+      "artistName": "Daniel Donskoy",
+      "id": "1826071377",
+      "name": "Brennen",
+      "releaseDate": "2025-10-09",
+      "kind": "audio-books",
+      "artistId": "1449284839",
+      "artistUrl": "https://books.apple.com/de/author/daniel-donskoy/id1449284839",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/c6/4a/3ac64acf-1e5b-66e1-cc47-5c4aa7e64d6c/9783732421763.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/brennen/id1826071377"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 95,
+      "artistName": "Blake Crouch",
+      "id": "1784445069",
+      "name": "Destruction : Wayward Pines - épisode 3 : Wayward Pines 3 (Wayward Pines)",
+      "releaseDate": "2025-01-30",
+      "kind": "audio-books",
+      "artistId": "409273200",
+      "artistUrl": "https://books.apple.com/fr/author/blake-crouch/id409273200",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/a7/56/88a7563c-3dfb-4f3d-c835-dc2c0880d822/9781004190539.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000055",
+          "name": "SF et fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id50000055"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/destruction-wayward-pines-%C3%A9pisode-3-wayward-pines-3/id1784445069"
+    }
+  ]
+}

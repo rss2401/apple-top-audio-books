@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202611",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 55,
+      "artistName": "伊丹万作",
+      "id": "6826132446",
+      "name": "政治に関する随想(小学館の名作文芸朗読)",
+      "releaseDate": "2026-11-02",
+      "kind": "audio-books",
+      "artistId": "566856723",
+      "artistUrl": "https://books.apple.com/jp/author/%E4%BC%8A%E4%B8%B9%E4%B8%87%E4%BD%9C/id566856723",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/66/6c/55666c08-c742-d222-4515-48c4fbd2be75/square_artwork.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000045",
+          "name": "名作",
+          "url": "https://itunes.apple.com/jp/genre/id50000045"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E6%94%BF%E6%B2%BB%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%9A%8F%E6%83%B3-%E5%B0%8F%E5%AD%A6%E9%A4%A8%E3%81%AE%E5%90%8D%E4%BD%9C%E6%96%87%E8%8A%B8%E6%9C%97%E8%AA%AD/id6826132446"
+    }
+  ]
+}
