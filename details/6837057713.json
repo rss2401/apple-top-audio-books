@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 978588345,
+      "collectionId": 6837057713,
+      "artistName": "鈴木俊士",
+      "collectionName": "カフェ政経mini(3)【音声版】総理大臣って、日本でいちばん偉い人なの?",
+      "collectionCensoredName": "カフェ政経mini(3)【音声版】総理大臣って、日本でいちばん偉い人なの?",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E9%88%B4%E6%9C%A8%E4%BF%8A%E5%A3%AB/id978588345?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E3%82%AB%E3%83%95%E3%82%A7%E6%94%BF%E7%B5%8Cmini-3-%E9%9F%B3%E5%A3%B0%E7%89%88-%E7%B7%8F%E7%90%86%E5%A4%A7%E8%87%A3%E3%81%A3%E3%81%A6-%E6%97%A5%E6%9C%AC%E3%81%A7%E3%81%84%E3%81%A1%E3%81%B0%E3%82%93%E5%81%89%E3%81%84%E4%BA%BA%E3%81%AA%E3%81%AE/id6837057713?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/d6/50/8ed650df-b919-937b-611f-cd3d84d67e6a/square_artwork.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8e/d6/50/8ed650df-b919-937b-611f-cd3d84d67e6a/square_artwork.png/100x100bb.jpg",
+      "collectionPrice": 306,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-11-20T08:00:00Z",
+      "primaryGenreName": "ノンフィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/52/6f/65526fa3-3ccd-d523-2af2-4853c99025ac/mzaf_6792580541684973762.std.aac.p.m4a",
+      "description": "総理大臣はどう選ばれるの? 内閣は何をするの? 国会とはどんな関係? マスターとゆなぽんの会話で、内閣の仕組みと役割をやさしく学ぶ音声講座です。\n\nこの作品は合成音声による朗読です。"
+    }
+  ]
+}

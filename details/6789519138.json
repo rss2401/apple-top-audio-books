@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 445017415,
+      "collectionId": 6789519138,
+      "artistName": "Claude Guibal",
+      "collectionName": "Ce que la guerre fait aux hommes",
+      "collectionCensoredName": "Ce que la guerre fait aux hommes",
+      "artistViewUrl": "https://books.apple.com/fr/author/claude-guibal/id445017415?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/ce-que-la-guerre-fait-aux-hommes/id6789519138?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/d8/fc/31d8fccf-e289-15db-98a7-3bd5095c4d9f/9791035426453-001-y.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/31/d8/fc/31d8fccf-e289-15db-98a7-3bd5095c4d9f/9791035426453-001-y.jpg/100x100bb.jpg",
+      "collectionPrice": 18.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-09-23T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ef/2e/fdef2e01-b9a3-6e76-fe84-dd90b0e431e8/mzaf_13082340756662622605.std.aac.p.m4a",
+      "description": "« Ce livre est la somme des promesses que j’aurais aimé tenir pour Kalyna, l’homme de Koudoukou et tant d’autres, et des promesses impardonnables que j’ai faites à Sacha et Bohdan parce que, dans l’intensité du moment, j’ai oublié les limites invisibles de mon rôle.<br /><br />Alors j’ai repensé à Joseph Kessel et ses mots désespérés, ceux qui se cognent dans chaque reporter qui rentre, terrassé par son impuissance : \"J’aurais voulu tellement dire et j’ai dit si peu.\" »<br /><br />Interprétation humaine"
+    }
+  ]
+}

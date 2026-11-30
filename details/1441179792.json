@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 17506452,
+      "collectionId": 1441179792,
+      "artistName": "Lee Child",
+      "collectionName": "The Visitor",
+      "collectionCensoredName": "The Visitor",
+      "artistViewUrl": "https://books.apple.com/gb/author/lee-child/id17506452?uo=4",
+      "collectionViewUrl": "https://books.apple.com/gb/audiobook/the-visitor/id1441179792?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fb/7a/7f/fb7a7fc6-8270-74e0-1e57-9aec8b62edf3/9781473555068.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fb/7a/7f/fb7a7fc6-8270-74e0-1e57-9aec8b62edf3/9781473555068.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2017-11-09T08:00:00Z",
+      "primaryGenreName": "Crime & Thrillers",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1b/34/c9/1b34c9ba-8d0e-b42f-f651-ae64befeab46/mzaf_4003586316212275542.std.aac.p.m4a",
+      "description": "Random House presents the audiobook edition of <i>The Visitor</i> by Lee Child, read by Jeff Harding.<br /><br />Sergeant Amy Callan and Lieutenant Caroline Cooke have a lot in common. <br />Both were army high-flyers. Both were aquainted with Jack Reacher. Both were forced to resign from the service.<br /><br /><b>Now they're both dead.</b><br /><br />Found in their own homes, naked, in a bath full of paint. <br />Apparent victims of an army man. A loner, a smart guy with a score to settle, a ruthless vigilante.<br /><br /><b>A man just like Jack Reacher.</b><br /><br /><b><i>_________</i></b><br /><br />Although the Jack Reacher novels can be read in any order, <i>The Visitor </i>is the 4th in the series.<br /><br />And be sure not to miss Reacher's newest adventure, no.26, <i>Better off Dead</i>! <b>***COMING SOON and AVAILABLE FOR PRE-ORDER NOW***</b>"
+    }
+  ]
+}

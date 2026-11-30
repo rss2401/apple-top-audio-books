@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2023891,
+      "collectionId": 1439870268,
+      "artistName": "John Grisham",
+      "collectionName": "The King of Torts",
+      "collectionCensoredName": "The King of Torts",
+      "artistViewUrl": "https://books.apple.com/gb/author/john-grisham/id2023891?uo=4",
+      "collectionViewUrl": "https://books.apple.com/gb/audiobook/the-king-of-torts/id1439870268?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3e/7f/a1/3e7fa15f-5961-2cc0-10ce-0f9734f310dd/9781473605879.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3e/7f/a1/3e7fa15f-5961-2cc0-10ce-0f9734f310dd/9781473605879.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2014-11-20T08:00:00Z",
+      "primaryGenreName": "Crime & Thrillers",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f5/9a/db/f59adb9f-f6e5-6341-40aa-510d52d4b13e/mzaf_13681790314294123771.std.aac.p.m4a",
+      "description": "The office of the public defender is not known as a training ground for bright young litigators. Clay Carter has been there too long and, like most of his colleagues, dreams of a better job in a real firm. When he reluctantly takes the case of a young man charged with a random street killing, he assumes it is just another of the many senseless murders that hit D.C. every week.<br /><br />As he digs into the background of his client, Clay stumbles on a conspiracy too horrible to believe. He suddenly finds himself in the middle of a complex case against one of the largest pharmaceutical companies in the world, looking at the kind of enormous settlement that would totally change his life-that would make him, almost overnight, the legal profession's newest king of torts...<br /><br />(P)2003 Random House, LLC"
+    }
+  ]
+}

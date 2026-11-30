@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 286836277,
+      "collectionId": 1440361379,
+      "artistName": "Stieg Larsson",
+      "collectionName": "La fille qui rêvait d'un bidon d'essence et d'une allumette - Millénium 2",
+      "collectionCensoredName": "La fille qui rêvait d'un bidon d'essence et d'une allumette - Millénium 2",
+      "artistViewUrl": "https://books.apple.com/fr/author/stieg-larsson/id286836277?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-fille-qui-r%C3%AAvait-dun-bidon-dessence-et-dune-allumette/id1440361379?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/87/4e/b1/874eb174-2025-4a6a-d1c2-f68fbbfde6bc/9782356416162.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/87/4e/b1/874eb174-2025-4a6a-d1c2-f68fbbfde6bc/9782356416162.jpg/100x100bb.jpg",
+      "collectionPrice": 20.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2008-09-03T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/d9/b8/fb/d9b8fb48-5b24-fcf8-e334-7feb70431ad7/mzaf_16062789957345826701.std.aac.p.m4a",
+      "description": "Mikael Blomkvist est prêt à lancer un numéro spécial de “Millénium” sur un thème fort dérangeant : une sombre histoire de prostituées venues de l’Est. Si dérangeant que le pigiste chargé de l’enquête est retrouvé assassiné… Quant à Lisbeth Sallender, elle échappe de peu à une agression visiblement très planifiée… Dans quel guêpier ces deux-là sont-ils encore aller se fourrer ?<br /><br />« Quel bonheur de donner la parole à la plume de Stieg Larsson, de cristalliser l'émotion dans la métamorphose de l'encre en vibration.\" Emmanuel Dekoninck"
+    }
+  ]
+}

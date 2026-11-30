@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 978588345,
+      "collectionId": 6837057623,
+      "artistName": "鈴木俊士",
+      "collectionName": "カフェ政経mini(2)【音声版】国会って、なぜ二つあるの?",
+      "collectionCensoredName": "カフェ政経mini(2)【音声版】国会って、なぜ二つあるの?",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E9%88%B4%E6%9C%A8%E4%BF%8A%E5%A3%AB/id978588345?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E3%82%AB%E3%83%95%E3%82%A7%E6%94%BF%E7%B5%8Cmini-2-%E9%9F%B3%E5%A3%B0%E7%89%88-%E5%9B%BD%E4%BC%9A%E3%81%A3%E3%81%A6-%E3%81%AA%E3%81%9C%E4%BA%8C%E3%81%A4%E3%81%82%E3%82%8B%E3%81%AE/id6837057623?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/b4/dc/7ab4dc1b-3edf-c948-62dd-999ef1c51df4/square_artwork.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7a/b4/dc/7ab4dc1b-3edf-c948-62dd-999ef1c51df4/square_artwork.png/100x100bb.jpg",
+      "collectionPrice": 306,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-11-20T08:00:00Z",
+      "primaryGenreName": "ノンフィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/3a/6f/f73a6ff0-f03e-66ee-3e7a-ea92fcee395b/mzaf_3393933962385712046.std.aac.p.m4a",
+      "description": "国会には、なぜ衆議院と参議院があるのでしょうか。マスターとゆなぽんの対話を通じて、二院制の仕組みと役割を、初めての方にもわかりやすく紹介する音声講座です。\n\nこの作品は合成音声による朗読です。"
+    }
+  ]
+}

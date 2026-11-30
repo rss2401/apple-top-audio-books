@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 83912739,
+      "collectionId": 1882299310,
+      "artistName": "Kate Mosse",
+      "collectionName": "Autumn",
+      "collectionCensoredName": "Autumn",
+      "artistViewUrl": "https://books.apple.com/gb/author/kate-mosse/id83912739?uo=4",
+      "collectionViewUrl": "https://books.apple.com/gb/audiobook/autumn/id1882299310?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/9b/86/779b8680-5aec-ffd0-3cd3-ba3d76c5ed06/9781399747004.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/77/9b/86/779b8680-5aec-ffd0-3cd3-ba3d76c5ed06/9781399747004.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2026-09-10T07:00:00Z",
+      "primaryGenreName": "Travel & Adventure",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/79/26/6d/79266d56-8259-fb7a-046f-2360866505cb/mzaf_6397838206884951186.std.aac.p.m4a",
+      "description": "<b>An atmospheric memoir of the season of change from the no. 1 bestselling novelist Kate Mosse</b><br /><br /><b>'A beautifully written exploration of nature, memory and life itself. Wonderfully mellow, a golden read' MATT HAIG</b><br /><br /><b>'Profoundly captivating, a beautiful book that lingers in the mind.' ELIF SHAFAK</b><br /><br /><i>'When the leaves turn to copper and there is dew on the grass in the early morning, I still have that same spike of expectation and anticipation'</i><br /><br />In <i>Autumn</i>, Kate Mosse celebrates the season of shifting light and crisp mornings. This magical journey through the turning year captures the ever-changing colours of the autumn landscape, the crunch of leaves underfoot, the drift of migrating birds and the last warmth of the sun.<br /><br />Starting in her own garden, Kate leads us out to the misty Fishbourne marshes of her childhood, with their vast skies and wading birds, and into ancient yew forests/ steeped in myth and mystery. We travel across the harvest fields, follow the river bends of the Ouse and the Lavant, and join the crowds at Lewes on Bonfire Night, where the air crackles with flame and torchlight.<br /><br />Exploring nature, folklore, memory and history, <i>Autumn</i> is a love letter to Sussex and an atmospheric portrait of the season from one of our most celebrated writers."
+    }
+  ]
+}

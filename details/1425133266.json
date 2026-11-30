@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2024268,
+      "collectionId": 1425133266,
+      "artistName": "Diana Gabaldon",
+      "collectionName": "Outlander – Ferne Ufer",
+      "collectionCensoredName": "Outlander – Ferne Ufer",
+      "artistViewUrl": "https://books.apple.com/de/author/diana-gabaldon/id2024268?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/outlander-ferne-ufer/id1425133266?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/14/20/89142010-5c7c-01d8-733f-b89eef8d913f/9783732415120.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/14/20/89142010-5c7c-01d8-733f-b89eef8d913f/9783732415120.jpg/100x100bb.jpg",
+      "collectionPrice": 26.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 3,
+      "copyright": "© 2016 Argon Verlag AVE GmbH",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2016-10-27T07:00:00Z",
+      "primaryGenreName": "Belletristik",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/05/4e/27054ed1-5151-c3cb-ecd9-43b64369b594/mzaf_15826401388877111921.std.aac.p.m4a",
+      "description": "»Es ist viel Zeit vergangen, Sassenach, seit wir eins waren, du und ich …«\nZwanzig Jahre lang hielt Claire ihre große Liebe Jamie Fraser für tot. Nun findet sie heraus, dass er die Schlacht von Culloden überlebt hat. Unterstützt von ihrerTochter Brianna kehrt sie durch den Steinkreis zu ihm ins 18. Jahrhundert zurück. Aber Jamie hat in all der Zeit sein eigenes Leben geführt, außerdem kämpft er weiterhin für Schottlands Unabhängigkeit. Und so müssen die beiden früher, als ihnen lieb ist, aus dem Hochland fliehen und sich aufmachen zu neuen, fernen Ufern. Doch sie wissen, dass ihre Liebe und ihre Leidenschaft füreinander sie jedes Hindernis überwinden lassen wird."
+    }
+  ]
+}

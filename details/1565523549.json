@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 397350352,
+      "collectionId": 1565523549,
+      "artistName": "François Reynaert",
+      "collectionName": "Nos ancêtres les Gaulois et autres fadaises",
+      "collectionCensoredName": "Nos ancêtres les Gaulois et autres fadaises",
+      "artistViewUrl": "https://books.apple.com/fr/author/fran%C3%A7ois-reynaert/id397350352?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/nos-anc%C3%AAtres-les-gaulois-et-autres-fadaises/id1565523549?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/01/d2/96/01d296d4-91fa-8985-7db7-bb2fc91e768c/9791035405618.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/01/d2/96/01d296d4-91fa-8985-7db7-bb2fc91e768c/9791035405618.jpg/100x100bb.jpg",
+      "collectionPrice": 19.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2021-05-26T07:00:00Z",
+      "primaryGenreName": "Histoire",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/ed/22/80ed2292-1418-ff55-698e-10a1eae0afc0/mzaf_15250929891028082158.std.aac.p.m4a",
+      "description": "Nous avons tous appris un jour que Clovis était le premier des rois de France. Qui sait qu’en Allemagne, il est considéré comme un roi allemand ? De Saint Louis, on garde l’image d’un grand souverain, rendant la justice sous son chêne. On ignore qu’il imposa aux Juifs de porter l’équivalent de l’étoile jaune. Jeanne d’Arc est la grande héroïne du Moyen Âge. Pourquoi a-t-on oublié toutes les autres ?<br />Nombreux sont les Français qui s’intéressent à notre passé, nombreux aussi ceux qui se désolent de mal le connaître. Pour s’adresser aux uns et aux autres, il fallait une plume alerte et un esprit libre.<br />&#xa0; <br />François Reynaert a étudié au plus près les œuvres des meilleurs spécialistes de chaque période pour rédiger cet ouvrage dont le but est double : offrir au lecteur une synthèse claire des vingt siècles qui nous précèdent et donner à la France d’aujourd’hui une histoire ouverte et généreuse, débarrassée des clichés nationalistes."
+    }
+  ]
+}

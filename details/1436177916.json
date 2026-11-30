@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2087693,
+      "collectionId": 1436177916,
+      "artistName": "Nicholas Sparks",
+      "collectionName": "Kein Ort ohne dich",
+      "collectionCensoredName": "Kein Ort ohne dich",
+      "artistViewUrl": "https://books.apple.com/de/author/nicholas-sparks/id2087693?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/kein-ort-ohne-dich/id1436177916?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/a7/77/a5a777eb-a4e5-2b1a-1c51-80e702d67158/9783837123920.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/a7/77/a5a777eb-a4e5-2b1a-1c51-80e702d67158/9783837123920.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2013-11-25T08:00:00Z",
+      "primaryGenreName": "Liebesromane",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/84/89/07/8489072f-caa6-7be0-4336-60e9bc58e71a/mzaf_4893241942273188321.std.aac.p.m4a",
+      "description": "<b>Wenn die große Liebe verloren scheint ...</b><br /><br />Nach einem schweren Unfall auf einer einsamen Straße schwebt der 91-jährige Ira zwischen Leben und Tod. In seinen Halluzinationen erscheint ihm seine verstorbene Frau Ruth, und gemeinsam erinnern sie sich an die großen Stationen in ihrem dramatischen, aber auch sehr glücklichen Eheleben. Parallel wird die romantische Liebesgeschichte eines jungen Paares erzählt: Eher gegen ihren Willen hat sich die Studentin Sophia in den sympathischen Rodeoreiter Luke verliebt. Denn wie soll eine gemeinsame Zukunft zwischen einer weltoffenen Kunsthistorikerin und einem provinziellen Rancher funktionieren, der auf wilden Bullen reitend Kopf und Kragen riskiert? Doch dann treffen die Liebenden der unterschiedlichen Generationen an einem schicksalhaften Tag aufeinander, und plötzlich gibt es neue Hoffnung ..."
+    }
+  ]
+}

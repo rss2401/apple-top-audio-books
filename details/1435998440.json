@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2078613,
+      "collectionId": 1435998440,
+      "amgArtistId": 701246,
+      "artistName": "J. R. R. Tolkien",
+      "collectionName": "Der Hobbit",
+      "collectionCensoredName": "Der Hobbit",
+      "artistViewUrl": "https://books.apple.com/de/author/j-r-r-tolkien/id2078613?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/der-hobbit/id1435998440?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ff/0d/bf/ff0dbfd1-e76a-ebcb-2188-174c3a1e78e9/9783844506341.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ff/0d/bf/ff0dbfd1-e76a-ebcb-2188-174c3a1e78e9/9783844506341.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 1980 Westdeutscher Rundfunk, K",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2002-02-01T08:00:00Z",
+      "primaryGenreName": "Science-Fiction und Fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/6a/08/f2/6a08f207-9e2c-e9eb-750d-03e12f7afc2d/mzaf_4389616896151108727.std.aac.p.m4a",
+      "description": "<b>Das Kulthörspiel über Mittelerdes Meisterdieb</b><br /><br />\"Der Hobbit\", erschienen 1937, ist Tolkiens erstes nichtwissenschaftliches Werk und gilt als Vorläufer der großen Trilogie \"Der Herr der Ringe\".<br />Wir lernen mit Bilbo Beutlin einen typischen Vertreter der Hobbits kennen, die laut Tolkien kleiner als die bösartigen Zwerge sind, dazu neigen, ein bisschen fett in der Magengegend zu werden, und außerdem (besonders nach den Mahlzeiten) tief und saftig lachen können. Dass ausgerechnet ein Anti-Held wie Bilbo - wenngleich nicht ganz freiwillig - zum Abenteurer wird, macht ihn uns erst recht sympathisch ...<br /><br />Mit Martin Benrath, Horst Bollmann, Bernhard Minetti u.v.a.<br /><br /><b>(4 CDs, Laufzeit: 4h 30)</b>"
+    }
+  ]
+}

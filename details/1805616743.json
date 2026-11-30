@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1425655182,
+      "collectionId": 1805616743,
+      "artistName": "Émile Zola",
+      "collectionName": "Germinal (Version Originale)",
+      "collectionCensoredName": "Germinal (Version Originale)",
+      "artistViewUrl": "https://books.apple.com/fr/author/%C3%A9mile-zola/id1425655182?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/germinal-version-originale/id1805616743?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/2e/c4/fc2ec45b-e6e4-3666-a051-816c96bb5ef1/9798347341207_3000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/2e/c4/fc2ec45b-e6e4-3666-a051-816c96bb5ef1/9798347341207_3000.jpg/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Independently Published",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-03-25T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/ac/01/35ac011a-432e-46f1-f718-accdcd4cf66b/mzaf_4034454695729489587.std.aac.p.m4a",
+      "description": "Germinal d'Émile Zola explore le monde impitoyable des mines de charbon du XIXe siècle, où les travailleurs luttent contre des conditions inhumaines dans une quête de dignité et de justice. Ce chef-d'oeuvre du naturalisme plonge le lecteur dans les profondeurs sombres de la misère sociale, dépeignant avec une puissance brutale les conflits entre classes."
+    }
+  ]
+}

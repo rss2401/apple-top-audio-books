@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 422541279,
+      "collectionId": 1502630262,
+      "artistName": "Kevin Hearne",
+      "collectionName": "Verhext (Die Chronik des Eisernen Druiden 2)",
+      "collectionCensoredName": "Verhext (Die Chronik des Eisernen Druiden 2)",
+      "artistViewUrl": "https://books.apple.com/de/author/kevin-hearne/id422541279?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/verhext-die-chronik-des-eisernen-druiden-2/id1502630262?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/17/95/42179555-dd9d-6415-254a-e6e89e1931b8/9783844909708.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/17/95/42179555-dd9d-6415-254a-e6e89e1931b8/9783844909708.jpg/100x100bb.jpg",
+      "collectionPrice": 17.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2014 Hörbuch Hamburg HHV GmbH, Hamburg",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2014-04-26T07:00:00Z",
+      "primaryGenreName": "Science-Fiction und Fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/14/01/db/1401db0f-b1a5-2d7e-f840-ed43abb10bd9/mzaf_4076780562798785539.std.aac.p.m4a",
+      "description": "Der Druide Atticus will eigentlich nur eines: seine Ruhe haben vor all den Göttern, Hexen und Feen. Aber dieser Wunsch bleibt ihm verwehrt. Denn nachdem er in Notwehr eine hohe Gottheit getötet hat, wollen plötzlich alle etwas von ihm – Schutz vor Anschlägen, Rivalen aus dem Weg schaffen oder ihm eine spezielle Göttertöter-Versicherung aufschwatzen. Kurz bevor er einen Friedenspakt mit dem örtlichen Hexenorden schließen kann, taucht eine Heerschar neuer Hexen auf. Ihre dunkle Vergangenheit reicht bis nach Deutschland zur Zeit des Zweiten Weltkriegs. Zum Glück hat Atticus ein magisches Schwert und einen Vampir-Anwalt …"
+    }
+  ]
+}

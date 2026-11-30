@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 423420160,
+      "collectionId": 1894063238,
+      "artistName": "Tobias Haberl",
+      "collectionName": "Mut",
+      "collectionCensoredName": "Mut",
+      "artistViewUrl": "https://books.apple.com/de/author/tobias-haberl/id423420160?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/mut/id1894063238?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/b3/30/a1b33035-20e2-0145-f8e4-1192589e4cc5/9783844557732.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/b3/30/a1b33035-20e2-0145-f8e4-1192589e4cc5/9783844557732.jpg/100x100bb.jpg",
+      "collectionPrice": 15.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-11-16T08:00:00Z",
+      "primaryGenreName": "Sachbücher",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/08/13/1908134b-f1ff-4dfa-a4a5-f7874b5d2efb/mzaf_17638421170098987921.std.aac.p.m4a",
+      "description": "<b>Von der Lust auf Veränderung – ein Plädoyer für Mut in krisenhaften Zeiten.</b><br /><br />Kommt man von einer Reise nach Deutschland zurück, spürt man es besonders stark: Unser Land wirkt ängstlich, verzagt, gelähmt. Nichts flirrt. Alle zusammen fahren auf Sicht, verwalten den Status Quo, schieben Verantwortung ab, meistens an irgendwelche Statistiken. An der Macht sind vor allem Menschen mit zivilem Temperament, die nicht anecken, aber auch nichts Großes wagen. Wie konnte es so weit kommen? Warum haben wir verlernt, wie das geht: mutig sein? Und wie können wir als Gesellschaft wieder lebendig, resilient werden? Mut bedeutet, dass man sich Wahrheiten stellt. Trotz Gegenwind tut, was man für richtig hält. Sich – als Mensch und als Gesellschaft – auf einen Weg begibt, von dem man nicht weiß, ob er ans Ziel führt, aber man spürt, dass er richtig ist.<br /><br />Ungekürzte Lesung mit Tobias Haberl<br />4h 59min"
+    }
+  ]
+}

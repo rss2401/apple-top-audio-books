@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1696284845,
+      "collectionId": 1743548999,
+      "artistName": "Thomas Buvignier",
+      "collectionName": "Contes de France et d'ailleurs: 12 histoires pour préparer les enfants à la lecture",
+      "collectionCensoredName": "Contes de France et d'ailleurs: 12 histoires pour préparer les enfants à la lecture",
+      "artistViewUrl": "https://books.apple.com/fr/author/thomas-buvignier/id1696284845?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/contes-de-france-et-dailleurs-12-histoires-pour/id1743548999?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/43/d6/7243d670-5538-e2e8-e44d-95fb120394a5/9798882323003.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/43/d6/7243d670-5538-e2e8-e44d-95fb120394a5/9798882323003.png/100x100bb.jpg",
+      "collectionPrice": 2.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2024 Thomas Buvignier",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2024-04-27T07:00:00Z",
+      "primaryGenreName": "Jeunesse",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/ad/a3/e7ada37d-3ac5-ddf6-aaab-afb7c631c754/mzaf_11152625944456915826.std.aac.p.m4a",
+      "description": "12 Histoires pour les petits (et les plus grands) : Retrouvez une sélection de contes classiques pour découvrir les régions de France et les pays du monde entier.<br /><br />Contes de France :<br />Le petit chaperon rougeSouricetteLa bûche merveilleuseLa montre de noëlLa légende des 7 roches<br />Contes à travers le monde :<br />Les rayures du zèbre - KenyaJacques et la fée - SuisseLe bucheron et son âne - IranLa chat et la souris - AllemagneLa prince le lion et l'écureuil - ItalieLe bonhomme de pain d'épices - RussieLe loup et les sept chevreaux - Allemagne<br /><br />Collection \"Conte &amp; Raconte\"<br /><br />Tous nos contes sont travaillés dans un but : offrir une compréhension aisée tout en intégrant un vocabulaire riche et varié. Le vocabulaire est un élément essentiel du développement des enfants et il est aujourd'hui reconnu comme un des facteurs clés de succès des enfants en milieu scolaire. Faites découvrir à vos enfants de nouveaux mots au travers d'histoires palpitantes.<br /><br />Préparez vos enfants à la lecture : Des histoires avec peu d'illustration pour faire travailler leur imagination et un vocabulaire travaillé pour apprendre de nouveaux mots chaque jour !"
+    }
+  ]
+}

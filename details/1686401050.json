@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1453251309,
+      "collectionId": 1686401050,
+      "artistName": "Natacha Quentin & Marie De Monti",
+      "collectionName": "100 % Bio - Einstein vu par un ado",
+      "collectionCensoredName": "100 % Bio - Einstein vu par un ado",
+      "artistViewUrl": "https://books.apple.com/fr/author/natacha-quentin/id1453251309?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/100-bio-einstein-vu-par-un-ado/id1686401050?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/de/5c/a9/de5ca9c1-bcd0-fb93-3a39-f0d72bce5b2e/9791036626623.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/de/5c/a9/de5ca9c1-bcd0-fb93-3a39-f0d72bce5b2e/9791036626623.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2023 © 2019 Poulpe Fictions, un département d'Édi8...℗ Lizzie, un département d'Univers Poche, Paris, 2023..",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2023-05-25T07:00:00Z",
+      "primaryGenreName": "Jeunesse",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/89/e8/0e/89e80e89-dfa2-1545-320c-b9f54739cb8e/mzaf_10559870162196254510.std.aac.p.m4a",
+      "description": "La vie d'Albert Einstein, racontée par un ado d'aujourd'hui !\nPour Lucas, il n'y a pas photo : le plus grand scientifique DE TOUS LES TEMPS, c'est Albert Einstein, et il est bien décidé à vous en convaincre aussi !\nVous pensez qu'Einstein, c'était un vieil érudit bizarre avec un cerveau énorme et des cheveux en pétard ? Heureusement que Lucas est là pour rétablir la vérité : Einstein, c'était un immense scientifique, mais aussi un humaniste, un grand curieux et même un vrai cancre quand il était enfant. Pour en arriver à imaginer des concepts comme la relativité générale, Albert a travaillé dur et a eu une vie passionnante !\nEntre anecdotes amusantes et visites dans le passé, Lucas et ses copains vous racontent sa vie comme si vous y étiez. Le bonus ? Par un moyen complètement magique, Einstein lui-même fait irruption dans le récit pour commenter sa vie…\n\n#toutestrelatif #laphysiquecestfantastique #humour"
+    }
+  ]
+}

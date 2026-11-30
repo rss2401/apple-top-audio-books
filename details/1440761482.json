@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 269443337,
+      "collectionId": 1440761482,
+      "artistName": "Jean-Christophe Grangé",
+      "collectionName": "La Terre des morts",
+      "collectionCensoredName": "La Terre des morts",
+      "artistViewUrl": "https://books.apple.com/fr/author/jean-christophe-grang%C3%A9/id269443337?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-terre-des-morts/id1440761482?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/04/4a/7d044ae3-bfa4-fcbb-28e7-64dae0b42066/9782367627250.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/04/4a/7d044ae3-bfa4-fcbb-28e7-64dae0b42066/9782367627250.jpg/100x100bb.jpg",
+      "collectionPrice": 21.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2018-09-12T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/fe/b8/fe/feb8fea6-eb61-b27c-7241-9947b62f00ff/mzaf_2249759257243943391.std.aac.p.m4a",
+      "description": "Quand le commandant Corso est chargé d’enquêter sur une série de meurtres de strip-teaseuses, il pense avoir affaire à une traque criminelle classique.<br />Il a tort : c’est d’un duel qu’il s’agit. Un combat à mort avec son principal suspect, Philippe Sobieski, peintre, débauché, assassin.<br />Mais ce duel est bien plus encore : une plongée dans les méandres du porno, du bondage et de la perversité sous toutes ses formes. Un vertige noir dans lequel Corso se perdra lui-même, apprenant à ses dépens qu’un assassin peut en cacher un autre, et que la réalité d’un flic peut totalement basculer, surtout quand il s’agit de la jouissance par le Mal."
+    }
+  ]
+}

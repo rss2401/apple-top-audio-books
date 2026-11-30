@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1545799290,
+      "collectionId": 1809372302,
+      "artistName": "Matthieu Louvet",
+      "collectionName": "Tout le monde peut réussir en Bourse",
+      "collectionCensoredName": "Tout le monde peut réussir en Bourse",
+      "artistViewUrl": "https://books.apple.com/fr/author/matthieu-louvet/id1545799290?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/tout-le-monde-peut-r%C3%A9ussir-en-bourse/id1809372302?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/ad/b2/b5adb269-d251-bd94-94af-181067a27949/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b5/ad/b2/b5adb269-d251-bd94-94af-181067a27949/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Audible Studios",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-04-24T07:00:00Z",
+      "primaryGenreName": "Affaires",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/01/ef/7101eff9-72b4-1aea-edd8-5f553e802ddf/mzaf_1522310254535245834.std.aac.p.m4a",
+      "description": "S’enrichir durablement en moins de 10 minutes par mois : la seule méthode éprouvée pour réussir en Bourse<br /><br />Et si investir en Bourse devenait simple, accessible... et incroyablement efficace ?<br /><br />\nOubliez les idées reçues : investir n’est pas réservé à une élite, ni trop risqué, ni complexe. Le vrai risque ? Ne pas vous protéger de l’inflation, ne pas préparer votre retraite et négliger votre éducation financière.<br /><br />\nDans&#xa0;<i>Tout le monde peut réussir en Bourse</i>, Matthieu Louvet vous livre les 21 principes à appliquer pour :<br />\nFaire fructifier votre argent passivement\nTransformer votre épargne en revenus passifs\nProtéger votre patrimoine de l’inflation\nPréparer sereinement votre retraite\nConstruire une richesse durable, même en partant de zéro\n\n<br />Grâce à des exemples concrets et des ressources bonus exclusives, Matthieu vous guide pas à pas pour révolutionner vos finances, sans jargon inutile et loin des promesses illusoires de gains rapides."
+    }
+  ]
+}

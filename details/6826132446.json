@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 566856723,
+      "collectionId": 6826132446,
+      "artistName": "伊丹万作",
+      "collectionName": "政治に関する随想(小学館の名作文芸朗読)",
+      "collectionCensoredName": "政治に関する随想(小学館の名作文芸朗読)",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E4%BC%8A%E4%B8%B9%E4%B8%87%E4%BD%9C/id566856723?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E6%94%BF%E6%B2%BB%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E9%9A%8F%E6%83%B3-%E5%B0%8F%E5%AD%A6%E9%A4%A8%E3%81%AE%E5%90%8D%E4%BD%9C%E6%96%87%E8%8A%B8%E6%9C%97%E8%AA%AD/id6826132446?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/66/6c/55666c08-c742-d222-4515-48c4fbd2be75/square_artwork.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/66/6c/55666c08-c742-d222-4515-48c4fbd2be75/square_artwork.jpg/100x100bb.jpg",
+      "collectionPrice": 255,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-11-02T08:00:00Z",
+      "primaryGenreName": "名作",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/4a/50/c64a50c3-ac48-510a-331e-c99c9212b130/mzaf_15013774522943809942.std.aac.p.m4a",
+      "description": "【小学館の名作文芸朗読】\n\n一度も選挙権を行使したことがないという告白から、伊丹万作が政治と国民の関係を問い直す。戦前の政治に関心を持てなかった理由を述べ、敗戦後の変化を前に、選挙の意味や国民の幸福について考察する。候補者の選び方や政治教育、映画の仕事に携わる者が果たせる役割にも話を進める。政治が人々に教え込む道徳にも目を向け、民衆の政治教育を進める必要性を説く。"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1655883009,
+      "collectionId": 1708613927,
+      "artistName": "Inès Heck",
+      "collectionName": "Foudre: La sorcière Nokwell 3",
+      "collectionCensoredName": "Foudre: La sorcière Nokwell 3",
+      "artistViewUrl": "https://books.apple.com/fr/author/in%C3%A8s-heck/id1655883009?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/foudre-la-sorci%C3%A8re-nokwell-3/id1708613927?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/01/bb/2801bbb7-11a8-b945-adb4-654b4e73b1bf/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/01/bb/2801bbb7-11a8-b945-adb4-654b4e73b1bf/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2023 Audible Studios",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2023-10-02T07:00:00Z",
+      "primaryGenreName": "SF et fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e9/82/5b/e9825b19-ea4a-f6d6-911e-861fd6f7581e/mzaf_16089200537527525921.std.aac.p.m4a",
+      "description": "La bataille est terminée. La guerre ne fait que commencer. Après la mort de leurs premiers ennemis, Aliénor et ses amis ne peuvent guère se reposer sur leur victoire. Un énième et dernier combat les attend. Et pas des moindres. L’union fait la force. La jeune femme le sait. Et qui de mieux que des sorciers pour leur prêter main forte ? Ils n’ont pas le choix. Ils doivent rallier à eux ceux qui convoitent la liberté. La terreur infligée par la Confrérie doit cesser. Et Aliénor est prête à y laisser sa vie pour délivrer les siens de l’oppression des mages suprêmes."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1449284839,
+      "collectionId": 1826071377,
+      "artistName": "Daniel Donskoy",
+      "collectionName": "Brennen",
+      "collectionCensoredName": "Brennen",
+      "artistViewUrl": "https://music.apple.com/de/artist/daniel-donskoy/1449284839?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/brennen/id1826071377?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/c6/4a/3ac64acf-1e5b-66e1-cc47-5c4aa7e64d6c/9783732421763.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/c6/4a/3ac64acf-1e5b-66e1-cc47-5c4aa7e64d6c/9783732421763.jpg/100x100bb.jpg",
+      "collectionPrice": 17.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Argon Verlag AVE GmbH",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2025-10-09T07:00:00Z",
+      "primaryGenreName": "Belletristik",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/cb/0b/2ecb0b50-cd6b-3fe2-082c-ece6b838cc0e/mzaf_3835727349235073157.std.aac.p.m4a",
+      "description": "Ein wilder Roadtrip durch das Leben eines jungen Mannes, der nur eines will: sich lebendig fühlen!\nBrennen&#xa0;ist eine atemlose Reise, voller Exzesse, skurriler Begegnungen, über Grenzen, an den Rand von Abgründen – und immer wieder zurück zu den Sommern der Jugend in Tel Aviv, zu Tyler und einer Nacht, die alles veränderte.\nZwölf Jahre, nachdem das Schicksal die beiden auseinandergerissen hat, drängt es den Erzähler, seinem Freund Tyler zu schreiben: von dem Leben, das inzwischen vergangen ist. Von Dreharbeiten im russischen Schnee, kurz vor dem Krieg, von einer sizilianischen Jagdgesellschaft und einem furchtlosen Dackel, einem in Flammen stehenden Filmstudio in der Nähe von Auschwitz, vom existenziellen Kampf gegen eine wuchtige Britin – eine Geschichte von Übermut, von der Verzweiflung und der brennenden Leidenschaft.\nIn einer Sprache, die zugleich aufwühlt und tröstet, schreibt Daniel Donskoy über Aufbrüche, über den Rausch und die Sehnsucht nach Zugehörigkeit. Man lacht laut – und im nächsten Moment trifft es einen mitten ins Herz."
+    }
+  ]
+}

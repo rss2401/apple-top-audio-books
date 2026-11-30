@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 409273200,
+      "collectionId": 1784445069,
+      "artistName": "Blake Crouch",
+      "collectionName": "Destruction : Wayward Pines - épisode 3 : Wayward Pines 3 (Wayward Pines)",
+      "collectionCensoredName": "Destruction : Wayward Pines - épisode 3 : Wayward Pines 3 (Wayward Pines)",
+      "artistViewUrl": "https://books.apple.com/fr/author/blake-crouch/id409273200?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/destruction-wayward-pines-%C3%A9pisode-3-wayward-pines-3/id1784445069?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/a7/56/88a7563c-3dfb-4f3d-c835-dc2c0880d822/9781004190539.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/88/a7/56/88a7563c-3dfb-4f3d-c835-dc2c0880d822/9781004190539.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 W. F. Howes Ltd",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-01-30T08:00:00Z",
+      "primaryGenreName": "SF et fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/dd/3c/e3dd3c21-dea1-4b27-6cf5-d14348a0e930/mzaf_17836841899579042695.std.aac.p.m4a",
+      "description": "Voilà trois semaines que l’agent Ethan Burke est arrivé à Wayward Pines, Idaho. Dans<br />cette ville les habitants se voient assigner un logement, un travail et parfois même une<br />personne pour partager leur vie pendant qu’à l’école, on apprend à leurs enfants que<br />David Pilcher, le fondateur de la ville, est leur Dieu. Bien entendu, personne n’est autorisé<br />à quitter la ville, cernée par une immense clôture électrifiée. Ethan, lui, a découvert ce<br />qui rôde au-delà de l’enceinte qui isole Wayward Pines du monde extérieur. C’est préci-<br />sément cette menace qui est maintenant sur le point de submerger la ville et peut-être<br />même d’annihiler l’humanité toute entière."
+    }
+  ]
+}

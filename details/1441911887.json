@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2732848,
+      "collectionId": 1441911887,
+      "artistName": "Lian Hearn",
+      "collectionName": "Le Clan des Otori (Tome 3) - La clarté de la lune",
+      "collectionCensoredName": "Le Clan des Otori (Tome 3) - La clarté de la lune",
+      "artistViewUrl": "https://books.apple.com/fr/author/lian-hearn/id2732848?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-clan-des-otori-tome-3-la-clart%C3%A9-de-la-lune/id1441911887?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/52/f2/71/52f271ce-2b9c-bf4b-14e3-a8dcffb0f060/9782075005753.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/52/f2/71/52f271ce-2b9c-bf4b-14e3-a8dcffb0f060/9782075005753.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2016 Editions Gallimard Jeunesse",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2007-02-15T08:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/e9/34/5de93440-dc97-dcf0-91a4-73f789db2261/mzaf_6080676464495105624.std.aac.p.m4a",
+      "description": "Tu conquerras la paix en cinq batailles : quatre victoires et une défaite. Takeo parviendra-t-il à apporter la paix sur les Trois Pays comme l'annonce la prophétie ? Après leur union secrète au temple de Terayama, Takeo et Kaede sont plus résolus que jamais à prendre possession de leur héritage et venger sire Shigeru. Mais, tandis que Takeo rassemble ses troupes et s'apprête à mener le grand combat, Kaede tombe dans un piège diabolique... Lorsque enfin la lune se lève sur la dernière et terrible bataille que doit livrer Takeo, l'issue est plus que jamais incertaine... Les deux héros pourront-ils surmonter tant d'épreuves ?"
+    }
+  ]
+}

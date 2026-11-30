@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 79433706,
+      "collectionId": 1879478824,
+      "amgArtistId": 872874,
+      "artistName": "Michel Houellebecq",
+      "collectionName": "Combat toujours perdant",
+      "collectionCensoredName": "Combat toujours perdant",
+      "artistViewUrl": "https://books.apple.com/fr/author/michel-houellebecq/id79433706?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/combat-toujours-perdant/id1879478824?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/ad/54/c7ad5473-9efd-1f81-d4f9-9fdabd90e5fd/9782073165428.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/ad/54/c7ad5473-9efd-1f81-d4f9-9fdabd90e5fd/9782073165428.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 Editions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-03-04T08:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/3f/e7/e33fe748-6ae7-f47a-2d6e-f9c65f9e50eb/mzaf_7658684218974726200.std.aac.p.m4a",
+      "description": "« Non, cette vie n’est pas suffisante, elle ne peut contenir la millième partie de nos rêves. »\n\nChristophe Montenez de la Comédie-Française nous offre une interprétation puissante et juste des poèmes de Michel Houellebecq, l'auteur à la plume cynique et provocatrice de La carte et le territoire (prix Goncourt), Extension du domaine de la lutte, Soumission, ou encore Anéantir. \n\n© Michel Houellebecq et Éditions Flammarion, Paris, 2026 Couverture : © Alan Price/Millennium Images, UK"
+    }
+  ]
+}

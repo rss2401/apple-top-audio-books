@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2087642,
+      "collectionId": 281267905,
+      "artistName": "Michael Connelly",
+      "collectionName": "Trunk Music: Harry Bosch Series, Book 5 (Unabridged)",
+      "collectionCensoredName": "Trunk Music: Harry Bosch Series, Book 5 (Unabridged)",
+      "artistViewUrl": "https://books.apple.com/fr/author/michael-connelly/id2087642?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/trunk-music-harry-bosch-series-book-5-unabridged/id281267905?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6b/94/2d/6b942d8a-9415-f6cf-2828-b58ec80abc1c/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/6b/94/2d/6b942d8a-9415-f6cf-2828-b58ec80abc1c/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "copyright": "© 2008 Brilliance Audio",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2008-06-17T07:00:00Z",
+      "primaryGenreName": "Policier et suspense",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/78/f1/5978f10b-c253-c37e-eed2-6270c8a8c9b6/mzaf_9597999689822479015.std.aac.p.m4a",
+      "description": "<b>Back on the job after an involuntary leave of absence, LAPD homicide detective Harry Bosch is ready for a challenge - but a murderous Las Vegas crime ring might prove to be more than he bargained for.</b><br /><br />It starts with the body of a Hollywood producer in the trunk of a Rolls-Royce, shot twice in the head at close range - what looks like \"trunk music\", a Mafia hit. But the LAPD's organized crime unit is curiously uninterested, and when Harry follows a trail of gambling debts to Las Vegas, the case suddenly becomes more complex - and much more personal.&#xa0;<br /><br />A rekindled romance with an old girlfriend opens new perspectives on the murder, and he begins to glimpse a shocking triangle of corruption and collusion. Yanked off the case, Harry himself is soon the one being investigated. But only a bullet can stop Harry when he's searching for the truth."
+    }
+  ]
+}

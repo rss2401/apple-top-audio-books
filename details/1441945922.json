@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 486049165,
+      "collectionId": 1441945922,
+      "artistName": "René Goscinny",
+      "collectionName": "Les vacances du Petit Nicolas",
+      "collectionCensoredName": "Les vacances du Petit Nicolas",
+      "artistViewUrl": "https://books.apple.com/fr/author/ren%C3%A9-goscinny/id486049165?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/les-vacances-du-petit-nicolas/id1441945922?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/39/cb/6b/39cb6b0e-4dcf-0fd3-dbd3-5a9670b0544c/9782075038676.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/39/cb/6b/39cb6b0e-4dcf-0fd3-dbd3-5a9670b0544c/9782075038676.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2014 Editions Gallimard Jeunesse",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2018-01-11T08:00:00Z",
+      "primaryGenreName": "Jeunesse",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/a2/e7/0aa2e74c-41db-8fbe-2e51-b426740f66f1/mzaf_14952411094491597905.std.aac.p.m4a",
+      "description": "La plage, c'est chouette ! En famille ou en colonie de vacances, on y trouve une multitude de copains. D'abord, il y a eu l'hôtel Beau-Rivage, à Bain-les-Mers, et les nouveaux copains : Blaise, Fructueux, Mamert, Irénée, Fabrice et Côme. Puis un essai manqué de germination de haricot avant de repartir avec la colonie du Camp Bleu où l'on s'amuse drôlement. Le soir ou les jours de pluie, on écrit des lettres à nos papas, à nos mamans, à Marie-Edwige. Et c'est terrible, quand on a peur, pendant les jeux de nuit... \nBenoÎt Poelvoorde prête sa voix au Petit Nicolas. Avec talent, il restitue toute la candeur et l'espièglerie du plus célèbre de nos écoliers."
+    }
+  ]
+}

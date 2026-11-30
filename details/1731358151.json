@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 193507446,
+      "collectionId": 1731358151,
+      "artistName": "Sylvia Plath",
+      "collectionName": "La cloche de détresse",
+      "collectionCensoredName": "La cloche de détresse",
+      "artistViewUrl": "https://books.apple.com/fr/author/sylvia-plath/id193507446?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-cloche-de-d%C3%A9tresse/id1731358151?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/26/51/8b265156-7fdf-546c-069e-1f640573f1ff/9782073057228.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8b/26/51/8b265156-7fdf-546c-069e-1f640573f1ff/9782073057228.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2024 Editions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2024-03-07T08:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/07/e6/b0/07e6b06f-f46a-6899-c1c1-6d100d897df1/mzaf_15741511925228651996.std.aac.p.m4a",
+      "description": "\"Je me rendais bien compte que, cet été, quelque chose en moi ne tournait pas rond.\"\n\nLauréate d’un concours de poésie, Esther Greenwood découvre New York l’été de ses dix-neuf ans. Étourdie par les cocktails, la mode, les flirts et les amitiés fugaces, elle découvre la vie mondaine. Censée s’amuser comme jamais, elle s’ennuie et se trouve progressivement assaillie par des pensées morbides. De retour chez elle, tiraillée entre ses aspirations littéraires et son avenir tout tracé de femme au foyer, elle sombre dans une brutale dépression et se fait interner.   \n\nConstance Dollé s'empare avec une grande justesse de ce roman incontournable, célébré pour son humour noir et son regard acéré sur la société patriarcale."
+    }
+  ]
+}

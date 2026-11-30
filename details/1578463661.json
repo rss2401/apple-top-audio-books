@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1425245487,
+      "collectionId": 1578463661,
+      "artistName": "Arnaldur Indridason",
+      "collectionName": "La Pierre du remords",
+      "collectionCensoredName": "La Pierre du remords",
+      "artistViewUrl": "https://books.apple.com/fr/author/arnaldur-indridason/id1425245487?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-pierre-du-remords/id1578463661?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/e7/c6/b9e7c679-1e52-7231-f0ae-feaa1c67817c/9791035406769.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/e7/c6/b9e7c679-1e52-7231-f0ae-feaa1c67817c/9791035406769.jpg/100x100bb.jpg",
+      "collectionPrice": 19.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2021-08-11T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ea/df/a1/eadfa1ab-5c32-10ae-e787-def154e3323c/mzaf_6530526351616355764.std.aac.p.m4a",
+      "description": "Une femme est assassinée chez elle. Sur son bureau, on retrouve le numéro de téléphone de Konrad, ancien policier. L’enquête révèle rapidement qu’elle l’avait contacté récemment pour lui demander de retrouver l’enfant qu’elle avait mis au monde cinquante ans plus tôt, et qu’elle avait abandonné juste après sa naissance.<br />Désolé de lui avoir refusé son aide, Konrad s’emploie à réparer son erreur.<br />Il découvre l’existence d’un mouvement religieux contre l’avortement et reconstruit l’histoire d’une jeune fille violée dans le bar où elle travaillait. Il rencontre aussi un clochard, des trafiquants de drogue et recueille même par hasard des fragments de l’histoire de la mort violente de son propre père…<br />Lorsqu’il retrouvera l’enfant, il mesurera l’ampleur de la tragédie dans laquelle son intuition et son entêtement l’ont plongé. Konrad se révèle un enquêteur sensible à la souffrance des autres, d’une humanité touchante.<br /><br />Dans une construction particulièrement habile et haletante, La Pierre du remords est un roman captivant et impitoyable sur la honte, le désespoir et l’intensité des remords qui reviennent nous hanter."
+    }
+  ]
+}

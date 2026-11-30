@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 373672377,
+      "collectionId": 1556106563,
+      "artistName": "Jean-Marc Benhaiem",
+      "collectionName": "Arrêter de fumer sans se prendre la tête",
+      "collectionCensoredName": "Arrêter de fumer sans se prendre la tête",
+      "artistViewUrl": "https://books.apple.com/fr/author/jean-marc-benhaiem/id373672377?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/arr%C3%AAter-de-fumer-sans-se-prendre-la-t%C3%AAte/id1556106563?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/d2/14/d9d2145f-dd82-d16d-b246-308e5a3a0faa/9791036612992.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d9/d2/14/d9d2145f-dd82-d16d-b246-308e5a3a0faa/9791036612992.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2021 © Éditions First, un département d'Édi8, 2021.© et ℗ Lizzie, un département d'Univers Poche, Paris 2021",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2021-03-11T08:00:00Z",
+      "primaryGenreName": "Essais et sciences humaines",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/8a/53/0b/8a530b35-b5cb-72ef-fa78-2294d80fc660/mzaf_12931996026446270582.std.aac.p.m4a",
+      "description": "Une méthode audio qui associe une introduction à la pratique de l'hypnose et 8 séances guidées par le Dr Jean-Marc Benhaiem pour se libérer de la dépendance au tabac. Avez-vous déjà pensé à arrêter de fumer ? Avez-vous déjà arrêté de fumer ? Continuez-vous de fumer malgré un avis médical alarmant ? Avec la méthode sans contrainte proposée par le docteur Jean-Marc Benhaiem, hypnothérapeute et praticien spécialisé dans le traitement de la douleur, vous pourrez enfin vous libérer de votre addiction au tabac.Après un premier état des lieux sur vos habitudes et votre état psychologique et émotionnel, vous pourrez vous lancez dans les séances d'hypnose, à votre rythme, pour supprimer le tabac de votre vie. Installez-vous confortablement et laissez-vous guider ! Téléchargez au format PDF votre carnet compagnon pour vous accompagner dans la pratique.Table des matières : IntroductionRessentir le corpsRetrouver la libertéRetrouver la méfianceEntrer dans le mode actifSe considérer comme guériNe rien faireEn urgence 1En urgence 2"
+    }
+  ]
+}
