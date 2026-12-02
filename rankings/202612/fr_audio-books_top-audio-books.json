@@ -1,0 +1,2492 @@
+{
+  "feed": {
+    "title": "Classement des livres audio",
+    "id": "https://rss.marketingtools.apple.com/api/v2/fr/audio-books/top/100/audio-books.json",
+    "author": {
+      "name": "Apple",
+      "url": "https://www.apple.com/"
+    },
+    "links": [
+      {
+        "self": "https://rss.marketingtools.apple.com/api/v2/fr/audio-books/top/100/audio-books.json"
+      }
+    ],
+    "copyright": "Copyright © 2026 Apple Inc. All rights reserved.",
+    "country": "fr",
+    "icon": "https://www.apple.com/favicon.ico",
+    "updated": "Wed, 2 Dec 2026 02:55:25 +0000",
+    "results": [
+      {
+        "artistName": "Sarah Knafo",
+        "id": "6815602866",
+        "name": "Le Casse du siècle",
+        "releaseDate": "2026-09-30",
+        "kind": "audio-books",
+        "artistId": "6795193019",
+        "artistUrl": "https://books.apple.com/fr/author/sarah-knafo/id6795193019",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/3c/bd/dc3cbd91-55d1-9d81-d40d-f8b6ddfad2dd/9782489411003-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-casse-du-si%C3%A8cle/id6815602866"
+      },
+      {
+        "artistName": "Phillipa Ashley",
+        "id": "1768292458",
+        "name": "Un Noël au Café des Cornouailles",
+        "releaseDate": "2024-10-24",
+        "kind": "audio-books",
+        "artistId": "385796218",
+        "artistUrl": "https://books.apple.com/fr/author/phillipa-ashley/id385796218",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/37/dd/05/37dd0590-66fb-536e-a6db-7adc5c38e07d/9781004183494.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/un-no%C3%ABl-au-caf%C3%A9-des-cornouailles/id1768292458"
+      },
+      {
+        "artistName": "Lucinda Riley & Harry Whittaker",
+        "id": "6810989255",
+        "name": "Orlando - spin off des Sept Soeurs",
+        "releaseDate": "2026-11-05",
+        "kind": "audio-books",
+        "artistId": "401210503",
+        "artistUrl": "https://books.apple.com/fr/author/lucinda-riley/id401210503",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2f/fd/dd/2ffddd92-6010-f086-af29-4ad9351adefd/9791035424428-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/orlando-spin-off-des-sept-soeurs/id6810989255"
+      },
+      {
+        "artistName": "Freida McFadden",
+        "id": "1756150815",
+        "name": "Les Secrets de la femme de ménage - Tome 2 - Prix Babelio 2024 Polar et Thriller",
+        "releaseDate": "2024-07-11",
+        "kind": "audio-books",
+        "artistId": "1101564107",
+        "artistUrl": "https://books.apple.com/fr/author/freida-mcfadden/id1101564107",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ef/8a/86/ef8a860e-6df0-a750-5248-469eab5fb011/9791036635885.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/les-secrets-de-la-femme-de-m%C3%A9nage-tome-2-prix/id1756150815"
+      },
+      {
+        "artistName": "Marc Aurèle, Livres audio en français & La Guerre et la Paix",
+        "id": "1797095021",
+        "name": "Pensées pour moi-même - Livre Audio",
+        "releaseDate": "2025-02-21",
+        "kind": "audio-books",
+        "artistId": "278132486",
+        "artistUrl": "https://books.apple.com/fr/author/marc-aur%C3%A8le/id278132486",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6f/82/92/6f8292b8-09d3-0129-c4c3-3d0c2dd3f927/4069828108721.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/pens%C3%A9es-pour-moi-m%C3%AAme-livre-audio/id1797095021"
+      },
+      {
+        "artistName": "Valérie Perrin",
+        "id": "1596325284",
+        "name": "Changer l'eau des fleurs",
+        "releaseDate": "2021-12-08",
+        "kind": "audio-books",
+        "artistId": "920245437",
+        "artistUrl": "https://books.apple.com/fr/author/val%C3%A9rie-perrin/id920245437",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/01/d3/ce01d30b-f0fc-48b0-a04d-de1198e26e1a/9791035407124-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/changer-leau-des-fleurs/id1596325284"
+      },
+      {
+        "artistName": "Lise Bourbeau",
+        "id": "1640548115",
+        "name": "Les cinq blessures qui empêchent d'être soi-même (version intégrale)",
+        "releaseDate": "2022-09-08",
+        "kind": "audio-books",
+        "artistId": "251611686",
+        "artistUrl": "https://books.apple.com/fr/author/lise-bourbeau/id251611686",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/54/04/e9540493-9c06-4225-78f6-0d839c074cd7/9791036617676.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/les-cinq-blessures-qui-emp%C3%AAchent-d%C3%AAtre-soi-m%C3%AAme-version/id1640548115"
+      },
+      {
+        "artistName": "Philippe Jaenada",
+        "id": "6830174053",
+        "name": "L'inconnue du quai de Javel - Prix Goncourt 2026",
+        "releaseDate": "2026-11-03",
+        "kind": "audio-books",
+        "artistId": "373366107",
+        "artistUrl": "https://books.apple.com/fr/author/philippe-jaenada/id373366107",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/b6/f2/a1b6f2ca-5329-17a7-2680-edcce6c94afb/9782073174598.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/linconnue-du-quai-de-javel-prix-goncourt-2026/id6830174053"
+      },
+      {
+        "artistName": "Marc Levy",
+        "id": "6805134291",
+        "name": "Les Évadées - Partie 1",
+        "releaseDate": "2026-09-22",
+        "kind": "audio-books",
+        "artistId": "286592678",
+        "artistUrl": "https://books.apple.com/fr/author/marc-levy/id286592678",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/db/e6/23dbe657-1e0f-6811-6c74-a1734162456f/9791036651854.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/les-%C3%A9vad%C3%A9es-partie-1/id6805134291"
+      },
+      {
+        "artistName": "Alex Hormozi",
+        "id": "1729232649",
+        "name": "L’Offre à 100M $ [The $100M Offer]: Comment créer des offres tellement irrésistibles que les gens seraient idiots de refuser (Acquisition.com $100M Series) (Unabridged)",
+        "releaseDate": "2026-08-05",
+        "kind": "audio-books",
+        "artistId": "1557779705",
+        "artistUrl": "https://books.apple.com/fr/author/alex-hormozi/id1557779705",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/80/67/c6/8067c6ef-00c9-18a0-a43f-6a17596a365e/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000043",
+            "name": "Affaires",
+            "url": "https://itunes.apple.com/fr/genre/id50000043"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/loffre-%C3%A0-100m-%24-the-%24100m-offer-comment-cr%C3%A9er-des/id1729232649"
+      },
+      {
+        "artistName": "Maxime Chattam",
+        "id": "6810988885",
+        "name": "Morsures",
+        "releaseDate": "2026-11-02",
+        "kind": "audio-books",
+        "artistId": "212351758",
+        "artistUrl": "https://books.apple.com/fr/author/maxime-chattam/id212351758",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/e4/e8/2ae4e823-53a9-b3b7-83e9-b63e19a76e89/9791035426422-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/morsures/id6810988885"
+      },
+      {
+        "artistName": "Amin Maalouf",
+        "id": "6810578028",
+        "name": "Le siècle de notre métamorphose",
+        "releaseDate": "2026-10-14",
+        "kind": "audio-books",
+        "artistId": "1436982179",
+        "artistUrl": "https://books.apple.com/fr/author/amin-maalouf/id1436982179",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/23/78/042378d6-e4fc-9d36-e68b-d4cd4f6674cd/9791035426477-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-si%C3%A8cle-de-notre-m%C3%A9tamorphose/id6810578028"
+      },
+      {
+        "artistName": "J.K. Rowling",
+        "id": "1442071857",
+        "name": "Harry Potter et le Prisonnier d'Azkaban",
+        "releaseDate": "2017-05-11",
+        "kind": "audio-books",
+        "artistId": "79595314",
+        "artistUrl": "https://books.apple.com/fr/author/j-k-rowling/id79595314",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b8/0c/ac/b80cac9a-2a5c-5490-be82-7acf035ef5ae/9781781108789.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/harry-potter-et-le-prisonnier-dazkaban/id1442071857"
+      },
+      {
+        "artistName": "John Boyne",
+        "id": "1841378628",
+        "name": "Les Éléments",
+        "releaseDate": "2025-10-15",
+        "kind": "audio-books",
+        "artistId": "194324032",
+        "artistUrl": "https://books.apple.com/fr/author/john-boyne/id194324032",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/8f/29/448f2986-1f38-7b48-a315-2c29cc8b795d/9791035421441.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/les-%C3%A9l%C3%A9ments/id1841378628"
+      },
+      {
+        "artistName": "Freida McFadden",
+        "id": "6807900891",
+        "name": "Chère Debbie",
+        "releaseDate": "2026-10-07",
+        "kind": "audio-books",
+        "artistId": "1101564107",
+        "artistUrl": "https://books.apple.com/fr/author/freida-mcfadden/id1101564107",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/a0/ff/d2a0ffeb-d85a-4144-1a47-f9861002ef6e/9791036642067.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/ch%C3%A8re-debbie/id6807900891"
+      },
+      {
+        "artistName": "Marc Aurèle",
+        "id": "1891747674",
+        "name": "Pensées pour moi-même Marc Aurèle: Les 12 Livres Complets: La Nouvelle Traduction Moderne avec Analyses Approfondies de Son Stoïcisme et de Sa Philosophie (Traduit et Annoté) (Unabridged)",
+        "releaseDate": "2026-03-25",
+        "kind": "audio-books",
+        "artistId": "278132486",
+        "artistUrl": "https://books.apple.com/fr/author/marc-aur%C3%A8le/id278132486",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/71/30/45713095-863a-9057-888d-585d163f0fe2/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000049",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id50000049"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/pens%C3%A9es-pour-moi-m%C3%AAme-marc-aur%C3%A8le-les-12-livres-complets/id1891747674"
+      },
+      {
+        "artistName": "Nassim Nicholas Taleb",
+        "id": "1525384705",
+        "name": "Le Cygne noir : la puissance de l'imprévisible",
+        "releaseDate": "2020-08-12",
+        "kind": "audio-books",
+        "artistId": "264168974",
+        "artistUrl": "https://books.apple.com/fr/author/nassim-nicholas-taleb/id264168974",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/16/b5/71/16b571a4-3cab-03c1-5a65-1847c06f46cb/9791035402686.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000043",
+            "name": "Affaires",
+            "url": "https://itunes.apple.com/fr/genre/id50000043"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-cygne-noir-la-puissance-de-limpr%C3%A9visible/id1525384705"
+      },
+      {
+        "artistName": "Dan Brown",
+        "id": "1682441823",
+        "name": "Anges et Démons",
+        "releaseDate": "2023-05-10",
+        "kind": "audio-books",
+        "artistId": "1436734481",
+        "artistUrl": "https://books.apple.com/fr/author/dan-brown/id1436734481",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bf/b4/a8/bfb4a8bb-ccd1-4f76-73d9-f7ef9e1aa395/9791035412036.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/anges-et-d%C3%A9mons/id1682441823"
+      },
+      {
+        "artistName": "Claude Cancès",
+        "id": "1849358019",
+        "name": "Histoire du 36, Quai des Orfèvres",
+        "releaseDate": "2025-12-01",
+        "kind": "audio-books",
+        "artistId": "922494026",
+        "artistUrl": "https://books.apple.com/fr/author/claude-canc%C3%A8s/id922494026",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/90/7d/cb907d62-c38e-c032-7a6d-b1296ff54023/9782384496563.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/histoire-du-36-quai-des-orf%C3%A8vres/id1849358019"
+      },
+      {
+        "artistName": "Karine Giébel",
+        "id": "6777380325",
+        "name": "Purgatoire des innocents",
+        "releaseDate": "2026-11-19",
+        "kind": "audio-books",
+        "artistId": "476304180",
+        "artistUrl": "https://books.apple.com/fr/author/karine-gi%C3%A9bel/id476304180",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/17/47/9e1747dc-0f49-6346-c2a3-ed5d5d6be2cd/9791036653520.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/purgatoire-des-innocents/id6777380325"
+      },
+      {
+        "artistName": "David McCloskey",
+        "id": "1881655657",
+        "name": "Mission Langley",
+        "releaseDate": "2026-05-21",
+        "kind": "audio-books",
+        "artistId": "437014596",
+        "artistUrl": "https://books.apple.com/fr/author/david-mccloskey/id437014596",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/d9/1f/35d91f7e-494e-5744-257c-0f9869e39b73/9781004254286.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/mission-langley/id1881655657"
+      },
+      {
+        "artistName": "Juliette Cross",
+        "id": "6778872911",
+        "name": "L'oiseau de feu",
+        "releaseDate": "2026-07-10",
+        "kind": "audio-books",
+        "artistId": "907004694",
+        "artistUrl": "https://books.apple.com/fr/author/juliette-cross/id907004694",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/2d/f8/822df82d-9073-cd8c-e9a4-760f71ee0429/9782374348247.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/loiseau-de-feu/id6778872911"
+      },
+      {
+        "artistName": "Gabriel Perlemuter",
+        "id": "6829027839",
+        "name": "Le ventre en héritage - Pourquoi j'ai mal ? : Comprendre et soigner le syndrome de l'intestin irritable",
+        "releaseDate": "2026-12-03",
+        "kind": "audio-books",
+        "artistId": "496675006",
+        "artistUrl": "https://books.apple.com/fr/author/gabriel-perlemuter/id496675006",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/ba/69/2cba6994-d71a-645a-c573-1ac5482ca0fb/9791036659300.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-ventre-en-h%C3%A9ritage-pourquoi-jai-mal-comprendre-et/id6829027839"
+      },
+      {
+        "artistName": "Michel Moatti",
+        "id": "1786216787",
+        "name": "Tu n'auras pas peur",
+        "releaseDate": "2024-04-02",
+        "kind": "audio-books",
+        "artistId": "615049222",
+        "artistUrl": "https://books.apple.com/fr/author/michel-moatti/id615049222",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/6a/f4/146af4e7-337e-afb1-5d82-583d92406ec6/9782384490905.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/tu-nauras-pas-peur/id1786216787"
+      },
+      {
+        "artistName": "Fred Vargas",
+        "id": "1440365105",
+        "name": "Un peu plus loin sur la droite",
+        "releaseDate": "2016-06-29",
+        "kind": "audio-books",
+        "artistId": "330928799",
+        "artistUrl": "https://books.apple.com/fr/author/fred-vargas/id330928799",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/95/e5/9a/95e59a08-c3e8-b631-82f2-1741e673b442/9782356419620.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/un-peu-plus-loin-sur-la-droite/id1440365105"
+      },
+      {
+        "artistName": "Lilia Hassaine",
+        "id": "6779227585",
+        "name": "JE - Prix Goncourt des Lycéens 2026",
+        "releaseDate": "2026-08-20",
+        "kind": "audio-books",
+        "artistId": "1479241494",
+        "artistUrl": "https://books.apple.com/fr/author/lilia-hassaine/id1479241494",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/5b/af/585baf6f-f581-99a8-aee9-dbb23c1d5a78/9782073177216.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/je-prix-goncourt-des-lyc%C3%A9ens-2026/id6779227585"
+      },
+      {
+        "artistName": "Blake Pierce",
+        "id": "1471534464",
+        "name": "Le mensonge d’un voisin (Un mystère suspense psychologique Chloé Fine – Volume 2)",
+        "releaseDate": "2019-06-19",
+        "kind": "audio-books",
+        "artistId": "1061299863",
+        "artistUrl": "https://books.apple.com/fr/author/blake-pierce/id1061299863",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1a/31/8c/1a318cf1-2a7b-4553-8935-66ddc536526c/9781094300184_cover.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-mensonge-dun-voisin-un-myst%C3%A8re-suspense/id1471534464"
+      },
+      {
+        "artistName": "John Ronald Reuel Tolkien & Christopher Tolkien",
+        "id": "1587004775",
+        "name": "Le Silmarillion",
+        "releaseDate": "2021-10-14",
+        "kind": "audio-books",
+        "artistId": "1225273533",
+        "artistUrl": "https://books.apple.com/fr/author/john-ronald-reuel-tolkien/id1225273533",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/84/40/4e/84404e59-6ce2-7306-eb57-780143a745d9/9791035401870.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-silmarillion/id1587004775"
+      },
+      {
+        "artistName": "J.K. Rowling",
+        "id": "1442130738",
+        "name": "Harry Potter à L'école des Sorciers",
+        "releaseDate": "2017-05-11",
+        "kind": "audio-books",
+        "artistId": "79595314",
+        "artistUrl": "https://books.apple.com/fr/author/j-k-rowling/id79595314",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2a/5a/14/2a5a146d-5691-08c1-d3f7-edf6e0682573/9781781108765.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/harry-potter-%C3%A0-l%C3%A9cole-des-sorciers/id1442130738"
+      },
+      {
+        "artistName": "François-Henri Désérable",
+        "id": "6785878652",
+        "name": "Le Palais - Prix Renaudot 2026",
+        "releaseDate": "2026-08-20",
+        "kind": "audio-books",
+        "artistId": "626909893",
+        "artistUrl": "https://books.apple.com/fr/author/fran%C3%A7ois-henri-d%C3%A9s%C3%A9rable/id626909893",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/58/aa/19/58aa19be-742a-b19e-65d0-95af5af9bce6/9782073174574.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-palais-prix-renaudot-2026/id6785878652"
+      },
+      {
+        "artistName": "J.K. Rowling",
+        "id": "1442082219",
+        "name": "Harry Potter et la Chambre des Secrets",
+        "releaseDate": "2017-05-11",
+        "kind": "audio-books",
+        "artistId": "79595314",
+        "artistUrl": "https://books.apple.com/fr/author/j-k-rowling/id79595314",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1b/36/7f/1b367fac-c12b-1c21-aa3c-93318da1e088/9781781108772.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/harry-potter-et-la-chambre-des-secrets/id1442082219"
+      },
+      {
+        "artistName": "Suzanne Collins",
+        "id": "6830128020",
+        "name": "Hunger Games - Tome 1",
+        "releaseDate": "2026-11-24",
+        "kind": "audio-books",
+        "artistId": "110188933",
+        "artistUrl": "https://books.apple.com/fr/author/suzanne-collins/id110188933",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/8e/73/768e735f-37ce-21aa-cf83-2f56fade87e5/9791036655609.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/hunger-games-tome-1/id6830128020"
+      },
+      {
+        "artistName": "Salomé Saqué",
+        "id": "6834373971",
+        "name": "“C'est dans votre tête”",
+        "releaseDate": "2026-11-18",
+        "kind": "audio-books",
+        "artistId": "1653954192",
+        "artistUrl": "https://books.apple.com/fr/author/salom%C3%A9-saqu%C3%A9/id1653954192",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/c9/23/4fc923dd-cb48-fe21-5b85-ef138df2b8a6/9782330231910.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/cest-dans-votre-t%C3%AAte/id6834373971"
+      },
+      {
+        "artistName": "Paulo Coelho",
+        "id": "1543212712",
+        "name": "L'Alchimiste",
+        "releaseDate": "2020-12-04",
+        "kind": "audio-books",
+        "artistId": "2024311",
+        "artistUrl": "https://books.apple.com/fr/author/paulo-coelho/id2024311",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ea/eb/93/eaeb9397-c876-faa4-edbf-329d429ca400/9782072915611.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000056",
+            "name": "Santé et bien-être",
+            "url": "https://itunes.apple.com/fr/genre/id50000056"
+          },
+          {
+            "genreId": "50000053",
+            "name": "Religion et spiritualité",
+            "url": "https://itunes.apple.com/fr/genre/id50000053"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/lalchimiste/id1543212712"
+      },
+      {
+        "artistName": "Freida McFadden",
+        "id": "1797274940",
+        "name": "La Prof",
+        "releaseDate": "2025-04-16",
+        "kind": "audio-books",
+        "artistId": "1101564107",
+        "artistUrl": "https://books.apple.com/fr/author/freida-mcfadden/id1101564107",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/71/67/2871671a-7b67-5f6a-212a-87ed13c648ff/9791036641138.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-prof/id1797274940"
+      },
+      {
+        "artistName": "Camilla Läckberg",
+        "id": "6815112476",
+        "name": "La Pleureuse",
+        "releaseDate": "2026-10-07",
+        "kind": "audio-books",
+        "artistId": "271415883",
+        "artistUrl": "https://books.apple.com/fr/author/camilla-l%C3%A4ckberg/id271415883",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/ab/4e/02ab4ece-9256-197a-1ea4-8c4f76de95a9/9782330231286.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-pleureuse/id6815112476"
+      },
+      {
+        "artistName": "Lyla Mars & Hugo Publishing",
+        "id": "1869384260",
+        "name": "Our Vicious Lies",
+        "releaseDate": "2026-02-24",
+        "kind": "audio-books",
+        "artistId": "1547976547",
+        "artistUrl": "https://books.apple.com/fr/author/lyla-mars/id1547976547",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/47/77/43477798-ee28-2159-817f-cd4abfed2a09/9791042906184.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/our-vicious-lies/id1869384260"
+      },
+      {
+        "artistName": "Lian Hearn",
+        "id": "1441911887",
+        "name": "Le Clan des Otori (Tome 3) - La clarté de la lune",
+        "releaseDate": "2007-02-15",
+        "kind": "audio-books",
+        "artistId": "2732848",
+        "artistUrl": "https://books.apple.com/fr/author/lian-hearn/id2732848",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/52/f2/71/52f271ce-2b9c-bf4b-14e3-a8dcffb0f060/9782075005753.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-clan-des-otori-tome-3-la-clart%C3%A9-de-la-lune/id1441911887"
+      },
+      {
+        "artistName": "Elif Shafak",
+        "id": "1857671691",
+        "name": "Les fleuves du ciel",
+        "releaseDate": "2026-02-20",
+        "kind": "audio-books",
+        "artistId": "250404008",
+        "artistUrl": "https://books.apple.com/fr/author/elif-shafak/id250404008",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/f2/7e/0cf27e1b-3aee-54bb-d0fd-23917627d99d/9782073139634.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/les-fleuves-du-ciel/id1857671691"
+      },
+      {
+        "artistName": "Natacha Calestrémé",
+        "id": "1494132920",
+        "name": "La clé de votre énergie. 22 protocoles pour vous libérer émotionnellement",
+        "releaseDate": "2020-01-30",
+        "kind": "audio-books",
+        "artistId": "477710379",
+        "artistUrl": "https://books.apple.com/fr/author/natacha-calestr%C3%A9m%C3%A9/id477710379",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/d3/75/a3d375b2-ee45-75f7-23a7-8bcfc9825236/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000056",
+            "name": "Santé et bien-être",
+            "url": "https://itunes.apple.com/fr/genre/id50000056"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000057",
+            "name": "Sports",
+            "url": "https://itunes.apple.com/fr/genre/id50000057"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-cl%C3%A9-de-votre-%C3%A9nergie-22-protocoles-pour-vous/id1494132920"
+      },
+      {
+        "artistName": "Laurent Gounelle",
+        "id": "6810988615",
+        "name": "La vie est une grande aventure",
+        "releaseDate": "2026-10-07",
+        "kind": "audio-books",
+        "artistId": "380641608",
+        "artistUrl": "https://books.apple.com/fr/author/laurent-gounelle/id380641608",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/e0/6f/80e06fe2-45b7-9e24-4916-2be5040eb3b6/9791035426507-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-vie-est-une-grande-aventure/id6810988615"
+      },
+      {
+        "artistName": "Jean-Christophe Grangé",
+        "id": "6788476743",
+        "name": "Tokyorama",
+        "releaseDate": "2026-10-01",
+        "kind": "audio-books",
+        "artistId": "269443337",
+        "artistUrl": "https://books.apple.com/fr/author/jean-christophe-grang%C3%A9/id269443337",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/13/43/f7/1343f788-7092-d35f-4203-55921b92f26b/9791035424282-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/tokyorama/id6788476743"
+      },
+      {
+        "artistName": "Sam Dit Bien",
+        "id": "1775534283",
+        "name": "TON ENFANT EST HYPERACTIF… OU PAS [Your Child Is Hyperactive… or Not]: 10 Règles à respecter avant de diagnostiquer [10 Rules to Follow Before Diagnosing] (Unabridged)",
+        "releaseDate": "2026-05-02",
+        "kind": "audio-books",
+        "artistId": "1773062664",
+        "artistUrl": "https://books.apple.com/fr/author/sam-dit-bien/id1773062664",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/92/bf/5f/92bf5f8f-10d1-6ad8-e798-e2097fdef759/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000056",
+            "name": "Santé et bien-être",
+            "url": "https://itunes.apple.com/fr/genre/id50000056"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/ton-enfant-est-hyperactif-ou-pas-your-child-is-hyperactive/id1775534283"
+      },
+      {
+        "artistName": "Albert Camus",
+        "id": "1441911946",
+        "name": "L'Étranger",
+        "releaseDate": "2015-05-18",
+        "kind": "audio-books",
+        "artistId": "57528162",
+        "artistUrl": "https://books.apple.com/fr/author/albert-camus/id57528162",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/c0/a7/75/c0a77556-8704-92a2-64f2-16a9f324588d/9782072310102.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/l%C3%A9tranger/id1441911946"
+      },
+      {
+        "artistName": "Nicolas Sarkozy",
+        "id": "1856498522",
+        "name": "Le Journal d'un prisonnier",
+        "releaseDate": "2025-12-10",
+        "kind": "audio-books",
+        "artistId": "280837854",
+        "artistUrl": "https://books.apple.com/fr/author/nicolas-sarkozy/id280837854",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/73/d9/5c73d9ef-a79e-d3ee-aa16-6729d278e899/9791035422905-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000042",
+            "name": "Biographies et mémoires",
+            "url": "https://itunes.apple.com/fr/genre/id50000042"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-journal-dun-prisonnier/id1856498522"
+      },
+      {
+        "artistName": "Michael Morpurgo",
+        "id": "1516099639",
+        "name": "Le royaume de Kensuké",
+        "releaseDate": "2020-06-03",
+        "kind": "audio-books",
+        "artistId": "72947175",
+        "artistUrl": "https://books.apple.com/fr/author/michael-morpurgo/id72947175",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/04/3a/64/043a6474-a70a-12a9-fa61-71a587b30377/9782075003193.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-royaume-de-kensuk%C3%A9/id1516099639"
+      },
+      {
+        "artistName": "Eric Giacometti & Jacques Ravenne",
+        "id": "1254028008",
+        "name": "Le temple noir: Antoine Marcas 9",
+        "releaseDate": "2026-09-09",
+        "kind": "audio-books",
+        "artistId": "476284510",
+        "artistUrl": "https://books.apple.com/fr/author/eric-giacometti/id476284510",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/1b/7f/271b7f7a-6d21-d28d-99d4-ea9328f62cf3/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-temple-noir-antoine-marcas-9/id1254028008"
+      },
+      {
+        "artistName": "John Ronald Reuel Tolkien & Christopher Tolkien",
+        "id": "1647209761",
+        "name": "Contes et légendes inachevés",
+        "releaseDate": "2022-10-26",
+        "kind": "audio-books",
+        "artistId": "1225273533",
+        "artistUrl": "https://books.apple.com/fr/author/john-ronald-reuel-tolkien/id1225273533",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5e/6c/05/5e6c05eb-1c6e-cddd-3744-5db8e491a874/9791035411862.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/contes-et-l%C3%A9gendes-inachev%C3%A9s/id1647209761"
+      },
+      {
+        "artistName": "John Ronald Reuel Tolkien",
+        "id": "1440361571",
+        "name": "Le Seigneur des Anneaux 1 - La Fraternité de l'Anneau",
+        "releaseDate": "2018-02-14",
+        "kind": "audio-books",
+        "artistId": "1225273533",
+        "artistUrl": "https://books.apple.com/fr/author/john-ronald-reuel-tolkien/id1225273533",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/cc/01/4f/cc014f7f-13ab-a126-10dc-904697678b45/9782367625218.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-seigneur-des-anneaux-1-la-fraternit%C3%A9-de-lanneau/id1440361571"
+      },
+      {
+        "artistName": "Christopher Paolini",
+        "id": "1529862053",
+        "name": "Eragon 4 - L'Héritage",
+        "releaseDate": "2020-09-16",
+        "kind": "audio-books",
+        "artistId": "3263149",
+        "artistUrl": "https://books.apple.com/fr/author/christopher-paolini/id3263149",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e1/33/ed/e133edce-690a-7339-da49-1fb260aa6e46/9791035403379.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/eragon-4-lh%C3%A9ritage/id1529862053"
+      },
+      {
+        "artistName": "Pierre Lemaitre",
+        "id": "1440362905",
+        "name": "Couleurs de l'incendie",
+        "releaseDate": "2018-01-17",
+        "kind": "audio-books",
+        "artistId": "373392577",
+        "artistUrl": "https://books.apple.com/fr/author/pierre-lemaitre/id373392577",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/30/81/fc/3081fcf7-9ed5-fd20-be90-353f16fb9203/9782367625317.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/couleurs-de-lincendie/id1440362905"
+      },
+      {
+        "artistName": "Vi Keeland & Penelope Ward",
+        "id": "1631118522",
+        "name": "Bien à vous (Unabridged)",
+        "releaseDate": "2022-06-22",
+        "kind": "audio-books",
+        "artistId": "639401764",
+        "artistUrl": "https://books.apple.com/fr/author/vi-keeland/id639401764",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/51/24/895124e2-3ffa-bfa7-4965-a509652e0853/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/bien-%C3%A0-vous-unabridged/id1631118522"
+      },
+      {
+        "artistName": "Robert McCammon",
+        "id": "1889882201",
+        "name": "L'Heure du loup (Volume 1)",
+        "releaseDate": "2026-05-29",
+        "kind": "audio-books",
+        "artistId": "358477430",
+        "artistUrl": "https://books.apple.com/fr/author/robert-mccammon/id358477430",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/9f/a6/1c9fa6c1-053b-6a7d-ce99-83ec6786a3df/9782384497164.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/lheure-du-loup-volume-1/id1889882201"
+      },
+      {
+        "artistName": "Suzanne Collins",
+        "id": "6830127964",
+        "name": "Hunger Games - Tome 3 : La révolte",
+        "releaseDate": "2026-11-24",
+        "kind": "audio-books",
+        "artistId": "110188933",
+        "artistUrl": "https://books.apple.com/fr/author/suzanne-collins/id110188933",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/ff/d3/5effd345-0a75-3d98-ecbd-7a7fdfcfac3b/9791036655623.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/hunger-games-tome-3-la-r%C3%A9volte/id6830127964"
+      },
+      {
+        "artistName": "Eckhart Tolle",
+        "id": "1747298020",
+        "name": "Le Pouvoir du moment présent",
+        "releaseDate": "2024-06-06",
+        "kind": "audio-books",
+        "artistId": "2063449",
+        "artistUrl": "https://books.apple.com/fr/author/eckhart-tolle/id2063449",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/06/b0/c4/06b0c483-5f4a-d74a-dd87-86235d138c71/9791035413323.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000056",
+            "name": "Santé et bien-être",
+            "url": "https://itunes.apple.com/fr/genre/id50000056"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-pouvoir-du-moment-pr%C3%A9sent/id1747298020"
+      },
+      {
+        "artistName": "Stephen King",
+        "id": "1457313138",
+        "name": "L'Outsider",
+        "releaseDate": "2019-04-17",
+        "kind": "audio-books",
+        "artistId": "2024797",
+        "artistUrl": "https://books.apple.com/fr/author/stephen-king/id2024797",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/72/ba/20/72ba2033-7d89-a238-ea55-d21399b8e639/9782367628905.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/loutsider/id1457313138"
+      },
+      {
+        "artistName": "Sarah J. Maas",
+        "id": "1687102839",
+        "name": "Un palais de glace et de lumière",
+        "releaseDate": "2023-09-27",
+        "kind": "audio-books",
+        "artistId": "535404063",
+        "artistUrl": "https://books.apple.com/fr/author/sarah-j-maas/id535404063",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/bb/86/40bb8663-c899-99ef-4c0b-d61c8d178417/9791035414481-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/un-palais-de-glace-et-de-lumi%C3%A8re/id1687102839"
+      },
+      {
+        "artistName": "Kamel Daoud",
+        "id": "1755772461",
+        "name": "Houris - Prix Goncourt 2024",
+        "releaseDate": "2024-08-15",
+        "kind": "audio-books",
+        "artistId": "619363550",
+        "artistUrl": "https://books.apple.com/fr/author/kamel-daoud/id619363550",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/7c/c4/e97cc467-1bdf-d895-8be2-8ec7a619636f/9782073098580.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/houris-prix-goncourt-2024/id1755772461"
+      },
+      {
+        "artistName": "Laurie Gilmore",
+        "id": "1842810959",
+        "name": "La Ferme des sapins de Noël",
+        "releaseDate": "2025-11-05",
+        "kind": "audio-books",
+        "artistId": "1669930291",
+        "artistUrl": "https://books.apple.com/fr/author/laurie-gilmore/id1669930291",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/ee/61/7cee612e-6070-3e96-c459-3cb12e30b427/9791033926221.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-ferme-des-sapins-de-no%C3%ABl/id1842810959"
+      },
+      {
+        "artistName": "Helly Clark",
+        "id": "6821284592",
+        "name": "The Exhumers",
+        "releaseDate": "2026-11-12",
+        "kind": "audio-books",
+        "artistId": "6812689937",
+        "artistUrl": "https://books.apple.com/fr/author/helly-clark/id6812689937",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/20/bf/0d20bf62-4577-8c80-5b0b-46c647af59a4/9791036657863.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/the-exhumers/id6821284592"
+      },
+      {
+        "artistName": "Antoine de Saint-Exupéry",
+        "id": "1441911754",
+        "name": "Terre des hommes",
+        "releaseDate": "2008-09-04",
+        "kind": "audio-books",
+        "artistId": "1436411388",
+        "artistUrl": "https://books.apple.com/fr/author/antoine-de-saint-exup%C3%A9ry/id1436411388",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1b/c1/85/1bc1855e-953f-222b-d7d1-9e116b784d0a/9782072286971.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/terre-des-hommes/id1441911754"
+      },
+      {
+        "artistName": "Morgan Rice",
+        "id": "1523136345",
+        "name": "Le Poids de l’Honneur (Rois et Sorciers – Livre 3)",
+        "releaseDate": "2020-06-17",
+        "kind": "audio-books",
+        "artistId": "417552527",
+        "artistUrl": "https://books.apple.com/fr/author/morgan-rice/id417552527",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6e/a7/a1/6ea7a164-4999-db96-cd30-dce77343c485/9781094314594_cover.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-poids-de-lhonneur-rois-et-sorciers-livre-3/id1523136345"
+      },
+      {
+        "artistName": "Christian Bobin",
+        "id": "1471550275",
+        "name": "La folle allure",
+        "releaseDate": "2019-08-06",
+        "kind": "audio-books",
+        "artistId": "518580305",
+        "artistUrl": "https://books.apple.com/fr/author/christian-bobin/id518580305",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/ab/70/41ab70d3-aa73-4bb7-d7b0-4f6ae4985280/9782072851728.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000053",
+            "name": "Religion et spiritualité",
+            "url": "https://itunes.apple.com/fr/genre/id50000053"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-folle-allure/id1471550275"
+      },
+      {
+        "artistName": "I. A. Dice",
+        "id": "6820019017",
+        "name": "Les Frères Hayes - Tome 1 - Too Much",
+        "releaseDate": "2026-11-05",
+        "kind": "audio-books",
+        "artistId": "1655788615",
+        "artistUrl": "https://books.apple.com/fr/author/i-a-dice/id1655788615",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e0/31/fb/e031fbbd-dd93-b5f7-a700-858068b70afa/9782387073341.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/les-fr%C3%A8res-hayes-tome-1-too-much/id6820019017"
+      },
+      {
+        "artistName": "Natacha Calestrémé",
+        "id": "1834118990",
+        "name": "Plus jamais seul. L'expérience",
+        "releaseDate": "2025-09-03",
+        "kind": "audio-books",
+        "artistId": "477710379",
+        "artistUrl": "https://books.apple.com/fr/author/natacha-calestr%C3%A9m%C3%A9/id477710379",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/55/00/19550096-72a4-8bb4-f7f9-e4e591413f8b/9791033925644.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000056",
+            "name": "Santé et bien-être",
+            "url": "https://itunes.apple.com/fr/genre/id50000056"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/plus-jamais-seul-lexp%C3%A9rience/id1834118990"
+      },
+      {
+        "artistName": "David Foenkinos",
+        "id": "1881675884",
+        "name": "Je suis drôle",
+        "releaseDate": "2026-04-02",
+        "kind": "audio-books",
+        "artistId": "423337296",
+        "artistUrl": "https://books.apple.com/fr/author/david-foenkinos/id423337296",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fc/8d/fe/fc8dfe87-3078-e76c-dbad-3ec57ec9e16d/9782073160645.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/je-suis-dr%C3%B4le/id1881675884"
+      },
+      {
+        "artistName": "Christian Bobin",
+        "id": "1441911845",
+        "name": "La part manquante",
+        "releaseDate": "2007-05-10",
+        "kind": "audio-books",
+        "artistId": "518580305",
+        "artistUrl": "https://books.apple.com/fr/author/christian-bobin/id518580305",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/ee/da/7feeda81-838a-ea06-68d3-7f98719c8a89/9782072301582.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-part-manquante/id1441911845"
+      },
+      {
+        "artistName": "Maud Ankaoua",
+        "id": "1605349239",
+        "name": "Respire !",
+        "releaseDate": "2021-07-08",
+        "kind": "audio-books",
+        "artistId": "1282140052",
+        "artistUrl": "https://books.apple.com/fr/author/maud-ankaoua/id1282140052",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b9/a0/1a/b9a01a77-c6cd-e653-296c-a86de574defa/9791036617683.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/respire/id1605349239"
+      },
+      {
+        "artistName": "Marie Vareille",
+        "id": "1870515790",
+        "name": "Nous qui avons connu Solange",
+        "releaseDate": "2026-03-11",
+        "kind": "audio-books",
+        "artistId": "884947563",
+        "artistUrl": "https://books.apple.com/fr/author/marie-vareille/id884947563",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/a5/ac/4aa5acb3-2f7f-363d-cc99-4e948244cd50/9791035423391.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/nous-qui-avons-connu-solange/id1870515790"
+      },
+      {
+        "artistName": "Julian Jackson",
+        "id": "6808544750",
+        "name": "La Chute. France, 1940",
+        "releaseDate": "2026-10-12",
+        "kind": "audio-books",
+        "artistId": "62951791",
+        "artistUrl": "https://books.apple.com/fr/author/julian-jackson/id62951791",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/dc/e2/47dce2e6-36af-9e23-9609-690c54d93641/9782387072641.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000049",
+            "name": "Histoire",
+            "url": "https://itunes.apple.com/fr/genre/id50000049"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-chute-france-1940/id6808544750"
+      },
+      {
+        "artistName": "Freya Sampson",
+        "id": "1720366408",
+        "name": "La bibliothèque des petits miracles",
+        "releaseDate": "2023-09-21",
+        "kind": "audio-books",
+        "artistId": "908567542",
+        "artistUrl": "https://books.apple.com/fr/author/freya-sampson/id908567542",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fe/a7/a9/fea7a944-9582-f515-f9a3-66e913c6983b/9781004143405.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-biblioth%C3%A8que-des-petits-miracles/id1720366408"
+      },
+      {
+        "artistName": "Eric Fouassier",
+        "id": "1573825552",
+        "name": "Le Bureau des affaires occultes",
+        "releaseDate": "2021-07-01",
+        "kind": "audio-books",
+        "artistId": "491688579",
+        "artistUrl": "https://books.apple.com/fr/author/eric-fouassier/id491688579",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/76/f6/15/76f615a8-1a95-a657-6424-ad701f0ef7c0/9791036618185.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-bureau-des-affaires-occultes/id1573825552"
+      },
+      {
+        "artistName": "Fédor Dostoïevski",
+        "id": "1056669181",
+        "name": "Crime et châtiment",
+        "releaseDate": "2015-07-30",
+        "kind": "audio-books",
+        "artistId": "49949629",
+        "artistUrl": "https://books.apple.com/fr/author/f%C3%A9dor-dosto%C3%AFevski/id49949629",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/4f/20/344f20bb-cc9b-dc7d-b643-aead959cdae2/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000045",
+            "name": "Classiques",
+            "url": "https://itunes.apple.com/fr/genre/id50000045"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/crime-et-ch%C3%A2timent/id1056669181"
+      },
+      {
+        "artistName": "Robin Hobb",
+        "id": "1221919109",
+        "name": "La reine solitaire: L'Assassin Royal 6",
+        "releaseDate": "2017-03-30",
+        "kind": "audio-books",
+        "artistId": "309950718",
+        "artistUrl": "https://books.apple.com/fr/author/robin-hobb/id309950718",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/ce/65/a5ce65f1-93b3-9294-ba31-d462edd8732c/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-reine-solitaire-lassassin-royal-6/id1221919109"
+      },
+      {
+        "artistName": "Franck Thilliez",
+        "id": "1563865320",
+        "name": "1991",
+        "releaseDate": "2021-05-06",
+        "kind": "audio-books",
+        "artistId": "416100063",
+        "artistUrl": "https://books.apple.com/fr/author/franck-thilliez/id416100063",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8f/7e/b0/8f7eb059-b1f2-9531-c21b-4b578f16b0b0/9791036615962.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/1991/id1563865320"
+      },
+      {
+        "artistName": "Agatha Christie",
+        "id": "1555018762",
+        "name": "Ils étaient dix",
+        "releaseDate": "2021-03-17",
+        "kind": "audio-books",
+        "artistId": "2035795",
+        "artistUrl": "https://books.apple.com/fr/author/agatha-christie/id2035795",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/11/b7/c8/11b7c87d-5d6c-40b1-f89d-87b07a0ed870/9791035405298.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/ils-%C3%A9taient-dix/id1555018762"
+      },
+      {
+        "artistName": "Sigmund Freud",
+        "id": "381614727",
+        "name": "Le Moi et le Ça",
+        "releaseDate": "2024-12-03",
+        "kind": "audio-books",
+        "artistId": "122049187",
+        "artistUrl": "https://books.apple.com/fr/author/sigmund-freud/id122049187",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/03/8a/91038a69-2a0a-e75f-9961-5ef1481258bd/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000052",
+            "name": "Essais et sciences humaines",
+            "url": "https://itunes.apple.com/fr/genre/id50000052"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000056",
+            "name": "Santé et bien-être",
+            "url": "https://itunes.apple.com/fr/genre/id50000056"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-moi-et-le-%C3%A7a/id381614727"
+      },
+      {
+        "artistName": "Robert Greene",
+        "id": "1486144405",
+        "name": "Les lois de la nature humaine",
+        "releaseDate": "2019-11-20",
+        "kind": "audio-books",
+        "artistId": "2722791",
+        "artistUrl": "https://books.apple.com/fr/author/robert-greene/id2722791",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/63/09/1d/63091d62-e117-e840-a939-c9adf8dbc194/9791035400767.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000056",
+            "name": "Santé et bien-être",
+            "url": "https://itunes.apple.com/fr/genre/id50000056"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000043",
+            "name": "Affaires",
+            "url": "https://itunes.apple.com/fr/genre/id50000043"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/les-lois-de-la-nature-humaine/id1486144405"
+      },
+      {
+        "artistName": "Blake Pierce",
+        "id": "1476943387",
+        "name": "Si elle voyait (Un mystère Kate Wise—Volume 2)",
+        "releaseDate": "2019-08-20",
+        "kind": "audio-books",
+        "artistId": "1061299863",
+        "artistUrl": "https://books.apple.com/fr/author/blake-pierce/id1061299863",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f2/f0/37/f2f0375a-14c9-9827-9aab-2c3d2fcfd4ac/9781094300788_cover.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000051",
+            "name": "Policier et suspense",
+            "url": "https://itunes.apple.com/fr/genre/id50000051"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/si-elle-voyait-un-myst%C3%A8re-kate-wise-volume-2/id1476943387"
+      },
+      {
+        "artistName": "Pierre Lemaitre",
+        "id": "1784684997",
+        "name": "Un avenir radieux",
+        "releaseDate": "2025-01-21",
+        "kind": "audio-books",
+        "artistId": "373392577",
+        "artistUrl": "https://books.apple.com/fr/author/pierre-lemaitre/id373392577",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/ec/4a/d2ec4ab6-efb2-8b2b-9669-aab0566be92a/9791035418311.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/un-avenir-radieux/id1784684997"
+      },
+      {
+        "artistName": "Nine Gorman",
+        "id": "6810989085",
+        "name": "Anderson - En Tandem",
+        "releaseDate": "2026-11-18",
+        "kind": "audio-books",
+        "artistId": "1286851069",
+        "artistUrl": "https://books.apple.com/fr/author/nine-gorman/id1286851069",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/85/db/7185dbf2-63ac-d55d-98d2-ba7fb64e15f1/9791035426620-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/anderson-en-tandem/id6810989085"
+      },
+      {
+        "artistName": "Anna Todd",
+        "id": "988932942",
+        "name": "After. Saison 4",
+        "releaseDate": "2015-04-02",
+        "kind": "audio-books",
+        "artistId": "887010412",
+        "artistUrl": "https://books.apple.com/fr/author/anna-todd/id887010412",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/a9/53/eea9530f-65e4-d642-e239-7627efc590c5/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/after-saison-4/id988932942"
+      },
+      {
+        "artistName": "Voltaire",
+        "id": "1424994764",
+        "name": "Candide ou L'optimisme",
+        "releaseDate": "2018-08-05",
+        "kind": "audio-books",
+        "artistId": "1424994774",
+        "artistUrl": "https://books.apple.com/fr/author/voltaire/id1424994774",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4e/fc/84/4efc844e-9ceb-347f-ae59-3a9b3cd91645/9782378981495.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000045",
+            "name": "Classiques",
+            "url": "https://itunes.apple.com/fr/genre/id50000045"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/candide-ou-loptimisme/id1424994764"
+      },
+      {
+        "artistName": "Christopher Paolini",
+        "id": "1486567964",
+        "name": "Eragon 3 - Brisingr",
+        "releaseDate": "2019-11-27",
+        "kind": "audio-books",
+        "artistId": "3263149",
+        "artistUrl": "https://books.apple.com/fr/author/christopher-paolini/id3263149",
+        "contentAdvisoryRating": "Explict",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/a6/e1/7f/a6e17fdc-60af-35cd-a7f5-ee7c14703e29/9791035400460.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/eragon-3-brisingr/id1486567964"
+      },
+      {
+        "artistName": "Marc Levy",
+        "id": "1650785353",
+        "name": "Éteignez tout et la vie s'allume",
+        "releaseDate": "2022-11-22",
+        "kind": "audio-books",
+        "artistId": "286592678",
+        "artistUrl": "https://books.apple.com/fr/author/marc-levy/id286592678",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0e/00/08/0e00089a-2346-4997-9a30-9e1cb4224b89/9791036626081.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/%C3%A9teignez-tout-et-la-vie-sallume/id1650785353"
+      },
+      {
+        "artistName": "Albert Uderzo & René Goscinny",
+        "id": "1650413433",
+        "name": "Astérix et Cléopatre",
+        "releaseDate": "2022-11-09",
+        "kind": "audio-books",
+        "artistId": "407226596",
+        "artistUrl": "https://books.apple.com/fr/author/albert-uderzo/id407226596",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/53/0d/77/530d772f-dae7-9fd9-d77d-d0a8451f4f65/9791035412012.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000046",
+            "name": "Comédie",
+            "url": "https://itunes.apple.com/fr/genre/id50000046"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/ast%C3%A9rix-et-cl%C3%A9opatre/id1650413433"
+      },
+      {
+        "artistName": "Ken Follett",
+        "id": "1463397823",
+        "name": "Le Vol du Frelon",
+        "releaseDate": "2019-06-05",
+        "kind": "audio-books",
+        "artistId": "41828779",
+        "artistUrl": "https://books.apple.com/fr/author/ken-follett/id41828779",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/90/b6/3c/90b63c7e-137b-3e03-a39c-e6fe4bf7ce70/9782367626499.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-vol-du-frelon/id1463397823"
+      },
+      {
+        "artistName": "Virginie Grimaldi",
+        "id": "1535977874",
+        "name": "Et que ne durent que les moments doux",
+        "releaseDate": "2020-11-12",
+        "kind": "audio-books",
+        "artistId": "958093226",
+        "artistUrl": "https://books.apple.com/fr/author/virginie-grimaldi/id958093226",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/39/b5/6e/39b56e5d-6ec2-48d1-abc6-30033c89d845/9791035404116.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000069",
+            "name": "Romance",
+            "url": "https://itunes.apple.com/fr/genre/id50000069"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/et-que-ne-durent-que-les-moments-doux/id1535977874"
+      },
+      {
+        "artistName": "Philip Roth",
+        "id": "1470066356",
+        "name": "Le complot contre l'Amérique",
+        "releaseDate": "2019-06-28",
+        "kind": "audio-books",
+        "artistId": "2079982",
+        "artistUrl": "https://books.apple.com/fr/author/philip-roth/id2079982",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ce/55/1d/ce551d07-7844-1165-c69c-bc200e5d09ab/9782072852138.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-complot-contre-lam%C3%A9rique/id1470066356"
+      },
+      {
+        "artistName": "Guy de Maupassant",
+        "id": "630992469",
+        "name": "Pierre et Jean",
+        "releaseDate": "2026-10-13",
+        "kind": "audio-books",
+        "artistId": "64434751",
+        "artistUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/78/55/1a/78551ae5-3788-0dfe-1947-2ef7ebd61c19/itunes.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000045",
+            "name": "Classiques",
+            "url": "https://itunes.apple.com/fr/genre/id50000045"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/pierre-et-jean/id630992469"
+      },
+      {
+        "artistName": "Patrick Modiano",
+        "id": "1441911843",
+        "name": "Dora Bruder",
+        "releaseDate": "2006-02-16",
+        "kind": "audio-books",
+        "artistId": "135135429",
+        "artistUrl": "https://books.apple.com/fr/author/patrick-modiano/id135135429",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8a/e5/5b/8ae55b57-0a12-78b7-1dda-6993eb533624/9782072288524.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/dora-bruder/id1441911843"
+      },
+      {
+        "artistName": "Pierre Lemaitre",
+        "id": "1440356207",
+        "name": "Alex",
+        "releaseDate": "2011-03-16",
+        "kind": "audio-books",
+        "artistId": "373392577",
+        "artistUrl": "https://books.apple.com/fr/author/pierre-lemaitre/id373392577",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3d/61/be/3d61be7e-2bc7-9562-f6a8-90df24373c91/9782356413567.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/alex/id1440356207"
+      },
+      {
+        "artistName": "Colleen Hoover",
+        "id": "1656297029",
+        "name": "Verity",
+        "releaseDate": "2022-12-15",
+        "kind": "audio-books",
+        "artistId": "546189032",
+        "artistUrl": "https://books.apple.com/fr/author/colleen-hoover/id546189032",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/40/ef/da/40efda88-49f4-a5ec-814c-6703689e539b/9791036624001.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/verity/id1656297029"
+      },
+      {
+        "artistName": "John Ronald Reuel Tolkien",
+        "id": "1564091425",
+        "name": "Les Enfants de Húrin",
+        "releaseDate": "2021-05-26",
+        "kind": "audio-books",
+        "artistId": "1225273533",
+        "artistUrl": "https://books.apple.com/fr/author/john-ronald-reuel-tolkien/id1225273533",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/58/cd/4158cd8d-5f16-c929-bb6d-bd1cc27cd092/9791035405410.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000055",
+            "name": "SF et fantasy",
+            "url": "https://itunes.apple.com/fr/genre/id50000055"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          },
+          {
+            "genreId": "50000044",
+            "name": "Jeunesse",
+            "url": "https://itunes.apple.com/fr/genre/id50000044"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/les-enfants-de-h%C3%BArin/id1564091425"
+      },
+      {
+        "artistName": "Christian Jacq",
+        "id": "1154615584",
+        "name": "Le moine et le vénérable",
+        "releaseDate": "2016-10-06",
+        "kind": "audio-books",
+        "artistId": "192300525",
+        "artistUrl": "https://books.apple.com/fr/author/christian-jacq/id192300525",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/05/ce/b105ce95-2600-8d12-eef4-4f06acf10602/rm_image.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/le-moine-et-le-v%C3%A9n%C3%A9rable/id1154615584"
+      },
+      {
+        "artistName": "Angélina DELCROIX",
+        "id": "1797034286",
+        "name": "Mémoires d'un expert psychiatre",
+        "releaseDate": "2025-03-27",
+        "kind": "audio-books",
+        "artistId": "1242470849",
+        "artistUrl": "https://books.apple.com/fr/author/ang%C3%A9lina-delcroix/id1242470849",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/0b/e0/550be05b-3bff-b665-8f3c-9dfc4011d5e2/9781004199792.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/m%C3%A9moires-dun-expert-psychiatre/id1797034286"
+      },
+      {
+        "artistName": "David Foenkinos",
+        "id": "1441911827",
+        "name": "La délicatesse",
+        "releaseDate": "2013-01-31",
+        "kind": "audio-books",
+        "artistId": "423337296",
+        "artistUrl": "https://books.apple.com/fr/author/david-foenkinos/id423337296",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/5b/a5/085ba59b-7fd3-d551-fd07-c68fa6d8611c/9782072483561.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-d%C3%A9licatesse/id1441911827"
+      },
+      {
+        "artistName": "Patrick Modiano",
+        "id": "1708232365",
+        "name": "La danseuse",
+        "releaseDate": "2023-10-05",
+        "kind": "audio-books",
+        "artistId": "135135429",
+        "artistUrl": "https://books.apple.com/fr/author/patrick-modiano/id135135429",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/83/d0/8c/83d08ca2-60b9-0bfa-bbb9-c5b14e0ec1d4/9782073052605.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/la-danseuse/id1708232365"
+      },
+      {
+        "artistName": "Neale Donald Walsch",
+        "id": "1895141559",
+        "name": "Conversations avec Dieu : un dialogue hors du commun, Tome 2",
+        "releaseDate": "2026-02-01",
+        "kind": "audio-books",
+        "artistId": "2038797",
+        "artistUrl": "https://books.apple.com/fr/author/neale-donald-walsch/id2038797",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/2d/37/7f2d379d-b3d1-eaec-720a-87f6c32a6205/9781628611410.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000053",
+            "name": "Religion et spiritualité",
+            "url": "https://itunes.apple.com/fr/genre/id50000053"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/conversations-avec-dieu-un-dialogue-hors-du-commun-tome-2/id1895141559"
+      },
+      {
+        "artistName": "Robert Galbraith",
+        "id": "6810577897",
+        "name": "Tombeau ouvert",
+        "releaseDate": "2026-12-02",
+        "kind": "audio-books",
+        "artistId": "555658221",
+        "artistUrl": "https://books.apple.com/fr/author/robert-galbraith/id555658221",
+        "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/24/cb/98/24cb98a3-615c-a859-6b18-b7e2c9c1ecac/9791035422912-001-y.jpg/100x100bb.png",
+        "genres": [
+          {
+            "genreId": "50000040",
+            "name": "Romans et littérature",
+            "url": "https://itunes.apple.com/fr/genre/id50000040"
+          },
+          {
+            "genreId": "50000024",
+            "name": "Livres audio",
+            "url": "https://itunes.apple.com/fr/genre/id50000024"
+          }
+        ],
+        "url": "https://books.apple.com/fr/audiobook/tombeau-ouvert/id6810577897"
+      }
+    ]
+  }
+}
