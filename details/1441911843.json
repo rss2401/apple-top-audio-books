@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 135135429,
+      "collectionId": 1441911843,
+      "artistName": "Patrick Modiano",
+      "collectionName": "Dora Bruder",
+      "collectionCensoredName": "Dora Bruder",
+      "artistViewUrl": "https://books.apple.com/fr/author/patrick-modiano/id135135429?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/dora-bruder/id1441911843?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8a/e5/5b/8ae55b57-0a12-78b7-1dda-6993eb533624/9782072288524.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8a/e5/5b/8ae55b57-0a12-78b7-1dda-6993eb533624/9782072288524.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2007 Éditions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2006-02-16T08:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/9d/b8/75/9db87551-2cca-13b9-4f21-b3861a2581d9/mzaf_15195170197847736256.std.aac.p.m4a",
+      "description": "Dans une vieille édition de Paris-Soir, celle du 31 décembre 1941, le narrateur lit, par hasard, une petite annonce dans la rubrique D'hier à aujourd'hui. On y recherche une fugueuse âgée de quinze ans, Dora Bruder. Hier, c'est le temps du Paris occupé, de l'étoile jaune, des rafles et des internements ; aujourd'hui, ce sont les dernières années du XXe siècle, quand ce passé tragique taraude les vivants. Entre le 25 février 1926, jour de naissance de Dora, et le 13 août 1942, date de son internement au camp de Drancy, l'écrivain enquêteur recherche les étincelles de vie qui combattent l'ensevelissement par l'oubli, et les transmet au lecteur avec justesse et émotion.\n\nAvec une infinie délicatesse, Didier Sandre pose sa voix sensible et chaude sur les mots de Patrick Modiano. Il nous entraîne sur les traces de Dora Bruder, disparue pendant l'Occupation.\nUne quête contre l'oubli, bouleversante.\n\nCouverture © René-Jacques/BHVP/Roger-Viollet"
+    }
+  ]
+}

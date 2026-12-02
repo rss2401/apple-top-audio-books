@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 492196245,
+      "collectionId": 1694669696,
+      "artistName": "Edogawa Rampo",
+      "collectionName": "The Black Lizard",
+      "collectionCensoredName": "The Black Lizard",
+      "artistViewUrl": "https://itunes.apple.com/jp/artist/edogawa-rampo/492196245?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/the-black-lizard/id1694669696?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/39/00/ef/3900ef07-5d82-edef-d812-49e9f5af36e8/9780241671733.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/39/00/ef/3900ef07-5d82-edef-d812-49e9f5af36e8/9780241671733.jpg/100x100bb.jpg",
+      "collectionPrice": 1375,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2023-10-05T07:00:00Z",
+      "primaryGenreName": "フィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3d/d7/f1/3dd7f12d-65d9-d793-7fe7-101555df3dfb/mzaf_2869715301384655372.std.aac.p.m4a",
+      "description": "<b>Brought to you by Penguin.</b><br /><br />A super-criminal - as deadly as she is beautiful - wagers all in an epic battle with a master detective, Akechi Kogoro. No trick is too elaborate, no disguise too fantastic as the two perfectly matched antagonists take turns to outwit each other.<br /><br />©2023 Edogawa Rampo (P)2023 Penguin Audio"
+    }
+  ]
+}

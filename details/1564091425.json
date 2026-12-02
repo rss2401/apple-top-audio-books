@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1225273533,
+      "collectionId": 1564091425,
+      "artistName": "John Ronald Reuel Tolkien",
+      "collectionName": "Les Enfants de Húrin",
+      "collectionCensoredName": "Les Enfants de Húrin",
+      "artistViewUrl": "https://books.apple.com/fr/artist/john-ronald-reuel-tolkien/1225273533?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/les-enfants-de-h%C3%BArin/id1564091425?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/58/cd/4158cd8d-5f16-c929-bb6d-bd1cc27cd092/9791035405410.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/58/cd/4158cd8d-5f16-c929-bb6d-bd1cc27cd092/9791035405410.jpg/100x100bb.jpg",
+      "collectionPrice": 18.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2021-05-26T07:00:00Z",
+      "primaryGenreName": "SF et fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a6/66/fe/a666feaf-3b41-6e9c-5f06-2d929effc481/mzaf_4583341245820285851.std.aac.p.m4a",
+      "description": "Des milliers d'années avant Le Seigneur des Anneaux, la Terre du Milieu est en proie aux luttes entre Morgoth, le premier Seigneur Ténébreux, et les Elfes, alliés aux Hommes. C'est contre Túrin et Niënor, les enfants de Húrin, que Morgoth va lancer une terrible malédiction, les contraignant à une vie malheureuse et errante, pour se venger du héros qui a osé le défier.<br /><br />Les Enfants de Húrin, œuvre entreprise par Tolkien au cours de la Première Guerre mondiale, s'adresse aux lecteurs du Seigneur des Anneaux, qui retrouveront le souffle de ce roman dans l'histoire de Túrin, héros humain qui cherche sa place parmi les Elfes et les Hommes dans un monde en guerre ; trompé par le destin, il lutte de manière spectaculaire et tragique contre Morgoth, nous faisant découvrir un passé méconnu de la Terre du Milieu.<br /><br />Ce texte d’une richesse indéniable confirme l’ampleur, la cohérence et la qualité de l’œuvre de Tolkien. Dans la continuité du Seigneur des Anneaux, Les Enfants de Húrin est lu par le très talentueux Thierry Janssen, à l’interprétation inégalable."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 110188933,
+      "collectionId": 6830127964,
+      "amgArtistId": 1003123,
+      "artistName": "Suzanne Collins",
+      "collectionName": "Hunger Games - Tome 3 : La révolte",
+      "collectionCensoredName": "Hunger Games - Tome 3 : La révolte",
+      "artistViewUrl": "https://books.apple.com/fr/author/suzanne-collins/id110188933?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/hunger-games-tome-3-la-r%C3%A9volte/id6830127964?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/ff/d3/5effd345-0a75-3d98-ecbd-7a7fdfcfac3b/9791036655623.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/ff/d3/5effd345-0a75-3d98-ecbd-7a7fdfcfac3b/9791036655623.jpg/100x100bb.jpg",
+      "collectionPrice": 20.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2026 Copyright © 2010 by SuzanneCollins...©2011, éditions Pocket Jeunesse, pour la traduction française...©2015, éditions Pocket Jeunesse, département d'Univers Poche, pour la présente édition...℗ Lizzie, un département d'Univers Poche, Paris, 2026",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-11-24T08:00:00Z",
+      "primaryGenreName": "Jeunesse",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/ae/09/2eae0963-61c5-d923-308f-aab584c2e76b/mzaf_3394755933898760248.std.aac.p.m4a",
+      "description": "Je m'appelle Katniss Everdeen. Je devrais être morte. Maintenant je vais mener la révolte. Contre toute attente, Katniss a survécu une seconde fois aux Hunger Games. Mais le Capitole crie vengeance. Katniss doit payer les humiliations qu'elle lui a fait subir. Et le président Snow a été très clair : Katniss n'est pas la seule à risquer sa vie. Sa famille, ses amis et tous les anciens habitants du district Douze sont visés par la colère sanglante du pouvoir. Pour sauver les siens, Katniss doit redevenir le geai moqueur, le symbole de la rébellion. Quel que soit le prix à payer.\" Suzanne Collins réussit un tour de force rare : écrire une suite encore meilleure que le premier tome. \"Interprétation humaine"
+    }
+  ]
+}

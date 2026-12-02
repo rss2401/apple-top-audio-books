@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 373392577,
+      "collectionId": 1440356207,
+      "artistName": "Pierre Lemaitre",
+      "collectionName": "Alex",
+      "collectionCensoredName": "Alex",
+      "artistViewUrl": "https://books.apple.com/fr/author/pierre-lemaitre/id373392577?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/alex/id1440356207?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3d/61/be/3d61be7e-2bc7-9562-f6a8-90df24373c91/9782356413567.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3d/61/be/3d61be7e-2bc7-9562-f6a8-90df24373c91/9782356413567.jpg/100x100bb.jpg",
+      "collectionPrice": 18.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2011-03-16T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/e5/7d/d4/e57dd4b3-20df-3415-06d3-5fdbe6f51d2b/mzaf_10890242933144504311.std.aac.p.m4a",
+      "description": "Qui connaît vraiment Alex ? Elle est belle. Excitante. Est-ce pour cela qu’on l’a enlevée, séquestrée, livrée à l’inimaginable ? Mais quand la police découvre enfin sa prison, Alex a disparu.<br />Alex, plus intelligente que son bourreau. Alex qui ne pardonne rien, qui n’oublie rien, ni personne.<br />Un thriller glaçant qui jongle avec les codes de la folie meurtrière, une mécanique diabolique et imprévisible où l’on retrouve l’extraordinaire talent de l’auteur de Robe de marié.<br /><br />Tour à tour tranchante et multipliant l’angoisse distillée par l’intrigue, la lecture de Philippe Résimont sait exacerber l’attente de son auditeur, jusqu’à l’imprévisible dénouement"
+    }
+  ]
+}

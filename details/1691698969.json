@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1495135376,
+      "collectionId": 1691698969,
+      "artistName": "Andreina Cordani",
+      "collectionName": "The Twelve Days of Murder",
+      "collectionCensoredName": "The Twelve Days of Murder",
+      "artistViewUrl": "https://books.apple.com/gb/author/andreina-cordani/id1495135376?uo=4",
+      "collectionViewUrl": "https://books.apple.com/gb/audiobook/the-twelve-days-of-murder/id1691698969?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/8c/e1/be8ce1c9-d924-00c2-c848-4f942b43ab42/9781804184622.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/8c/e1/be8ce1c9-d924-00c2-c848-4f942b43ab42/9781804184622.jpg/100x100bb.jpg",
+      "collectionPrice": 3.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2023-10-26T07:00:00Z",
+      "primaryGenreName": "Crime & Thrillers",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/62/84/7f/62847f87-882b-d387-96a8-46b0499edb76/mzaf_10872632719424456243.std.aac.p.m4a",
+      "description": "<b>Find the truth. Solve the murder. Never reveal your secret.</b><br /><br />Twelve years ago, eight friends ran an exclusive group at university: The Murder Masquerade Society. The mysteries they solved may have been grisly, but they were always fictional - until their final Christmas Masquerade, when one of the group disappeared, never to be seen again.<br /><br />Now, the remaining members of the group receive an invitation to a reunion masquerade, to be held in a beautiful and remote country house in Scotland. When they arrive they are each assigned a new identity themed around the Twelve Days of Christmas - they become Lady Partridge or Mr Gold; Lord Leapworth or Doctor Swan. The game begins, and it feels just like old times.<br /><br />Until the next morning, when Lady Partridge is found hanging from a pear tree."
+    }
+  ]
+}

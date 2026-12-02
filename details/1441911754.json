@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1436411388,
+      "collectionId": 1441911754,
+      "amgArtistId": 340912,
+      "artistName": "Antoine de Saint-Exupéry",
+      "collectionName": "Terre des hommes",
+      "collectionCensoredName": "Terre des hommes",
+      "artistViewUrl": "https://books.apple.com/fr/author/antoine-de-saint-exup%C3%A9ry/id1436411388?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/terre-des-hommes/id1441911754?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1b/c1/85/1bc1855e-953f-222b-d7d1-9e116b784d0a/9782072286971.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1b/c1/85/1bc1855e-953f-222b-d7d1-9e116b784d0a/9782072286971.jpg/100x100bb.jpg",
+      "collectionPrice": 15.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2008 Éditions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2008-09-04T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/b1/1b/75/b11b7562-395c-0524-9741-ca3d58678e1f/mzaf_4496600221668278411.std.aac.p.m4a",
+      "description": "Nous habitons une planète errante. Saint-Exupéry, qui vient d'être nommé pilote de ligne, découvre, admire, médite notre planète. Assurant désormais le courrier entre Toulouse et Dakar, il hérite d'une vaste responsabilité à l'égard des hommes, mais surtout de lui-même et de son rapport au monde. Tout en goûtant la pulpe amère des nuits de vol, il apprend à habiter la planète et la condition d'homme, lit son chemin intérieur à travers les astres. En plus du langage universel, il jouit aussi chaque jour de la fraternité qui le lie à ses camarades du ciel. Il rend hommage à Mermoz ou à Guillaumet, à qui est dédicacé le roman, et dont il rappelle les célèbres paroles : \"Ce que j'ai fait, je le jure, jamais aucune bête ne l'aurait fait\". \nMarie Christine Barrault nous conduit avec sensibilité à travers les différents récits de Terre des hommes. La clarté de sa voix, la densité de sa lecture mettent admirablement en lumière les réflexions de Saint-Exupéry sur l'amitié, la mort, l'héroïsme et la quête de sens."
+    }
+  ]
+}

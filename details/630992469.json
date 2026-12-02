@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 64434751,
+      "collectionId": 630992469,
+      "amgArtistId": 1227792,
+      "artistName": "Guy de Maupassant",
+      "collectionName": "Pierre et Jean",
+      "collectionCensoredName": "Pierre et Jean",
+      "artistViewUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/pierre-et-jean/id630992469?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/78/55/1a/78551ae5-3788-0dfe-1947-2ef7ebd61c19/itunes.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/78/55/1a/78551ae5-3788-0dfe-1947-2ef7ebd61c19/itunes.jpg/100x100bb.jpg",
+      "collectionPrice": 11.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 Le Livre qui parle",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-10-13T07:00:00Z",
+      "primaryGenreName": "Classiques",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3d/07/0b/3d070b85-9e9e-7210-6ef6-420bf38cd140/mzaf_7491345757902518556.std.aac.p.m4a",
+      "description": "Tout va pour le mieux entre les deux frères, jusqu'à la mort de Léon Maréchal, un vieil ami de la famille. En effet, pourquoi donc a-t-il légué toute sa fortune à Jean et rien à Pierre ? \n<br /><br />Publié en 1883, \n<i>Pierre et Jean</i> est le quatrième roman de Maupassant et sans doute le meilleur. Au travers d'une véritable enquête policière, avec une intrigue simple et forte, ce roman est à la fois une étude de la société du 19ème siècle et une analyse psychologique tout à fait remarquable."
+    }
+  ]
+}

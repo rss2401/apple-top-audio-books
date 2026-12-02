@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2722791,
+      "collectionId": 1486144405,
+      "artistName": "Robert Greene",
+      "collectionName": "Les lois de la nature humaine",
+      "collectionCensoredName": "Les lois de la nature humaine",
+      "artistViewUrl": "https://books.apple.com/fr/author/robert-greene/id2722791?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/les-lois-de-la-nature-humaine/id1486144405?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/63/09/1d/63091d62-e117-e840-a939-c9adf8dbc194/9791035400767.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/63/09/1d/63091d62-e117-e840-a939-c9adf8dbc194/9791035400767.jpg/100x100bb.jpg",
+      "collectionPrice": 27.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2019-11-20T08:00:00Z",
+      "primaryGenreName": "Santé et bien-être",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/00/09/02/00090237-3052-c7eb-f03d-c104631d58e1/mzaf_11309985656198303357.std.aac.p.m4a",
+      "description": "Notre nature façonne notre vie plus que tout cadre social, éducation ou institution. Nos talents et capacités atteignent vite leurs limites, si nous ne comprenons pas les bases du comportement humain.<br />Dans son nouveau livre phénomène, Robert Greene, auteur de Power&#xa0; et de nombreux best-sellers qui ont su convaincre des millions de lecteurs dans le monde entier, puise dans 3 000 ans d’histoire et analyse les ressorts des grands personnages historiques et de personnalités contemporaines pour en tirer les grandes lois qui régissent nos comportements. Il nous montre ainsi comment maîtriser les forces qui dirigent nos actions, développer une résistance aux conformismes et détecter les motivations, même inconscientes, de ceux qui nous entourent.<br />Les Lois de la nature humaine propose de brillantes stratégies pour nous défendre, nous améliorer et réussir."
+    }
+  ]
+}

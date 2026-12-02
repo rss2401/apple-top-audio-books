@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 796450215,
+      "collectionId": 1884032160,
+      "artistName": "Tyler Gardner",
+      "collectionName": "Real Wealth",
+      "collectionCensoredName": "Real Wealth",
+      "artistViewUrl": "https://music.apple.com/us/artist/tyler-gardner/796450215?uo=4",
+      "collectionViewUrl": "https://books.apple.com/us/audiobook/real-wealth/id1884032160?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/31/0b/30310b7f-a7bf-5b95-bae0-e9910a84d49e/9798349170959.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/30/31/0b/30310b7f-a7bf-5b95-bae0-e9910a84d49e/9798349170959.jpg/100x100bb.jpg",
+      "collectionPrice": 14.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2026-12-01T08:00:00Z",
+      "primaryGenreName": "Business & Personal Finance",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/10/8c/f7108cf2-5ea7-ff54-ec66-7a07ef500494/mzaf_17020421491787885536.std.aac.p.m4a",
+      "description": "<b>From financial educator and beloved social media star Tyler Gardner, a clear-eyed guide to taking control of your financial life.</b><br /><br />When Tyler Gardner first became a financial advisor, he hoped to combine his experience as an English teacher with his nerdy obsession with personal finance to help clients become confident in managing their own money. He soon realized that the industry cared more about commissions than education and more about fat fees from already-rich clients than democratizing education for people of all income levels. Fed up, he began posting informational videos of honest financial education to help his now 6+ million followers build&#xa0;real wealth.<br /><br />Real wealth isn't someone else's formula or number. It's a life built with intention. It's the confidence that your money is positioned to do what you need it to. It's the flexibility to live how you want to—equipped to allocate, protect, and grow your money, whether you're starting with $1,000 or $10 million.<br /><br />Drawing on vivid stories from two decades as an educator and financial advisor, Tyler helps you define your priority, understand your portfolio, minimize your risk in volatile markets, and set you on a path to create and navigate greater wealth. Essential and practical,&#xa0;<i>Real Wealth</i>&#xa0;shows you how to make money work for you—no anxiety, no fear, no regret."
+    }
+  ]
+}

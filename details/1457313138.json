@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2024797,
+      "collectionId": 1457313138,
+      "amgArtistId": 178415,
+      "artistName": "Stephen King",
+      "collectionName": "L'Outsider",
+      "collectionCensoredName": "L'Outsider",
+      "artistViewUrl": "https://books.apple.com/fr/author/stephen-king/id2024797?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/loutsider/id1457313138?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/72/ba/20/72ba2033-7d89-a238-ea55-d21399b8e639/9782367628905.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/72/ba/20/72ba2033-7d89-a238-ea55-d21399b8e639/9782367628905.jpg/100x100bb.jpg",
+      "collectionPrice": 21.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2019-04-17T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/31/bc/bf/31bcbfa1-42ae-7c1c-45a9-5769e6bdd9ed/mzaf_5207062528656491831.std.aac.p.m4a",
+      "description": "Quand un garçon de onze ans est retrouvé violé et assassiné dans un parc municipal de la petite ville de Flint City, des témoins désignent le coach Terry Maitland comme coupable. Bientôt, ADN et empreintes confirment la culpabilité de ce père de famille aimé de tous.<br />Horrifié par ce meurtre brutal, le détective Ralph Anderson, dont le fils a été entraîné par Maitland, ordonne une arrestation rapide et publique. L’enquête s’accélère et il s’avère que Maitland a un alibi : des preuves indiquent qu’il était en dehors de la ville ce jour-là. Et on sait bien que personne ne peut être à deux endroits à la fois. À moins que…"
+    }
+  ]
+}

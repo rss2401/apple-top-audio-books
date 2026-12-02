@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2079982,
+      "collectionId": 1470066356,
+      "artistName": "Philip Roth",
+      "collectionName": "Le complot contre l'Amérique",
+      "collectionCensoredName": "Le complot contre l'Amérique",
+      "artistViewUrl": "https://books.apple.com/fr/author/philip-roth/id2079982?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-complot-contre-lam%C3%A9rique/id1470066356?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ce/55/1d/ce551d07-7844-1165-c69c-bc200e5d09ab/9782072852138.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ce/55/1d/ce551d07-7844-1165-c69c-bc200e5d09ab/9782072852138.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2019 Editions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2019-06-28T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f7/c8/cb/f7c8cbec-d439-1309-e537-c12fc459632f/mzaf_9775535882612808241.std.aac.p.m4a",
+      "description": "Lorsque le célèbre aviateur Charles Lindbergh battit le président Roosevelt aux élections présidentielles de 1940, la peur s'empara des Juifs américains. Non seulement Lindbergh avait, dans son discours radiophonique à la nation, reproché aux Juifs de pousser l'Amérique à entreprendre une guerre inutile avec l'Allemagne nazie, mais, en devenant trente-troisième président des États-Unis, il s'empressa de signer un pacte de non-agression avec Hitler. Alors la terreur pénétra dans les foyers juifs, notamment dans celui de la famille Roth.\nCe contexte sert de décor historique au Complot contre l'Amérique, un roman où Philip Roth, qui avait sept ans à l'époque, raconte ce que vécut et ressentit sa famille – et des millions de familles semblables dans tout le pays – lors des lourdes années où s'exerça la présidence de Lindbergh, quand les citoyens américains qui étaient aussi des Juifs avaient de bonnes raisons de craindre le pire. Ce faisant, il nous offre un nouveau chef-d'oeuvre. \nÉric Caravaca restitue avec talent toute la force de cette uchronie subtile et terrifiante."
+    }
+  ]
+}

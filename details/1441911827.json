@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 423337296,
+      "collectionId": 1441911827,
+      "artistName": "David Foenkinos",
+      "collectionName": "La délicatesse",
+      "collectionCensoredName": "La délicatesse",
+      "artistViewUrl": "https://books.apple.com/fr/author/david-foenkinos/id423337296?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-d%C3%A9licatesse/id1441911827?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/5b/a5/085ba59b-7fd3-d551-fd07-c68fa6d8611c/9782072483561.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/5b/a5/085ba59b-7fd3-d551-fd07-c68fa6d8611c/9782072483561.jpg/100x100bb.jpg",
+      "collectionPrice": 14.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2013 Éditions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2013-01-31T08:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/04/9f/ba/049fba6a-0020-794e-f594-f1ac5d86fee7/mzaf_18301426012712123253.std.aac.p.m4a",
+      "description": "\"François pensa : si elle commande un déca, je me lève et je m’en vais. C’est la boisson la moins conviviale qui soit. Un thé, ce n’est guère mieux. On sent qu’on va passer des dimanches après-midi à regarder la télévision. Ou pire : chez les beaux-parents. Finalement, il se dit qu’un jus ça serait bien. Oui, un jus, c’est sympathique. C’est convivial et pas trop agressif. On sent la fille douce et équilibrée. Mais quel jus? Mieux vaut esquiver les grands classiques : évitons la pomme ou l’orange, trop vu. Il faut être un tout petit peu original, sans être toutefois excentrique. La papaye ou la goyave, ça fait peur. Le jus d’abricot, ça serait parfait. Si elle choisit ça, je l’épouse… \n– Je vais prendre un jus… Un jus d’abricot, je crois, répondit Nathalie. \nIl la regarda comme si elle était une effraction de la réalité.\" \n\nLa voix fraîche de Malik Zidi exalte merveilleusement la modernité de la rencontre amoureuse entre Nathalie et Markus."
+    }
+  ]
+}
