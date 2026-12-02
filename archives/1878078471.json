@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 90,
+      "artistName": "Louise Penny",
+      "id": "1878078471",
+      "name": "Miss Wolcott's Ghost",
+      "releaseDate": "2026-10-20",
+      "kind": "audio-books",
+      "artistId": "175736461",
+      "artistUrl": "https://books.apple.com/gb/author/louise-penny/id175736461",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/64/c8/ad/64c8adf6-b5a8-cb05-88c9-b1b1a1f892be/9781399753524.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/gb/genre/id50000024"
+        },
+        {
+          "genreId": "50000051",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id50000051"
+        }
+      ],
+      "url": "https://books.apple.com/gb/audiobook/miss-wolcotts-ghost/id1878078471"
+    }
+  ]
+}

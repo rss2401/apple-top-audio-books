@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 92,
+      "artistName": "Pierre Lemaitre",
+      "id": "1440356207",
+      "name": "Alex",
+      "releaseDate": "2011-03-16",
+      "kind": "audio-books",
+      "artistId": "373392577",
+      "artistUrl": "https://books.apple.com/fr/author/pierre-lemaitre/id373392577",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3d/61/be/3d61be7e-2bc7-9562-f6a8-90df24373c91/9782356413567.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/alex/id1440356207"
+    }
+  ]
+}

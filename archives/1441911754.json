@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 61,
+      "artistName": "Antoine de Saint-Exupéry",
+      "id": "1441911754",
+      "name": "Terre des hommes",
+      "releaseDate": "2008-09-04",
+      "kind": "audio-books",
+      "artistId": "1436411388",
+      "artistUrl": "https://books.apple.com/fr/author/antoine-de-saint-exup%C3%A9ry/id1436411388",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1b/c1/85/1bc1855e-953f-222b-d7d1-9e116b784d0a/9782072286971.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/terre-des-hommes/id1441911754"
+    }
+  ]
+}

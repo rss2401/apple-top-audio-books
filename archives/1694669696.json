@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 59,
+      "artistName": "Edogawa Rampo",
+      "id": "1694669696",
+      "name": "The Black Lizard",
+      "releaseDate": "2023-10-05",
+      "kind": "audio-books",
+      "artistId": "492196245",
+      "artistUrl": "https://books.apple.com/jp/author/edogawa-rampo/id492196245",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/39/00/ef/3900ef07-5d82-edef-d812-49e9f5af36e8/9780241671733.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "フィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        },
+        {
+          "genreId": "50000051",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000051"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/the-black-lizard/id1694669696"
+    }
+  ]
+}

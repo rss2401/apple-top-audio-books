@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 67,
+      "artistName": "Robbie Whelan",
+      "id": "6766325447",
+      "name": "The House of Mouse",
+      "releaseDate": "2026-12-01",
+      "kind": "audio-books",
+      "artistId": "1458148587",
+      "artistUrl": "https://books.apple.com/us/author/robbie-whelan/id1458148587",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/cf/92/41cf921a-bccf-6409-87b5-4466cef0db27/9780063371293.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000042",
+          "name": "Biographies & Memoirs",
+          "url": "https://itunes.apple.com/us/genre/id50000042"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/us/genre/id50000024"
+        },
+        {
+          "genreId": "50000043",
+          "name": "Business & Personal Finance",
+          "url": "https://itunes.apple.com/us/genre/id50000043"
+        }
+      ],
+      "url": "https://books.apple.com/us/audiobook/the-house-of-mouse/id6766325447"
+    }
+  ]
+}

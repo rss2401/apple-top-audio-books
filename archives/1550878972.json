@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 54,
+      "artistName": "Kazuo Ishiguro",
+      "id": "1550878972",
+      "name": "Klara and the Sun (Movie Tie-in): A GMA Book Club Pick: A novel (Unabridged)",
+      "releaseDate": "2021-03-02",
+      "kind": "audio-books",
+      "artistId": "441754964",
+      "artistUrl": "https://books.apple.com/us/author/kazuo-ishiguro/id441754964",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/59/69/a0596934-0cb2-2f57-2941-e2dc07948dac/9780593349298.d.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Fiction",
+          "url": "https://itunes.apple.com/us/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/us/genre/id50000024"
+        },
+        {
+          "genreId": "50000055",
+          "name": "Sci-Fi & Fantasy",
+          "url": "https://itunes.apple.com/us/genre/id50000055"
+        }
+      ],
+      "url": "https://books.apple.com/us/audiobook/klara-and-the-sun-movie-tie-in-a-gma-book-club/id1550878972"
+    }
+  ]
+}

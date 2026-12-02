@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 54,
+      "artistName": "Suzanne Collins",
+      "id": "6830127964",
+      "name": "Hunger Games - Tome 3 : La révolte",
+      "releaseDate": "2026-11-24",
+      "kind": "audio-books",
+      "artistId": "110188933",
+      "artistUrl": "https://books.apple.com/fr/author/suzanne-collins/id110188933",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/ff/d3/5effd345-0a75-3d98-ecbd-7a7fdfcfac3b/9791036655623.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000044",
+          "name": "Jeunesse",
+          "url": "https://itunes.apple.com/fr/genre/id50000044"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/hunger-games-tome-3-la-r%C3%A9volte/id6830127964"
+    }
+  ]
+}

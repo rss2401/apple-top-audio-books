@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 78,
+      "artistName": "Robert Greene",
+      "id": "1486144405",
+      "name": "Les lois de la nature humaine",
+      "releaseDate": "2019-11-20",
+      "kind": "audio-books",
+      "artistId": "2722791",
+      "artistUrl": "https://books.apple.com/fr/author/robert-greene/id2722791",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/63/09/1d/63091d62-e117-e840-a939-c9adf8dbc194/9791035400767.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000056",
+          "name": "Santé et bien-être",
+          "url": "https://itunes.apple.com/fr/genre/id50000056"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000043",
+          "name": "Affaires",
+          "url": "https://itunes.apple.com/fr/genre/id50000043"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/les-lois-de-la-nature-humaine/id1486144405"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 46,
+      "artistName": "Jesse Sutanto",
+      "id": "1644321863",
+      "name": "Vera Wong’s Unsolicited Advice for Murderers",
+      "releaseDate": "2023-03-16",
+      "kind": "audio-books",
+      "artistId": "1516712608",
+      "artistUrl": "https://books.apple.com/jp/author/jesse-sutanto/id1516712608",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/cd/75/fdcd759b-f1eb-7f3d-ea48-287b701f2be1/9780008558758.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        },
+        {
+          "genreId": "50000040",
+          "name": "フィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000040"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/vera-wongs-unsolicited-advice-for-murderers/id1644321863"
+    }
+  ]
+}

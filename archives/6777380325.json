@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 20,
+      "artistName": "Karine Giébel",
+      "id": "6777380325",
+      "name": "Purgatoire des innocents",
+      "releaseDate": "2026-11-19",
+      "kind": "audio-books",
+      "artistId": "476304180",
+      "artistUrl": "https://books.apple.com/fr/author/karine-gi%C3%A9bel/id476304180",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/17/47/9e1747dc-0f49-6346-c2a3-ed5d5d6be2cd/9791036653520.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/purgatoire-des-innocents/id6777380325"
+    }
+  ]
+}

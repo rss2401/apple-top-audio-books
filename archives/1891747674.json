@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 16,
+      "artistName": "Marc Aurèle",
+      "id": "1891747674",
+      "name": "Pensées pour moi-même Marc Aurèle: Les 12 Livres Complets: La Nouvelle Traduction Moderne avec Analyses Approfondies de Son Stoïcisme et de Sa Philosophie (Traduit et Annoté) (Unabridged)",
+      "releaseDate": "2026-03-25",
+      "kind": "audio-books",
+      "artistId": "278132486",
+      "artistUrl": "https://books.apple.com/fr/author/marc-aur%C3%A8le/id278132486",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/71/30/45713095-863a-9057-888d-585d163f0fe2/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000049",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id50000049"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/pens%C3%A9es-pour-moi-m%C3%AAme-marc-aur%C3%A8le-les-12-livres-complets/id1891747674"
+    }
+  ]
+}

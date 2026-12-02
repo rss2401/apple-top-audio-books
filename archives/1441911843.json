@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 91,
+      "artistName": "Patrick Modiano",
+      "id": "1441911843",
+      "name": "Dora Bruder",
+      "releaseDate": "2006-02-16",
+      "kind": "audio-books",
+      "artistId": "135135429",
+      "artistUrl": "https://books.apple.com/fr/author/patrick-modiano/id135135429",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8a/e5/5b/8ae55b57-0a12-78b7-1dda-6993eb533624/9782072288524.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/dora-bruder/id1441911843"
+    }
+  ]
+}

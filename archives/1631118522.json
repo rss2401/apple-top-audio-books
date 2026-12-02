@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 52,
+      "artistName": "Vi Keeland & Penelope Ward",
+      "id": "1631118522",
+      "name": "Bien à vous (Unabridged)",
+      "releaseDate": "2022-06-22",
+      "kind": "audio-books",
+      "artistId": "639401764",
+      "artistUrl": "https://books.apple.com/fr/author/vi-keeland/id639401764",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/89/51/24/895124e2-3ffa-bfa7-4965-a509652e0853/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/bien-%C3%A0-vous-unabridged/id1631118522"
+    }
+  ]
+}
