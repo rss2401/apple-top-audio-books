@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 100,
+      "artistName": "Laura S. Wild",
+      "id": "1720205079",
+      "name": "La romance presque parfaite d'une accro à Noël (Romance de Noel)",
+      "releaseDate": "2023-10-12",
+      "kind": "audio-books",
+      "artistId": "1123607283",
+      "artistUrl": "https://books.apple.com/fr/author/laura-s-wild/id1123607283",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b3/61/08/b3610803-c6cc-e9f1-7689-38b5bad8c708/9781004144556.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/la-romance-presque-parfaite-dune-accro-%C3%A0-no%C3%ABl-romance/id1720205079"
+    }
+  ]
+}

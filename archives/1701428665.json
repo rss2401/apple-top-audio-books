@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 76,
+      "artistName": "Klara Hanstein",
+      "id": "1701428665",
+      "name": "Liebe Angst, halt doch mal die Klappe!",
+      "releaseDate": "2023-09-04",
+      "kind": "audio-books",
+      "artistId": "1692988519",
+      "artistUrl": "https://books.apple.com/de/author/klara-hanstein/id1692988519",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/a8/ba/1ca8baa3-7133-f72b-4d65-d94230f69d6a/9783833892783.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000056",
+          "name": "Ratgeber",
+          "url": "https://itunes.apple.com/de/genre/id50000056"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/liebe-angst-halt-doch-mal-die-klappe/id1701428665"
+    }
+  ]
+}

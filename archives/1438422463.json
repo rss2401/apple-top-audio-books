@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 74,
+      "artistName": "Fyodor Dostoevsky",
+      "id": "1438422463",
+      "name": "Weiße Nächte",
+      "releaseDate": "2018-10-01",
+      "kind": "audio-books",
+      "artistId": "1126938237",
+      "artistUrl": "https://books.apple.com/de/author/fyodor-dostoevsky/id1126938237",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/71/e4/8c/71e48c10-d62f-20c7-dfbe-63de851f17a6/9782291051718.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000045",
+          "name": "Klassiker",
+          "url": "https://itunes.apple.com/de/genre/id50000045"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/wei%C3%9Fe-n%C3%A4chte/id1438422463"
+    }
+  ]
+}

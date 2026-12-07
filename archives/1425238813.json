@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 37,
+      "artistName": "Daniel Kehlmann",
+      "id": "1425238813",
+      "name": "Tyll",
+      "releaseDate": "2017-10-11",
+      "kind": "audio-books",
+      "artistId": "199152768",
+      "artistUrl": "https://books.apple.com/de/author/daniel-kehlmann/id199152768",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/c9/a3/b2c9a338-f0f6-5815-0838-1b55e9a55c56/9783732416042.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/tyll/id1425238813"
+    }
+  ]
+}

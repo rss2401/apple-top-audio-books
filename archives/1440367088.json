@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 91,
+      "artistName": "Jean-Michel Guenassia",
+      "id": "1440367088",
+      "name": "Le club des incorrigibles optimistes",
+      "releaseDate": "2013-04-17",
+      "kind": "audio-books",
+      "artistId": "373791121",
+      "artistUrl": "https://books.apple.com/fr/author/jean-michel-guenassia/id373791121",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e5/e6/e8/e5e6e890-b788-e086-0bb8-f009ed141e19/9782356415332.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/le-club-des-incorrigibles-optimistes/id1440367088"
+    }
+  ]
+}

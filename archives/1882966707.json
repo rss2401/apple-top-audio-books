@@ -138,7 +138,7 @@
       "country": "us",
       "mediaType": "audio-books",
       "feed": "top-audio-books",
-      "rank": 15,
+      "rank": 8,
       "artistName": "Philip Anthony Mitchell",
       "id": "1882966707",
       "name": "Contend",
@@ -146,7 +146,7 @@
       "kind": "audio-books",
       "artistId": "1736603272",
       "artistUrl": "https://books.apple.com/us/author/philip-anthony-mitchell/id1736603272",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/e4/4c/cbe44cf2-3aef-4bda-c2fd-1ee6d1f681b2/9781400356850.jpg/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/a5/0a/c9a50a6d-75ca-5a57-2251-efdc07076768/9781400356850.jpg/100x100bb.png",
       "genres": [
         {
           "genreId": "50000053",

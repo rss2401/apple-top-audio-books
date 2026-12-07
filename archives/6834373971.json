@@ -1,5 +1,5 @@
 {
-  "resultCount": 2,
+  "resultCount": 1,
   "results": [
     {
       "month": "202611",
@@ -7,34 +7,6 @@
       "mediaType": "audio-books",
       "feed": "top-audio-books",
       "rank": 36,
-      "artistName": "Salomé Saqué",
-      "id": "6834373971",
-      "name": "“C'est dans votre tête”",
-      "releaseDate": "2026-11-18",
-      "kind": "audio-books",
-      "artistId": "1653954192",
-      "artistUrl": "https://books.apple.com/fr/author/salom%C3%A9-saqu%C3%A9/id1653954192",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/c9/23/4fc923dd-cb48-fe21-5b85-ef138df2b8a6/9782330231910.jpg/100x100bb.png",
-      "genres": [
-        {
-          "genreId": "50000052",
-          "name": "Essais et sciences humaines",
-          "url": "https://itunes.apple.com/fr/genre/id50000052"
-        },
-        {
-          "genreId": "50000024",
-          "name": "Livres audio",
-          "url": "https://itunes.apple.com/fr/genre/id50000024"
-        }
-      ],
-      "url": "https://books.apple.com/fr/audiobook/cest-dans-votre-t%C3%AAte/id6834373971"
-    },
-    {
-      "month": "202612",
-      "country": "fr",
-      "mediaType": "audio-books",
-      "feed": "top-audio-books",
-      "rank": 33,
       "artistName": "Salomé Saqué",
       "id": "6834373971",
       "name": "“C'est dans votre tête”",

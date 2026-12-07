@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 81,
+      "artistName": "Sophie Astrabie",
+      "id": "1747792592",
+      "name": "La somme de nos vies",
+      "releaseDate": "2024-06-01",
+      "kind": "audio-books",
+      "artistId": "1356127649",
+      "artistUrl": "https://books.apple.com/fr/author/sophie-astrabie/id1356127649",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/fc/36/13fc36e3-1df3-a15a-1e13-f0c055e5fad2/9782073052704.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/la-somme-de-nos-vies/id1747792592"
+    }
+  ]
+}

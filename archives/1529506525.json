@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 79,
+      "artistName": "Michel Bussi",
+      "id": "1529506525",
+      "name": "Mourir sur Seine",
+      "releaseDate": "2020-09-10",
+      "kind": "audio-books",
+      "artistId": "483471105",
+      "artistUrl": "https://books.apple.com/fr/author/michel-bussi/id483471105",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/90/f0/d090f009-9e01-e931-881e-1aa7f2cb65fd/9791036605475.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/mourir-sur-seine/id1529506525"
+    }
+  ]
+}

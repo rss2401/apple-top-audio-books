@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 97,
+      "artistName": "Morgan Rice",
+      "id": "1447333036",
+      "name": "Rise of the Valiant (Kings and Sorcerers–Book 2)",
+      "releaseDate": "2015-08-11",
+      "kind": "audio-books",
+      "artistId": "417552527",
+      "artistUrl": "https://books.apple.com/gb/author/morgan-rice/id417552527",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/95/ff/81/95ff8117-0067-71a8-5f26-237e3f50a990/9781640295391_cover.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000044",
+          "name": "Kids & Young Adults",
+          "url": "https://itunes.apple.com/gb/genre/id50000044"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/gb/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/gb/audiobook/rise-of-the-valiant-kings-and-sorcerers-book-2/id1447333036"
+    }
+  ]
+}

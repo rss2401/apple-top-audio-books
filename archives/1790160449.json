@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 73,
+      "artistName": "Maxime Musqua",
+      "id": "1790160449",
+      "name": "Je n'aurai plus besoin d'alcool pour danser",
+      "releaseDate": "2025-01-02",
+      "kind": "audio-books",
+      "artistId": "1764094357",
+      "artistUrl": "https://books.apple.com/fr/author/maxime-musqua/id1764094357",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/9b/30/6a9b3047-365f-856e-0d66-2b48a96b6162/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000042",
+          "name": "Biographies et mémoires",
+          "url": "https://itunes.apple.com/fr/genre/id50000042"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/je-naurai-plus-besoin-dalcool-pour-danser/id1790160449"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 80,
+      "artistName": "Ilona Andrews",
+      "id": "1476569891",
+      "name": "Wilde Schatten - Hidden Legacy - Nevada-Baylor-Serie, Teil 3 (Ungekürzt)",
+      "releaseDate": "2019-08-23",
+      "kind": "audio-books",
+      "artistId": "302122369",
+      "artistUrl": "https://books.apple.com/de/author/ilona-andrews/id302122369",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6d/9e/68/6d9e68a2-b5c6-272f-2850-55946aae760f/9783966350136_3000.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000055",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id50000055"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/wilde-schatten-hidden-legacy-nevada-baylor-serie-teil/id1476569891"
+    }
+  ]
+}

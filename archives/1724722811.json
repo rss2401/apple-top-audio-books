@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 44,
+      "artistName": "Béatrice Hammer",
+      "id": "1724722811",
+      "name": "Kivousavé",
+      "releaseDate": "2024-05-03",
+      "kind": "audio-books",
+      "artistId": "866029386",
+      "artistUrl": "https://books.apple.com/fr/author/b%C3%A9atrice-hammer/id866029386",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ab/2a/5b/ab2a5b04-d34a-81fd-d481-db76224f7a3a/9782384391134.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/kivousav%C3%A9/id1724722811"
+    }
+  ]
+}

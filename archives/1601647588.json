@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 72,
+      "artistName": "Mohamed mbougar Sarr",
+      "id": "1601647588",
+      "name": "La plus secrète mémoire des hommes",
+      "releaseDate": "2022-01-31",
+      "kind": "audio-books",
+      "artistId": "1366170224",
+      "artistUrl": "https://books.apple.com/fr/author/mohamed-mbougar-sarr/id1366170224",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a5/e6/27/a5e62702-9da1-3a64-09e7-4bb7b01f54dc/9791035408992.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/la-plus-secr%C3%A8te-m%C3%A9moire-des-hommes/id1601647588"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 95,
+      "artistName": "Lee Child & Andrew Child",
+      "id": "1712681116",
+      "name": "In Too Deep",
+      "releaseDate": "2024-10-22",
+      "kind": "audio-books",
+      "artistId": "17506452",
+      "artistUrl": "https://books.apple.com/gb/author/lee-child/id17506452",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7d/f9/5c/7df95ca8-b9be-f3a1-c2cf-c874b5184ee4/9781529924312.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/gb/genre/id50000024"
+        },
+        {
+          "genreId": "50000040",
+          "name": "Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id50000040"
+        }
+      ],
+      "url": "https://books.apple.com/gb/audiobook/in-too-deep/id1712681116"
+    }
+  ]
+}

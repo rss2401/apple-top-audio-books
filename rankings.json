@@ -115,23 +115,28 @@
     "Length": 102457
   },
   {
+    "Name": "de_audio-books_top-audio-books.json",
+    "RelativePath": "rankings/202612/de_audio-books_top-audio-books.json",
+    "Length": 96628
+  },
+  {
     "Name": "fr_audio-books_top-audio-books.json",
     "RelativePath": "rankings/202612/fr_audio-books_top-audio-books.json",
-    "Length": 100498
+    "Length": 100051
   },
   {
     "Name": "gb_audio-books_top-audio-books.json",
     "RelativePath": "rankings/202612/gb_audio-books_top-audio-books.json",
-    "Length": 102814
+    "Length": 103194
   },
   {
     "Name": "jp_audio-books_top-audio-books.json",
     "RelativePath": "rankings/202612/jp_audio-books_top-audio-books.json",
-    "Length": 114274
+    "Length": 114710
   },
   {
     "Name": "us_audio-books_top-audio-books.json",
     "RelativePath": "rankings/202612/us_audio-books_top-audio-books.json",
-    "Length": 103522
+    "Length": 102506
   }
 ]

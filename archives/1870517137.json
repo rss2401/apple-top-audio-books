@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 26,
+      "artistName": "Tara Swart",
+      "id": "1870517137",
+      "name": "Signes : Et si le hasard n'existait pas ?",
+      "releaseDate": "2026-02-05",
+      "kind": "audio-books",
+      "artistId": "1077931092",
+      "artistUrl": "https://books.apple.com/fr/author/tara-swart/id1077931092",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/81/6d/51816d34-db93-6e80-4742-256b7b66fcb2/9791035422004.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000056",
+          "name": "Santé et bien-être",
+          "url": "https://itunes.apple.com/fr/genre/id50000056"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000053",
+          "name": "Religion et spiritualité",
+          "url": "https://itunes.apple.com/fr/genre/id50000053"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/signes-et-si-le-hasard-nexistait-pas/id1870517137"
+    }
+  ]
+}

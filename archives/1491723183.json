@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 43,
+      "artistName": "Alex Michaelides",
+      "id": "1491723183",
+      "name": "Dans son silence",
+      "releaseDate": "2020-01-29",
+      "kind": "audio-books",
+      "artistId": "647483875",
+      "artistUrl": "https://books.apple.com/fr/author/alex-michaelides/id647483875",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/be/8b/a7/be8ba783-3745-376f-4384-ded4b2d61c2b/9791035401764.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id50000069"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/dans-son-silence/id1491723183"
+    }
+  ]
+}

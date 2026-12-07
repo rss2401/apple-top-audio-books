@@ -2,11 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "month": "202611",
+      "month": "202612",
       "country": "de",
       "mediaType": "audio-books",
       "feed": "top-audio-books",
-      "rank": 72,
+      "rank": 95,
       "artistName": "Marc-Uwe Kling",
       "id": "1500583783",
       "name": "QualityLand (QualityLand 1)",
@@ -15,7 +15,7 @@
       "artistId": "333109092",
       "artistUrl": "https://books.apple.com/de/author/marc-uwe-kling/id333109092",
       "contentAdvisoryRating": "Explict",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/86/f2/62/86f26271-080c-4197-8b34-9a849dbba2ac/9783844916515.jpg/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/44/23/3a/44233ad5-1ca4-0b5b-454f-1c3ddfdc788b/9783844916515.jpg/100x100bb.png",
       "genres": [
         {
           "genreId": "50000040",

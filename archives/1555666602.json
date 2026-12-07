@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 16,
+      "artistName": "伏瀬",
+      "id": "1555666602",
+      "name": "[8巻] 転生したらスライムだった件8",
+      "releaseDate": "2021-03-05",
+      "kind": "audio-books",
+      "artistId": "902244637",
+      "artistUrl": "https://books.apple.com/jp/author/%E4%BC%8F%E7%80%AC/id902244637",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/2e/b4/172eb440-2ac9-3432-8516-c59d2c774af9/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000093",
+          "name": "ライトノベル",
+          "url": "https://itunes.apple.com/jp/genre/id50000093"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/8%E5%B7%BB-%E8%BB%A2%E7%94%9F%E3%81%97%E3%81%9F%E3%82%89%E3%82%B9%E3%83%A9%E3%82%A4%E3%83%A0%E3%81%A0%E3%81%A3%E3%81%9F%E4%BB%B68/id1555666602"
+    }
+  ]
+}
