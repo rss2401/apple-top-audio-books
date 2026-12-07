@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 373791121,
+      "collectionId": 1440367088,
+      "artistName": "Jean-Michel Guenassia",
+      "collectionName": "Le club des incorrigibles optimistes",
+      "collectionCensoredName": "Le club des incorrigibles optimistes",
+      "artistViewUrl": "https://books.apple.com/fr/author/jean-michel-guenassia/id373791121?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-club-des-incorrigibles-optimistes/id1440367088?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e5/e6/e8/e5e6e890-b788-e086-0bb8-f009ed141e19/9782356415332.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e5/e6/e8/e5e6e890-b788-e086-0bb8-f009ed141e19/9782356415332.jpg/100x100bb.jpg",
+      "collectionPrice": 18.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2013-04-17T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/3b/29/35/3b293580-73c8-e257-e235-3a419ef51155/mzaf_7449154282113875370.std.aac.p.m4a",
+      "description": "Michel Marini – douze ans en 1959, élève à Henri IV – a une passion, la littérature. Il ne s’en intéresse pas moins au rock’ n roll. Et au baby-foot. Au café où il joue tous les jours se réunit un club d’échecs fréquenté par Tibor, Léonid, Sasha, et les autres, tous réfugiés de l’Est qui ont dû s’exiler pour survivre. Petit à petit Michel découvre la vie de ces hommes broyés par l’Histoire qui n’en continuent pas moins à croire, débattre, se fâcher puis en rire… À vivre, tout simplement… Un roman d’apprentissage sur fond de France gaulliste, entre prospérité et déchirements de la guerre d’Algérie. L’affirmation que l’amertume de l’Histoire ne doit jamais tarir l’appétit de vivre.<br /><br />Stéphane Ronchewski réussit cette performance de redonner l’émotion du présent à des pans d’histoire déjà enfouis dans une mémoire collective qu’ils ont contribué à façonner."
+    }
+  ]
+}

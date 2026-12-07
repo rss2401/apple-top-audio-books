@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1764094357,
+      "collectionId": 1790160449,
+      "artistName": "Maxime Musqua",
+      "collectionName": "Je n'aurai plus besoin d'alcool pour danser",
+      "collectionCensoredName": "Je n'aurai plus besoin d'alcool pour danser",
+      "artistViewUrl": "https://books.apple.com/fr/author/maxime-musqua/id1764094357?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/je-naurai-plus-besoin-dalcool-pour-danser/id1790160449?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/9b/30/6a9b3047-365f-856e-0d66-2b48a96b6162/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/9b/30/6a9b3047-365f-856e-0d66-2b48a96b6162/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Audible Studios",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-01-02T08:00:00Z",
+      "primaryGenreName": "Biographies et mémoires",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/04/5d/58045de9-ca6f-f499-3b2b-e26cfadf3310/mzaf_7847362567349700929.std.aac.p.m4a",
+      "description": "À l’époque de nos pères,&#xa0; les problèmes d’alcool, c’était tabou.<br /><br />Dans ce livre, je lui fais sa fête, au tabou.<br /><br />Baboum ! Régalez-vous.<br /><br />Maxime fucking Musqua"
+    }
+  ]
+}

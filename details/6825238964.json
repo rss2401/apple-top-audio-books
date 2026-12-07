@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1424692217,
+      "collectionId": 6825238964,
+      "amgArtistId": 331138,
+      "artistName": "Charles Dickens",
+      "collectionName": "Eine Weihnachtsgeschichte",
+      "collectionCensoredName": "Eine Weihnachtsgeschichte",
+      "artistViewUrl": "https://books.apple.com/de/author/charles-dickens/id1424692217?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/eine-weihnachtsgeschichte/id6825238964?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/98/86/7e988651-6cf9-0fa0-b1fe-e4fc2ac2cf91/9788727380841.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/98/86/7e988651-6cf9-0fa0-b1fe-e4fc2ac2cf91/9788727380841.jpg/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 Saga Egmont",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-10-02T07:00:00Z",
+      "primaryGenreName": "Klassiker",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/52/d0/d252d07f-916f-a707-5945-d1f1ecb6749f/mzaf_16874852561764602928.std.aac.p.m4a",
+      "description": "Ein versteinertes Herz, drei nächtliche Geister und die letzte Chance auf Erlösung …\n\n\nLondon, 1843. Schon als junger Mann findet Ebenezer Scrooge seine Bestimmung im kalten Glanz des Goldes: Für den hartherzigen Geldverleiher zählen nur Bilanzen und Gewinne, Mitgefühl und Nächstenliebe sind für ihn reine Zeitverschwendung. Doch am Weihnachtsabend holt ihn plötzlich die Vergangenheit ein: Der Geist seines verstorbenen Partners Marley kündigt ihm drei nächtliche Besucher an. Von diesen wird Scrooge mit der bitteren Armut seines Angestellten Bob Cratchit und dem drohenden Schatten eines namenlosen Grabes konfrontiert – und steht nun vor der schwersten Prüfung seines Lebens. Kann eine einzige Nacht sein versteinertes Herz doch noch erweichen?\n\n\n»Dickens' Erzählung wird zur Blaupause dafür, wie man richtig Weihnachten feiert« SWR Kultur\n\n\nCharles Dickens' berühmte Novelle hat das Weihnachtsfest, wie wir es heute kennen, geprägt und ist noch heute die Lieblingslektüre von Kindern und Erwachsenen in der Adventszeit.\n\n\nErscheint bei dotbooks als eBook und bei Saga Egmont als Hörbuch, gelesen von David Nathan, der deutschen Synchronstimme von Johnny Depp."
+    }
+  ]
+}

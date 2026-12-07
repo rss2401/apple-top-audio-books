@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 586171320,
+      "collectionId": 1479142146,
+      "artistName": "今野敏",
+      "collectionName": "ST 警視庁科学特捜班 黒いモスクワ",
+      "collectionCensoredName": "ST 警視庁科学特捜班 黒いモスクワ",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E4%BB%8A%E9%87%8E%E6%95%8F/id586171320?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/st-%E8%AD%A6%E8%A6%96%E5%BA%81%E7%A7%91%E5%AD%A6%E7%89%B9%E6%8D%9C%E7%8F%AD-%E9%BB%92%E3%81%84%E3%83%A2%E3%82%B9%E3%82%AF%E3%83%AF/id1479142146?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/98/fc/b9/98fcb90b-9ee5-d096-ce2a-0de727499c0f/square_artwork.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/98/fc/b9/98fcb90b-9ee5-d096-ce2a-0de727499c0f/square_artwork.jpg/100x100bb.jpg",
+      "collectionPrice": 1477,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2019-03-10T08:00:00Z",
+      "primaryGenreName": "フィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4d/2c/3c/4d2c3ceb-d780-d503-c5b5-f79fd6937906/mzaf_850124709599540698.std.aac.p.m4a",
+      "description": "2018年5月にデビュー40周年を迎えた警察小説の名手、今野敏の大人気作「ST」の“色シリーズ”第3弾が登場!\n\nロシアの捜査当局と情報交換のために急遽出張せよ――。\nモスクワに到着した警視庁科学特捜班、通称STの百合根と赤城を待ち構えていたのは、\nロシア正教会で起きたマフィア怪死事件だった。\nさらに、日本人フリーライターも変死して……。\nSTシリーズ第3弾。\n\n【キャスト】\n男性:篠原孝太朗\n女性:瀬戸歩"
+    }
+  ]
+}

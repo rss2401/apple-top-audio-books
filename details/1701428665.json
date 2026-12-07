@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1692988519,
+      "collectionId": 1701428665,
+      "artistName": "Klara Hanstein",
+      "collectionName": "Liebe Angst, halt doch mal die Klappe!",
+      "collectionCensoredName": "Liebe Angst, halt doch mal die Klappe!",
+      "artistViewUrl": "https://books.apple.com/de/author/klara-hanstein/id1692988519?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/liebe-angst-halt-doch-mal-die-klappe/id1701428665?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/a8/ba/1ca8baa3-7133-f72b-4d65-d94230f69d6a/9783833892783.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/a8/ba/1ca8baa3-7133-f72b-4d65-d94230f69d6a/9783833892783.jpg/100x100bb.jpg",
+      "collectionPrice": 15.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2023 GRÄFE UND UNZER VERLAG",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2023-09-04T07:00:00Z",
+      "primaryGenreName": "Ratgeber",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/35/55/fa/3555fab1-5394-68c6-f694-55adf9e9c7ba/mzaf_15427713027457946157.std.aac.p.m4a",
+      "description": "Angst ist kein guter Ratgeber. Dieses Buch dagegen schon. Denn es zeigt dir wirksame Strategien gegen Angst und Panikattacken.\nIn unsicheren Zeiten kann sich unsere Psyche manchmal nicht mehr von allein regulieren. Das ist nicht ungewöhnlich und kein Grund, an dir zu zweifeln. Die Psychologin und Psychotherapeutin Klara Hanstein war selbst betroffen.\nIhre eigene Geschichte und die Erfahrungen vieler Menschen, die ihre Tools angewendet haben, zeigen: Es ist möglich, sich selbst zu helfen.\nDafür verbindet sie verständliches Wissen über dein Gehirn und dein Nervensystem mit liebevollen, originellen, einfachen und gehirngerechten Übungen.\nDu erfährst:\n\n- wie Ängste in Gehirn und Nervensystem entstehen, damit du deine Reaktionen besser einordnen kannst\n- wie du den Kreislauf von Angst und Panik unterbrichst\n- welche einfachen Übungen Kopf, Körper und Gefühle beruhigen, damit du im Alltag Schritt für Schritt wieder Ruhe und Sicherheit findest\n24 vielfach erprobte Tools begleiten dich auf diesem Weg.\nEin Buch zur Selbsthilfe mit verständlichem Wissen und konkreten Übungen, die deinen Alltag wieder aufhellen."
+    }
+  ]
+}

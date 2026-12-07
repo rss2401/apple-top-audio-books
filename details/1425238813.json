@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 199152768,
+      "collectionId": 1425238813,
+      "amgArtistId": 1077055,
+      "artistName": "Daniel Kehlmann",
+      "collectionName": "Tyll",
+      "collectionCensoredName": "Tyll",
+      "artistViewUrl": "https://books.apple.com/de/author/daniel-kehlmann/id199152768?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/tyll/id1425238813?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/c9/a3/b2c9a338-f0f6-5815-0838-1b55e9a55c56/9783732416042.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/c9/a3/b2c9a338-f0f6-5815-0838-1b55e9a55c56/9783732416042.jpg/100x100bb.jpg",
+      "collectionPrice": 19.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2017 Argon Verlag AVE GmbH",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2017-10-11T07:00:00Z",
+      "primaryGenreName": "Belletristik",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/6f/6d/c56f6dd7-686d-fe35-31fe-579a9786bbed/mzaf_14611640520697967848.std.aac.p.m4a",
+      "description": "Tyll Ulenspiegel – Vagant und Schausteller, Entertainer und Provokateur – wird zu Beginn des 17. Jahrhunderts in einem Dorf geboren, in dem sein Vater, ein Müller, als Magier und Welterforscher schon bald mit der Kirche in Konflikt gerät. Tyll muss fliehen, die Bäckerstochter Nele begleitet ihn. Auf ihren Wegen durch das vom Dreißigjährigen Krieg verheerte Land begegnen sie vielen kleinen Leuten und einigen der sogenannten Großen: Gelehrten, Ärzten, Henkern und Jongleuren, einem exilierten Königspaar und nicht zuletzt einem Weltweisen, dessen größtes Geheimnis darin besteht, dass er seine aufsehenerregenden Versuchsergebnisse erschwindelt und erfunden hat …&#xa0;Ein Meisterwerk der Sprache, der Bilder und der Phantasie."
+    }
+  ]
+}

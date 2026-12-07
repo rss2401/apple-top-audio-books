@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 445837120,
+      "collectionId": 1791779485,
+      "amgArtistId": 3115597,
+      "artistName": "Joe Dispenza",
+      "collectionName": "Rompre avec soi-même pour se créer à nouveau (Version intégrale) (Unabridged)",
+      "collectionCensoredName": "Rompre avec soi-même pour se créer à nouveau (Version intégrale) (Unabridged)",
+      "artistViewUrl": "https://books.apple.com/fr/author/joe-dispenza/id445837120?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/rompre-avec-soi-m%C3%AAme-pour-se-cr%C3%A9er-%C3%A0-nouveau-version/id1791779485?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/67/0d/d2670d02-fe7b-eebf-ddc0-e7c4da86d15d/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/67/0d/d2670d02-fe7b-eebf-ddc0-e7c4da86d15d/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 15.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 ADA audio - SGNT média inc.",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-08-31T07:00:00Z",
+      "primaryGenreName": "Affaires",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/58/e3/3e58e395-92fa-7d72-b860-f778a9cbd25b/mzaf_8357955087614230855.std.aac.p.m4a",
+      "description": "Nous ne sommes pas condamnés par nos gènes à vivre une certaine forme d’existence. Une nouvelle science permet à tous les êtres humains de créer la réalité qu’ils souhaitent. Dans <i>Rompre avec soi-même</i>, le docteur Joe Dispenza, auteur, conférencier et chercheur reconnu, unit les domaines de la physique quantique, des neurosciences, de la chimie cérébrale, de la biologie et de la génétique pour nous montrer ce qu’il est vraiment possible de faire.<br /><br />Vous trouverez dans ce livre non seulement les connaissances nécessaires pour modifier tout aspect de votre personnalité, mais aussi les instruments permettant de les appliquer afin d’effectuer des changements significatifs dans les différents secteurs de votre vie. Le docteur Joe Dispenza démystifie les fausses croyances et comble le fossé existant entre la science et la spiritualité. Grâce à ses brillantes conférences sur le fonctionnement du cerveau et à ses ateliers intensifs, des milliers de personnes, dans plus de vingt pays, ont suivi ces principes pour changer leur vie du tout au tout. Une fois que l’on a réussi à perdre l’habitude de l’ancienne personnalité et que l’on a véritablement modifié son état d’esprit, la vie n’est plus jamais la même!"
+    }
+  ]
+}

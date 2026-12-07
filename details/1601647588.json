@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1366170224,
+      "collectionId": 1601647588,
+      "artistName": "Mohamed mbougar Sarr",
+      "collectionName": "La plus secrète mémoire des hommes",
+      "collectionCensoredName": "La plus secrète mémoire des hommes",
+      "artistViewUrl": "https://books.apple.com/fr/author/mohamed-mbougar-sarr/id1366170224?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-plus-secr%C3%A8te-m%C3%A9moire-des-hommes/id1601647588?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a5/e6/27/a5e62702-9da1-3a64-09e7-4bb7b01f54dc/9791035408992.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a5/e6/27/a5e62702-9da1-3a64-09e7-4bb7b01f54dc/9791035408992.jpg/100x100bb.jpg",
+      "collectionPrice": 19.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2022-01-31T08:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d0/27/02/d027022e-4fbe-e148-0707-18b25aa1a571/mzaf_3114757260612159797.std.aac.p.m4a",
+      "description": "PRIX GONCOURT 2021<br />En 2018, Diégane Latyr Faye, jeune écrivain sénégalais, découvre à Paris un livre mythique, paru en 1938 : Le Labyrinthe de l'inhumain. On a perdu la trace de son auteur, qualifié en son temps de « Rimbaud nègre », depuis le scandale que déclencha la parution de son texte. Diégane s'engage alors, fasciné, sur la piste du mystérieux T.C. Elimane, où il affronte les grandes tragédies que sont le colonialisme ou la Shoah. Du Sénégal à la France en passant par l'Argentine, quelle vérité l'attend au centre de ce labyrinthe ?<br /><br />Sans jamais perdre le fil de cette quête qui l'accapare, Diégane, à Paris, fréquente un groupe de jeunes auteurs africains : tous s'observent, discutent, boivent, font beaucoup l'amour, et s'interrogent sur la nécessité de la création à partir de l'exil. Il va surtout s'attacher à deux femmes : la sulfureuse Siga, détentrice de secrets, et la fugace photojournaliste Aïda...<br /><br />D'une perpétuelle inventivité, La plus secrète mémoire des hommes est un roman étourdissant, dominé par l'exigence du choix entre l'écriture et la vie, ou encore par le désir de dépasser la question du face-à-face entre Afrique et Occident. Il est surtout un chant d'amour à la littérature et à son pouvoir intemporel.<br /><br />Interprétation humaine"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1453183561,
+      "collectionId": 1807979155,
+      "artistName": "Kim Faber",
+      "collectionName": "Eisland",
+      "collectionCensoredName": "Eisland",
+      "artistViewUrl": "https://books.apple.com/de/author/kim-faber/id1453183561?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/eisland/id1807979155?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/5a/a7/115aa769-8804-e70d-102d-680bd917dbd7/9783759900517.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/5a/a7/115aa769-8804-e70d-102d-680bd917dbd7/9783759900517.jpg/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Random House Audio",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2025-10-20T07:00:00Z",
+      "primaryGenreName": "Belletristik",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/7f/9a/7e7f9a99-8682-8154-4743-b4ef8110eb91/mzaf_6584925451115107986.std.aac.p.m4a",
+      "description": "<b>Ein verurteilter Kindermörder wird entlassen. Juncker und Kristiansen ermitteln und decken Schreckliches auf ... Band 5 der packenden Nr.-1-SPIEGEL-Bestsellerreihe – gelesen von Stefan Kaminski</b><br /><br />Nach sieben Jahren wird der Mörder eines 11-jährigen Jungen aus dem Gefängnis entlassen, weil es Zweifel an seiner Schuld gibt. Signe Kristiansen und Martin Juncker haben damals ermittelt und sind nach wie vor von der Schuld des Mannes überzeugt. Entgegen den Anweisungen ihrer Vorgesetzten nehmen sie die Ermittlungen wieder auf. Als ein paar Tage nach der Entlassung ein Staatsanwalt verschwindet, ist es Nabiha Khalid, die auf eine brisante Verbindung zwischen den Fällen stößt ... <br /><b>Hören Sie auch die anderen hochspannenden Fälle von Juncker &amp; Kristiansen.</b><br /><br />Gekürzte Lesung mit Stefan Kaminski<br />9h 32min"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 586171320,
+      "collectionId": 1806230668,
+      "artistName": "今野敏",
+      "collectionName": "ST 警視庁科学特捜班 黄の調査ファイル",
+      "collectionCensoredName": "ST 警視庁科学特捜班 黄の調査ファイル",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E4%BB%8A%E9%87%8E%E6%95%8F/id586171320?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/st-%E8%AD%A6%E8%A6%96%E5%BA%81%E7%A7%91%E5%AD%A6%E7%89%B9%E6%8D%9C%E7%8F%AD-%E9%BB%84%E3%81%AE%E8%AA%BF%E6%9F%BB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB/id1806230668?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/d4/e4/bcd4e48e-3421-2026-2cae-068a7f2c90a8/square_artwork.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/d4/e4/bcd4e48e-3421-2026-2cae-068a7f2c90a8/square_artwork.jpg/100x100bb.jpg",
+      "collectionPrice": 1273,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2024-11-20T08:00:00Z",
+      "primaryGenreName": "フィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/43/aa/a643aa00-3128-1c14-9f34-c1611255d5d2/mzaf_1988528454358941458.std.aac.p.m4a",
+      "description": "ST山吹の真意とは――\n心の闇、心の扉\n新興宗教の若者4人は集団自殺をしたのか\n\n密室状態のマンションの一室で、若者4人の死体が発見される。彼らは皆新興宗教団体の信者たちだった――。\n集団自殺と片付けられかけたが、STは他殺の可能性を追う。入り組んだ宗教団体内の人間関係と、揺れ動く人間心理。\n僧籍を持つST山吹が、事件だけでなく人の心の裏側を解く、「色シリーズ」第3弾。"
+    }
+  ]
+}

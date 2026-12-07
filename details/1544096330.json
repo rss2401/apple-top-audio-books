@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 325617673,
+      "collectionId": 1544096330,
+      "amgArtistId": 584308,
+      "artistName": "Louis-Ferdinand Céline",
+      "collectionName": "Voyage au bout de la nuit",
+      "collectionCensoredName": "Voyage au bout de la nuit",
+      "artistViewUrl": "https://books.apple.com/fr/author/louis-ferdinand-c%C3%A9line/id325617673?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/voyage-au-bout-de-la-nuit/id1544096330?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/54/fb/3a/54fb3a1d-09ab-e602-c717-9c2422e9467c/3561302880433.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/54/fb/3a/54fb3a1d-09ab-e602-c717-9c2422e9467c/3561302880433.jpg/100x100bb.jpg",
+      "collectionPrice": 51.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2003 Frémeaux Librairie",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2020-04-17T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/e5/15/33/e5153386-4f0c-efae-216b-6fdec699116b/mzaf_15743707030515669711.std.aac.p.m4a",
+      "description": "\"Voyage au bout de la nuit, chef d’œuvre littéraire incontesté dont Denis Poadalydès nous restitue toute la force brute, est présenté pour la première fois en version numérique (en coédition avec l’Historial de la Grande Guerre, et en accord avec Gallimard et la Succession Céline).\n « Louis-Ferdinand Céline est entré dans la grande littérature comme d’autres pénètrent dans leur propre maison. Homme mûr, muni de la vaste provision d’observations du médecin et de l’artiste, avec une souveraine indifférence à l’égard de l’académisme, avec un sens exceptionnel de la vie et de la langue, Céline a écrit un livre qui demeura, même s’il en écrit d’autres et qui soient au niveau de celui-ci. » \nLéon Trotsky (The Atlantic Monthly, octobre 1935)\n\n« Denis Podalydès, une science de la lecture, une lecture non intervenante, c'est magnifique. Sur une profondeur de 16 heures, la lecture la plus extraordinaire ! » Daniel Pennac (sur France Inter - Interview Vincent Josse). \""
+    }
+  ]
+}

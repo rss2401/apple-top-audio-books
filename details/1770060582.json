@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 256687683,
+      "collectionId": 1770060582,
+      "artistName": "Rhys Bowen",
+      "collectionName": "Ein Erbe zu viel",
+      "collectionCensoredName": "Ein Erbe zu viel",
+      "artistViewUrl": "https://books.apple.com/de/author/rhys-bowen/id256687683?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/ein-erbe-zu-viel/id1770060582?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/2a/ed/f52aed26-cd9f-db4b-50f2-ffd0aef56b18/9783987786679_3000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/2a/ed/f52aed26-cd9f-db4b-50f2-ffd0aef56b18/9783987786679_3000.jpg/100x100bb.jpg",
+      "collectionPrice": 4.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2024 dp audiobooks",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2021-08-26T07:00:00Z",
+      "primaryGenreName": "Krimis und Thriller",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/aa/01/55aa0157-c20b-c3f0-12ae-4b31106e6db3/mzaf_11400712128342512735.std.aac.p.m4a",
+      "description": "Molly Murphy freut sich auf ihr erstes Weihnachtsfest mit ihrem Mann Daniel und ihrem Sohn Liam als Familie. In weihnachtlicher Nächstenliebe möchte sie aber auch den Straßenkindern helfen: Beim Lauschen der Sternensinger bemerkt sie ein kleines Mädchen mit vornehmen englischen Akzent, das so gar nicht hierher zu passen scheint. Sie und ihr Bruder sind mit ihrer Mutter nach New York gekommen, doch diese ist seither verschwunden. Molly will den beiden bei ihrer Suche helfen, doch schon bald wird sie in eine Verschwörung hineingezogen, die sie bis in die höchste Ebene der New Yorker Gesellschaft führt ...\r\n\r\nAlle Bände der Molly Murphy ermittelt-Reihe können unabhängig voneinander gehört werden."
+    }
+  ]
+}

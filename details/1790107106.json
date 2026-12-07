@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 666089948,
+      "collectionId": 1790107106,
+      "artistName": "セバスチャン・ラスカ",
+      "collectionName": "Build a Large Language Model (From Scratch) (Unabridged)",
+      "collectionCensoredName": "Build a Large Language Model (From Scratch) (Unabridged)",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E3%82%BB%E3%83%90%E3%82%B9%E3%83%81%E3%83%A3%E3%83%B3-%E3%83%A9%E3%82%B9%E3%82%AB/id666089948?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/build-a-large-language-model-from-scratch-unabridged/id1790107106?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/1a/9d/bf1a9dc3-7348-5413-c239-01aea6aca979/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/1a/9d/bf1a9dc3-7348-5413-c239-01aea6aca979/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 1833,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "copyright": "© 2024 Manning Publications",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2024-11-17T08:00:00Z",
+      "primaryGenreName": "科学",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/6f/fa/836ffa1f-ee3e-b1ef-1d43-0a45e89fbcfb/mzaf_2306546506016289519.std.aac.p.m4a",
+      "description": "Learn how to create, train, and tweak large language models (LLMs) by building one from the ground up!<br /><br />In Build a Large Language Model (from Scratch) bestselling author Sebastian Raschka guides you step by step through creating your own LLM. Each stage is explained with clear text, diagrams, and examples. You’ll go from the initial design and creation, to pretraining on a general corpus, and on to fine-tuning for specific tasks.<br /><br />This book teaches you how to:<br /><br />+ Plan and code all the parts of an LLM<br /><br />+ Prepare a dataset suitable for LLM training<br /><br />+ Fine-tune LLMs for text classification and with your own data+ Use human feedback to ensure your LLM follows instructions<br /><br />+ Load pretrained weights into an LLMBuild a Large Language Model (from Scratch) takes you inside the AI black box to tinker with the internal systems that power generative AI.<br /><br />As you work through each key stage of LLM creation, you’ll develop an in-depth understanding of how LLMs work, their limitations, and their customization methods. Your LLM can be developed on an ordinary laptop, and used as your own personal assistant.<br /><br />About the book: This is a practical and eminently-satisfying hands-on journey into the foundations of generative AI. Without relying on any existing LLM libraries, you’ll code a base model, evolve it into a text classifier, and ultimately create a chatbot that can follow your conversational instructions. And you’ll really understand it because you built it yourself!<br /><br />About the listener: Listeners need intermediate Python skills and some knowledge of machine learning. The LLM you create will run on any modern laptop and can optionally utilize GPUs.<br /><br />About the author: Sebastian Raschka is a Staff Research Engineer at Lightning AI, where he works on LLM research and develops open-source software.<br /><br /><b>PLEASE NOTE: When you purchase this title, the accompanying PDF will be available in your Audible Library along with the audio.</b>"
+    }
+  ]
+}

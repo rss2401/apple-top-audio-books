@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1126938237,
+      "collectionId": 1438422463,
+      "amgArtistId": 1776304,
+      "artistName": "Fyodor Dostoevsky",
+      "collectionName": "Weiße Nächte",
+      "collectionCensoredName": "Weiße Nächte",
+      "artistViewUrl": "https://books.apple.com/de/author/fyodor-dostoevsky/id1126938237?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/wei%C3%9Fe-n%C3%A4chte/id1438422463?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/71/e4/8c/71e48c10-d62f-20c7-dfbe-63de851f17a6/9782291051718.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/71/e4/8c/71e48c10-d62f-20c7-dfbe-63de851f17a6/9782291051718.jpg/100x100bb.jpg",
+      "collectionPrice": 0.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2018 Oregan Publishing",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2018-10-01T07:00:00Z",
+      "primaryGenreName": "Klassiker",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9f/28/47/9f28476e-8b05-9368-8d12-39969778a2be/mzaf_5067570419606448731.std.aac.p.m4a",
+      "description": "'Es war eine wundervolle Nacht, eine solche Nacht, wie sie vielleicht nur vorkommen kann, wenn wir jung sind, lieber Leser.' Mit diesem Satz eröffnet Dostojewski seine Geschichte einer beginnenden Liebe, die aus der zufälligen Begegnung zwischen dem einsamen Erzähler und der jungen Nastenka entsteht. In vier Nächten offenbaren sich die beiden ihre Ängste und Sehnsüchte. Doch Nastenkas Herz gehört einem anderen. Ebenso ergreifend wie einfühlsam erzählt Dostojewskis 'empfindsamer Roman' von der unerfüllten Liebe."
+    }
+  ]
+}

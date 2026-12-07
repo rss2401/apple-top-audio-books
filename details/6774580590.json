@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 587776347,
+      "collectionId": 6774580590,
+      "artistName": "辻村深月",
+      "collectionName": "ゼロ、ハチ、ゼロ、ナナ。: 講談社文庫",
+      "collectionCensoredName": "ゼロ、ハチ、ゼロ、ナナ。: 講談社文庫",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E8%BE%BB%E6%9D%91%E6%B7%B1%E6%9C%88/id587776347?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E3%82%BC%E3%83%AD-%E3%83%8F%E3%83%81-%E3%82%BC%E3%83%AD-%E3%83%8A%E3%83%8A-%E8%AC%9B%E8%AB%87%E7%A4%BE%E6%96%87%E5%BA%AB/id6774580590?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/5b/e3/7b5be33b-0484-360e-0005-034e230ca0ac/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/5b/e3/7b5be33b-0484-360e-0005-034e230ca0ac/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 4380,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "copyright": "© 2026 Audible Studios",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-07-10T07:00:00Z",
+      "primaryGenreName": "ミステリー",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/e4/71/e3e4715d-69d4-293f-26c1-87b4d6ef4fb1/mzaf_5391478048981367116.std.aac.p.m4a",
+      "description": "地元を飛び出した娘と、残った娘。幼馴染みの二人の人生はもう交わることなどないと思っていた。あの事件が起こるまでは。チエミが母親を殺し、失踪してから半年。みずほの脳裏に浮かんだのはチエミと交わした幼い約束。彼女が逃げ続ける理由が明らかになるとき、全ての娘は救われる。著者の新たな代表作。(講談社文庫)"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 192300525,
+      "collectionId": 1831705130,
+      "artistName": "Christian Jacq",
+      "collectionName": "Les enquêtes de l'inspecteur Higgins - Tome 2 L'assassin de la Tour de Londres",
+      "collectionCensoredName": "Les enquêtes de l'inspecteur Higgins - Tome 2 L'assassin de la Tour de Londres",
+      "artistViewUrl": "https://books.apple.com/fr/author/christian-jacq/id192300525?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/les-enqu%C3%AAtes-de-linspecteur-higgins-tome-2-lassassin/id1831705130?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/46/6f/a5466fcb-fb1c-3cc7-45ed-88517bf2bc4c/9791036643132.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/46/6f/a5466fcb-fb1c-3cc7-45ed-88517bf2bc4c/9791036643132.jpg/100x100bb.jpg",
+      "collectionPrice": 15.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2025 © Christian Jacq, 2011, 2016..℗ Lizzie, un département d'Univers Poche, Paris, 2025",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-09-18T07:00:00Z",
+      "primaryGenreName": "Policier et suspense",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/27/80/fa27808d-ae56-d6fc-5574-64b2e5b6b129/mzaf_7526453656597534800.std.aac.p.m4a",
+      "description": "Malgré un temps exécrable, une belle cérémonie pour l'investiture du nouveau gouverneur de la Tour de Londres. Poste envié, en dépit du caractère sinistre de cette ancienne prison où furent suppliciés tant d'hommes et de femmes. Une belle cérémonie gâchée par un spectre qui brandit une tête tranchée. Dans un labyrinthe de mensonges, comment identifier l'assassin ? Et les corbeaux de la Tour de Londres ne sont-ils pas les seuls à connaître la vérité ? Retrouvez tout l'univers de l'inspecteur Higgins sur : http://www.inspecteurhiggins.com/"
+    }
+  ]
+}

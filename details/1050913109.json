@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1054192112,
+      "collectionId": 1050913109,
+      "artistName": "司馬 遼太郎",
+      "collectionName": "真説宮本武蔵",
+      "collectionCensoredName": "真説宮本武蔵",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E5%8F%B8%E9%A6%AC-%E9%81%BC%E5%A4%AA%E9%83%8E/id1054192112?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E7%9C%9F%E8%AA%AC%E5%AE%AE%E6%9C%AC%E6%AD%A6%E8%94%B5/id1050913109?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/d0/0f/98/d00f98c2-ebb6-8c18-8132-c6dedfa3e629/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/d0/0f/98/d00f98c2-ebb6-8c18-8132-c6dedfa3e629/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 1120,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2015 ラジオ大阪",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2015-10-29T07:00:00Z",
+      "primaryGenreName": "フィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/27/60/20/276020f9-8c43-7d80-ccd5-1e6b6f213d7b/mzaf_5973466218493447932.std.aac.p.m4a",
+      "description": "「小説を書くようになっても、わたしは【日本とは何か】ということばかりを書き続けてきたように思います」司馬遼太郎さんが残した言葉です。\n\n家康にも使えたことがある、当時128歳の老人・渡辺幸庵から杉木三之丞が聞き取った「渡辺幸庵対話」を元にした宮本武蔵の物語です。\n曖昧な点が多い宮本武蔵の実像が、実際の武蔵にも生涯で2度会ったことがあるという幸庵の話を元に様々なエピソードを交えて描かれています。\n銀河万丈さんの渾身の朗読でお送りします。 (全23巻)"
+    }
+  ]
+}

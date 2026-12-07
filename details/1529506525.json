@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 483471105,
+      "collectionId": 1529506525,
+      "artistName": "Michel Bussi",
+      "collectionName": "Mourir sur Seine",
+      "collectionCensoredName": "Mourir sur Seine",
+      "artistViewUrl": "https://books.apple.com/fr/author/michel-bussi/id483471105?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/mourir-sur-seine/id1529506525?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/90/f0/d090f009-9e01-e931-881e-1aa7f2cb65fd/9791036605475.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d0/90/f0/d090f009-9e01-e931-881e-1aa7f2cb65fd/9791036605475.jpg/100x100bb.jpg",
+      "collectionPrice": 17.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2020 © Michel Bussi et Editions des Falaises 2008, pour le texte.℗ Lizzie, un département d'Univers Poche, Paris, 2020",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2020-09-10T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/31/a7/11/31a71127-83b4-c010-9ca8-c0bd694bab4c/mzaf_6114647709544150917.std.aac.p.m4a",
+      "description": "Sixième jour de l´Armada 2008. Un marin est retrouvé poignardé au beau milieu des quais de Rouen ! Quel tueur invisible a pu commettre ce crime impossible ? Quel étrange pacte semble lier des matelots du monde entier ? De quels trésors enfouis dans les méandres de la Seine sont-ils à la recherche ?Une implacable machination... qui prend en otage huit millions de touristes, une course effrénée contre la montre avant la parade de la Seine."
+    }
+  ]
+}

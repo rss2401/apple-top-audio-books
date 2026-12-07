@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1436850662,
+      "collectionId": 1440365858,
+      "artistName": "CELINE ALVAREZ",
+      "collectionName": "Les Lois naturelles de l'enfant",
+      "collectionCensoredName": "Les Lois naturelles de l'enfant",
+      "artistViewUrl": "https://books.apple.com/fr/author/celine-alvarez/id1436850662?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/les-lois-naturelles-de-lenfant/id1440365858?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f9/e1/49/f9e14915-790a-e798-d273-95519493de5f/9782367623443.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f9/e1/49/f9e14915-790a-e798-d273-95519493de5f/9782367623443.jpg/100x100bb.jpg",
+      "collectionPrice": 20.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2017-02-15T08:00:00Z",
+      "primaryGenreName": "Santé et bien-être",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/8e/fd/3f/8efd3f2c-3998-3cbc-c105-3262025c6241/mzaf_3456420561993349833.std.aac.p.m4a",
+      "description": "L’enfant naît câblé pour apprendre et pour aimer. Chaque jour, les neurosciences nous révèlent son incroyable potentiel. Pourtant, par manque d’information, nous lui imposons un système éducatif inadapté qui freine son apprentissage et n’encourage pas sa bienveillance innée. Plus de 40&#xa0;% de nos enfants sortent du primaire avec des lacunes qui les empêcheront de poursuivre une scolarité normale.<br />Céline Alvarez a mené une expérience dans une maternelle en zone d’éducation prioritaire et «&#xa0;plan violence&#xa0;», à Gennevilliers. Elle a respecté les «&#xa0;lois naturelles de l’enfant&#xa0;» et les résultats ont été exceptionnels. À la fin de la deuxième année, tous les enfants de grande section et 90&#xa0;% de moyenne section étaient lecteurs et affichaient d’excellentes compétences en arithmétique. Ils avaient par ailleurs développé de grandes qualités morales et sociales.<br />Céline Alvarez explique de manière limpide les grands principes scientifiques qui sous-tendent l’apprentissage et l’épanouissement. Elle partage son expérience, les activités qui peuvent aider les enfants à développer leur potentiel, ainsi que la posture appropriée de l’adulte.<br />Plus d’un millier d’enseignants de maternelle s’inspirent déjà de Céline Alvarez et plus de deux millions d’internautes ont consulté son site."
+    }
+  ]
+}

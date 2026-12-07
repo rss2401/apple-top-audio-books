@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 866029386,
+      "collectionId": 1724722811,
+      "artistName": "Béatrice Hammer",
+      "collectionName": "Kivousavé",
+      "collectionCensoredName": "Kivousavé",
+      "artistViewUrl": "https://books.apple.com/fr/author/b%C3%A9atrice-hammer/id866029386?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/kivousav%C3%A9/id1724722811?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ab/2a/5b/ab2a5b04-d34a-81fd-d481-db76224f7a3a/9782384391134.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ab/2a/5b/ab2a5b04-d34a-81fd-d481-db76224f7a3a/9782384391134.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2024 Les éditions d'Avallon",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2024-05-03T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/22/0b/f2220b7e-e871-1d44-04be-7590d8b55283/mzaf_14926962836414347700.std.aac.p.m4a",
+      "description": "Kivousavé, on n'en parle qu'à mots couverts, à l'heure du thé.\r\nKivousavé, c'est la mère de la narratrice, disparue quand elle avait deux ans. Depuis, l'enfant vit entre son père, trop faible, et sa grand-mère, qu'elle déteste.\r\nÀ 12 ans, elle découvre que sa mère n'est pas morte comme on le lui avait fait croire. Que cachent ces mensonges ? Pourquoi sa mère est-elle partie ? Qu'est-elle devenue ?\r\nLa narratrice est sûre d'une chose : elle va la retrouver."
+    }
+  ]
+}

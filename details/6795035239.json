@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1375868298,
+      "collectionId": 6795035239,
+      "amgArtistId": 22207,
+      "artistName": "Gary Chapman",
+      "collectionName": "Au cœur des 5 langages de l'amour",
+      "collectionCensoredName": "Au cœur des 5 langages de l'amour",
+      "artistViewUrl": "https://books.apple.com/fr/author/gary-chapman/id1375868298?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/au-c%C5%93ur-des-5-langages-de-lamour/id6795035239?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/ac/0d/d9ac0da2-b42d-d50c-bb40-546a4e5e842d/9791028539122.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/ac/0d/d9ac0da2-b42d-d50c-bb40-546a4e5e842d/9791028539122.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 Editions Leduc",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-08-27T07:00:00Z",
+      "primaryGenreName": "Santé et bien-être",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/02/d2/f102d2c0-1198-6af8-edb8-3ff3e43d4d48/mzaf_9449454673694360099.std.aac.p.m4a",
+      "description": "Dans cette édition condensée du best-seller international, Les 5 langages de l'amour vendu à des millions d'exemplaires dans le\r\nmonde, Gary Chapman identifie cinq moyens d'expression principaux par lesquels chaque individu peut manifester son amour : les\r\nparoles valorisantes, les moments de qualité, les cadeaux, les services rendus, le toucher physique.\r\nCar après quelques mois ou années de vie à deux, il est difficile de continuer à s'aimer comme au premier jour. Pour vous aimer toute\r\nvotre vie, apprenez à exprimer votre amour dans le langage que l'autre comprend… et à écouter quand il vous dit,à sa façon, « je t'aime ».\r\n\r\nQuelques heures d'écoute pour comprendre les grands principes de ce livre qui a changé la vie de millions de couples."
+    }
+  ]
+}

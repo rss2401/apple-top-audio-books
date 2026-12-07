@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1356127649,
+      "collectionId": 1747792592,
+      "artistName": "Sophie Astrabie",
+      "collectionName": "La somme de nos vies",
+      "collectionCensoredName": "La somme de nos vies",
+      "artistViewUrl": "https://books.apple.com/fr/author/sophie-astrabie/id1356127649?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-somme-de-nos-vies/id1747792592?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/fc/36/13fc36e3-1df3-a15a-1e13-f0c055e5fad2/9782073052704.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/fc/36/13fc36e3-1df3-a15a-1e13-f0c055e5fad2/9782073052704.jpg/100x100bb.jpg",
+      "collectionPrice": 15.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2024 Editions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2024-06-01T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/19/7b/1d197b92-2255-8f80-8425-0b59ce51eb3d/mzaf_16778279909094351240.std.aac.p.m4a",
+      "description": "Camille, jeune fleuriste qui rêve sa vie, visite des appartements qu’elle n’a aucune intention d’acheter. \nMarguerite, quatre-vingt-sept ans, met en vente son appartement qu’elle s’est pourtant juré de ne jamais quitter. \nDerrière leurs fenêtres qui se font face, dans cette rue parisienne, la vie de l’une apparaît à l’autre comme dans un reflet. Les mensonges de Camille à son entourage et les secrets de Marguerite enfouis soigneusement depuis l’enfance se croisent et se répondent… Jusqu’à ce que Thomas, agent immobilier rêveur, entre en scène.\nComment prendre sa vie à bras-le-corps quand on a décidé d’en vivre une autre ? \n\nAudrey Botbol interprète avec douceur et gaieté la somme des vies des personnages de Sophie Astrabie. \n\nCouverture : © Création studio J'ai lu / illustration : Virginie Cognet"
+    }
+  ]
+}

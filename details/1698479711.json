@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 272413733,
+      "collectionId": 1698479711,
+      "artistName": "William Peter Blatty",
+      "collectionName": "L'Exorciste",
+      "collectionCensoredName": "L'Exorciste",
+      "artistViewUrl": "https://books.apple.com/fr/artist/william-peter-blatty/272413733?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/lexorciste/id1698479711?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b8/4b/40/b84b4015-60c0-1d23-047f-963e35847d2d/9791036629914.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b8/4b/40/b84b4015-60c0-1d23-047f-963e35847d2d/9791036629914.jpg/100x100bb.jpg",
+      "collectionPrice": 18.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2023 Titre original: THE EXORCIST..© William Peter Blatty, 1971 .. Éditions Robert Laffont, S.A., Paris, 1971,..2011 ℗ Lizzie, un département d'Univers Poche, Paris, 2023",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2023-08-10T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/69/34/0a/69340aa0-87c1-46da-7bfd-d80618114f1f/mzaf_4216258994367895612.std.aac.p.m4a",
+      "description": "Le roman à l'origine du film culte ! Des bruits insolites, des meubles qui se déplacent dans la nuit et le comportement de plus en plus mystérieux d'une enfant de douze ans, fille d'une célèbre actrice, que nul médecin, nul psychiatre, ni aucune analyse ne parvient à éclaircir... Lorsque la situation s'aggrave, il ne reste qu'à tenter l'exorcisme. C'est en partant d'un fait divers survenu dans le Maryland en 1949 que William Peter Blatty s'est lancé dans l'écriture de ce qui allait être l'un des plus grands succès de librairie de la seconde moitié du XXe siècle : paru en 1971, L'Exorciste s'est vendu à plus de treize millions d'exemplaires pour les seuls Etats-Unis et a été traduit dans le monde entier. Un succès encore amplifié par l'adaptation cinématographique de William Friedkin deux ans plus tard, qui deviendrait l'un des plus célèbres films d'horreur de l'histoire du cinéma.\" Si ce roman effraie encore aujourd'hui, c'est moins par ce qu'il raconte que par le style clinique de l'auteur, par ses non-dits et par sa manière de dépeindre l'Amérique matérialiste. \" L'Express"
+    }
+  ]
+}

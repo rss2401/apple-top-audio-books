@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1549344169,
+      "collectionId": 1757840964,
+      "artistName": "Ali Hazelwood",
+      "collectionName": "Love on the brain",
+      "collectionCensoredName": "Love on the brain",
+      "artistViewUrl": "https://books.apple.com/fr/author/ali-hazelwood/id1549344169?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/love-on-the-brain/id1757840964?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/06/47/a206477f-8631-f9e5-54d2-876a644a7f44/9791035417208.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/06/47/a206477f-8631-f9e5-54d2-876a644a7f44/9791035417208.jpg/100x100bb.jpg",
+      "collectionPrice": 21.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2024-08-28T07:00:00Z",
+      "primaryGenreName": "Romance",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/96/53/1b9653ba-d6c5-fbd1-7d1f-3bab0857a96b/mzaf_16179859010970021930.std.aac.p.m4a",
+      "description": "Oui, c’était un colosse taciturne, maussade et sombre. Il était secret, introverti. Il avait un tempérament réservé et distant. Je ne pouvais exiger de lui qu’il m’apprécie, et n’en avais aucune intention. Toutefois, s’il pouvait être courtois, poli, même aimable avec tous les autres, il aurait pu faire un effort avec moi, aussi. Mais non – à l’évidence, Levi&#xa0; Ward me méprisait, et, face à une telle haine… Eh bien. Je n’avais d’autre choix que le haïr en retour.<br />&#xa0; <br />Comme une Jedi vengeresse aux cheveux violets rétablissant l’équilibre dans un univers d’hommes, Bee Königswasser vit selon une règle simple : que ferait Marie Curie ? Si la NASA lui proposait de diriger un projet de neuro-ingénierie, Marie accepterait sans hésitation ! Mouais. Mais la mère de la physique moderne n’a jamais eu à codiriger avec Levi Ward… son ennemi juré de la fac. Séduisant et ténébreux (évidemment). Qui s’est toujours tenu à des années-lumière de distance d’elle. Pourtant, peu après son arrivée à Houston, Bee jurerait voir Levi s’adoucir pour devenir un allié… tout en la dévorant de ses yeux verts. Tous les neurones de Bee sont en ébullition ! Lorsqu’elle doit vraiment passer à l’action et mettre son cœur en jeu, seule une question compte : que fera Bee Königswasser ?"
+    }
+  ]
+}
