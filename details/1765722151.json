@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 492318751,
+      "collectionId": 1765722151,
+      "artistName": "Donna Henderson",
+      "collectionName": "Is This Autism? : A Guide for Clinicians and Everyone Else",
+      "collectionCensoredName": "Is This Autism? : A Guide for Clinicians and Everyone Else",
+      "artistViewUrl": "https://books.apple.com/jp/author/donna-henderson/id492318751?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/is-this-autism-a-guide-for-clinicians-and-everyone-else/id1765722151?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/2c/f5932c58-8f78-8b3d-b6f7-2de72a33df5f/9798855514483.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/93/2c/f5932c58-8f78-8b3d-b6f7-2de72a33df5f/9798855514483.jpg/100x100bb.jpg",
+      "collectionPrice": 2546,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2024 Tantor Media",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2024-09-17T07:00:00Z",
+      "primaryGenreName": "ノンフィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/b1/f8/acb1f80f-077f-5cf2-60b2-4275e4dcd7e0/mzaf_16665212221009764041.std.aac.p.m4a",
+      "description": "Though our understanding of autism has greatly expanded, many autistic individuals are still missed or misdiagnosed. This highly accessible book clarifies many ways that autism can present, particularly in people who camouflage to hide their autistic traits.<br /><br />The authors take the listener step by step through the diagnostic criteria, incorporating the latest research as well as quotes from over 100 autistic contributors that bring that research to life. They also describe many aspects of autism that are not included in the current diagnostic criteria, such as autistic strengths and co-occurring disorders. Listeners will learn about highly relevant topics, such as different types of empathy, sensory systems that are not well known, neuro-crash and burn out, and relative versus absolute thinking.<br /><br />This book provides a deep, current, and neurodiversity-affirmative understanding of the less obvious presentations of autism. It is relevant to all healthcare professionals, educators, family members, autistic individuals, and anyone who is curious about autism."
+    }
+  ]
+}

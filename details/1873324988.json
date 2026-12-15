@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1003670895,
+      "collectionId": 1873324988,
+      "artistName": "Stefan Wollschläger, Krimi und Thriller Hörbücher & Hörbuch Bestseller",
+      "collectionName": "Friesenkunst: Band 1 - 12 - Die große Friesensaga",
+      "collectionCensoredName": "Friesenkunst: Band 1 - 12 - Die große Friesensaga",
+      "artistViewUrl": "https://books.apple.com/de/author/stefan-wollschl%C3%A4ger/id1003670895?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/friesenkunst-band-1-12-die-gro%C3%9Fe-friesensaga/id1873324988?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/e5/8a/ade58a93-504e-3101-7be0-ae166bc0f59f/4069829506595.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/e5/8a/ade58a93-504e-3101-7be0-ae166bc0f59f/4069829506595.jpg/100x100bb.jpg",
+      "collectionPrice": 4.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 4,
+      "copyright": "© 2026 Winterfeld Verlag",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-02-20T08:00:00Z",
+      "primaryGenreName": "Krimis und Thriller",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/19/99/951999f1-a7ea-5633-8cf7-15d0f0550091/mzaf_9517744842311424222.std.aac.p.m4a",
+      "description": "Jeder Mensch hat ein Geheimnis\r\n\r\nBei einer Meerbude wird die Leiche eines Malers aus Bensersiel entdeckt. Das Einzige, was er bei sich hat, ist eine Eintrittskarte der Kunsthalle Emden. Hauptkommissarin Diederike Dirks verfolgt mehrere Spuren, aber je tiefer sie gräbt, desto unklarer wird das Motiv für den sehr professionell ausgeführten Mord. Etwas Ablenkung findet sie bei ihrer alten Schulfreundin Iba Gerdes, die sich nach der Trennung von ihrem untreuen Ehemann eine Auszeit in Dornum nimmt. Allerdings bleibt Iba nicht lange Single. Doch ist ihr neuer Freund wirklich ein Traumprinz? Plötzlich stößt Dirks auf eine heiße Spur, und die Ereignisse überschlagen sich."
+    }
+  ]
+}

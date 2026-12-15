@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 137656548,
+      "collectionId": 606679427,
+      "amgArtistId": 890089,
+      "artistName": "André Comte-Sponville",
+      "collectionName": "La philosophie en 1 heure: Collection \"Que sais-je?\"",
+      "collectionCensoredName": "La philosophie en 1 heure: Collection \"Que sais-je?\"",
+      "artistViewUrl": "https://books.apple.com/fr/author/andr%C3%A9-comte-sponville/id137656548?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-philosophie-en-1-heure-collection-que-sais-je/id606679427?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f8/37/9d/f8379dc9-23fc-e007-07af-2c0d797b35c5/lg_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f8/37/9d/f8379dc9-23fc-e007-07af-2c0d797b35c5/lg_image.jpg/100x100bb.jpg",
+      "collectionPrice": 6.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2013 Presses universitaires de France",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2013-01-21T08:00:00Z",
+      "primaryGenreName": "Essais et sciences humaines",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5e/1b/02/5e1b025f-f0c1-8810-f3b0-c71e9137ba8e/mzaf_16203835750208215595.std.aac.p.m4a",
+      "description": "Une heure de promenade auditive en compagnie de Christiane Cohendy pour comprendre ce qu'est La philosophie à partir du texte d'André Comte-Sponville, telle est l'invitation de ce livre audio. \n \n 01 - Introduction - Qu'est-ce que la philosophie \n 02 - Des Présocratiques à Aristote \n 03 - Des Sceptiques à Pascal \n 04 - De Spinoza à Kant \n 05 - De Hegel à Nietzsche \n 06 - De Marx à Derrida \n 07 - Domaines et courant. Philosophie et sagesse \nLa philosophie intrigue ou effraie ceux qui ne la connaissent pas. Elle passionne, depuis vingt-cinq siècles, beaucoup de ceux qui ont pris la peine de l'étudier, à commencer par certains des plus grands génies de l'humanité, qui ont fait son histoire et sa grandeur. C'est cette passion qu'André Comte-Sponville veut, par la voix de Christiane Cohendy, rendre compréhensible. Il explique ce qu'est la philosophie et comment elle a évolué à travers les siècles. L'ensemble constitue une introduction à la philosophie, donc aussi - mais c'est à chacun d'inventer la sienne - à la sagesse."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 416100063,
+      "collectionId": 1646083374,
+      "amgArtistId": 3130999,
+      "artistName": "Franck Thilliez",
+      "collectionName": "Pandemia",
+      "collectionCensoredName": "Pandemia",
+      "artistViewUrl": "https://books.apple.com/fr/author/franck-thilliez/id416100063?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/pandemia/id1646083374?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/80/47/07/804707a8-5dff-1ca9-5ddf-dcec1070dd74/9791036612787.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/80/47/07/804707a8-5dff-1ca9-5ddf-dcec1070dd74/9791036612787.jpg/100x100bb.jpg",
+      "collectionPrice": 21.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2022 © 2015, Fleuve Éditions, département d'Univers Poche..℗ Lizzie, un département d'Univers Poche, Paris, 2022",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2022-10-13T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/7b/28/62/7b286232-2cd7-7823-60de-07ec51e9ed4c/mzaf_4926601183237008874.std.aac.p.m4a",
+      "description": "\" Une épidémie de nuits blanches en perspective. \" ELLE Comme chaque matin, Amandine a quitté sa maison de verre pour les locaux de l'Institut Pasteur. Mais ce matin-là est particulier. Appelée pour des prélèvements à la réserve ornithologique du Marquenterre, la microbiologiste est déconcertée : trois cadavres de cygnes gisent sur une étendue d'eau.En forêt de Meudon, un homme et son chien ont été abattus. Dans l'étang tout proche, un sac de toile contenant des ossements : quatre corps en kit.Et pendant ce temps, une grippe à la souche non identifiable vire à l'épidémie et fauche jusqu'aux plus robustes du quai des Orfèvres, mettant à l'épreuve Franck Sharko et Lucie Henebelle..."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 269443337,
+      "collectionId": 1440369595,
+      "artistName": "Jean-Christophe Grangé",
+      "collectionName": "Le passager",
+      "collectionCensoredName": "Le passager",
+      "artistViewUrl": "https://books.apple.com/fr/author/jean-christophe-grang%C3%A9/id269443337?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-passager/id1440369595?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/24/dd/90/24dd90ae-1c21-8940-f3b8-a4cf97795fc9/9782356413840.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/24/dd/90/24dd90ae-1c21-8940-f3b8-a4cf97795fc9/9782356413840.jpg/100x100bb.jpg",
+      "collectionPrice": 21.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2011-10-12T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/51/71/7a/51717a2b-c29a-0de4-b2c9-8b9b347e1b3c/mzaf_6037988606413058278.std.aac.p.m4a",
+      "description": "Je suis l’ombre.<br />Je suis la proie.<br />Je suis le tueur.<br />Je suis la cible.<br /><br />Pour m’en sortir, une seule option :<br />fuir l’autre.<br />Mais si l’autre est moi-même ?...<br /><br />Jean-Christophe Lebert restitue au texte de Jean-Christophe Grangé cette tension qui enferme le lecteur dans un labyrinthe cauchemardesque."
+    }
+  ]
+}

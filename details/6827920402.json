@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 407226596,
+      "collectionId": 6827920402,
+      "artistName": "Albert Uderzo & René Goscinny",
+      "collectionName": "Astérix et les Goths suivi d'Astérix chez les Bretons",
+      "collectionCensoredName": "Astérix et les Goths suivi d'Astérix chez les Bretons",
+      "artistViewUrl": "https://books.apple.com/fr/author/albert-uderzo/id407226596?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/ast%C3%A9rix-et-les-goths-suivi-dast%C3%A9rix-chez-les-bretons/id6827920402?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/5f/30/295f3062-116f-5652-2497-86b1a6d4b608/9791035424732-001-y.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/29/5f/30/295f3062-116f-5652-2497-86b1a6d4b608/9791035424732-001-y.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-11-12T08:00:00Z",
+      "primaryGenreName": "Comédie",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/1d/13/031d1363-c95a-c63d-dfcb-a696b2e6a94e/mzaf_15901381899993419266.std.aac.p.m4a",
+      "description": "Retrouvez vos Gaulois préférés dans une nouvelle expérience sonore inoubliable ! 6 voix exceptionnelles, une musique originale et des bruitages sur-mesure, pour faire le plein d’aventures renversantes avec Astérix et Obélix.<br /><br />Astérix et les Goths &#xa0; <br />&#xa0; <br />Comme chaque année, Panoramix se rend avec plaisir dans la forêt des Carnutes pour participer à la grande assemblée des druides gaulois. Là, un concours doit désigner le meilleur druide de l’année. Grâce à la célèbre potion magique dont il est l’inventeur, Panoramix est sûr de pouvoir revenir au village avec le trophée très convoité du Menhir d’or.<br />&#xa0; <br />Non loin de là, les Goths s’intéressent beaucoup à ce concours. En effet, ces barbares ambitionnent de capturer le druide vainqueur et d’user de sa magie pour envahir la Gaule et Rome. Panoramix pourra-t-il échapper au grand danger qui le guette ?<br />&#xa0; <br />Astérix chez les Bretons<br />&#xa0; <br />Jules César, décidé à repousser un peu plus loin les limites de son empire, prépare une véritable armada de légionnaires surentraînés pour envahir la Bretagne (aujourd’hui Grande-Bretagne).<br />&#xa0; <br />Pour aider son cousin breton Jolitorax dans sa lutte contre les légions romaines, Astérix traverse la Mare Britannicum (la Manche) accompagné d’Obélix et d’un tonneau rempli de « magique potion ».<br />&#xa0; <br />Commence alors pour les deux amis un périple au pays où l’on parle à l’envers, on boit la cervoise chaude, on sert le sanglier bouilli et on joue au rugby (pour le plus grand plaisir d’Obélix) !<br />&#xa0; <br />Heureusement, nos héros sauront résister à toutes ces épreuves, n’est-il pas ?<br />&#xa0; <br />Interprétation humaine"
+    }
+  ]
+}

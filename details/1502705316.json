@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 453417053,
+      "collectionId": 1502705316,
+      "artistName": "Philippa Perry",
+      "collectionName": "Das Buch, von dem du dir wünschst, deine Eltern hätten es gelesen",
+      "collectionCensoredName": "Das Buch, von dem du dir wünschst, deine Eltern hätten es gelesen",
+      "artistViewUrl": "https://books.apple.com/de/author/philippa-perry/id453417053?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/das-buch-von-dem-du-dir-w%C3%BCnschst-deine-eltern-h%C3%A4tten/id1502705316?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/aa/8d/15aa8d09-bb16-26c9-3bfc-29548bd4b972/9783844923988.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/aa/8d/15aa8d09-bb16-26c9-3bfc-29548bd4b972/9783844923988.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2020 Hörbuch Hamburg HHV GmbH",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2020-03-30T07:00:00Z",
+      "primaryGenreName": "Sachbücher",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/c7/7f/95c77f28-cabe-6655-0d34-97ed2e263e47/mzaf_10724444484432422490.std.aac.p.m4a",
+      "description": "»Ein ganz besonderer Erziehungsratgeber.« ZEIT\nIn ihrem Bestseller erklärt Philippa Perry, worauf es zwischen Eltern&#xa0;und Kindern wirklich ankommt. Die erfahrene Psychotherapeutin verrät, wie wir schmerzliche Erfahrungen&#xa0;aus der eigenen Kindheit nicht weitergeben, sondern heilen. Wenn wir uns bewusst machen, dass unsere eigene Erziehung auch das Verhältnis zu&#xa0;unseren Kindern beeinflusst, können wir aus Fehlern lernen – und sie wiedergutmachen. Wir erfahren, wie wir aus negativen Verhaltensmustern ausbrechen und mit impulsiven Gefühlen umgehen.\nJetzt mit einem zusätzlichen Kapitel über Geschwister"
+    }
+  ]
+}

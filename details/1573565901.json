@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 897842904,
+      "collectionId": 1573565901,
+      "artistName": "Leïla Slimani",
+      "collectionName": "Le parfum des fleurs la nuit",
+      "collectionCensoredName": "Le parfum des fleurs la nuit",
+      "artistViewUrl": "https://books.apple.com/fr/author/le%C3%AFla-slimani/id897842904?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-parfum-des-fleurs-la-nuit/id1573565901?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4a/ea/fb/4aeafbf2-3c66-8782-d849-2c4634ef006f/9782072950476.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4a/ea/fb/4aeafbf2-3c66-8782-d849-2c4634ef006f/9782072950476.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2021 Editions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2021-07-05T07:00:00Z",
+      "primaryGenreName": "Biographies et mémoires",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ab/39/f3/ab39f34c-7071-bffa-427d-376b86be1c20/mzaf_12432101810547917542.std.aac.p.m4a",
+      "description": "Comme un écrivain qui pense que « toute audace véritable vient de l’intérieur », Leïla Slimani n’aime pas sortir de chez elle, et préfère la solitude à la distraction. Pourquoi alors accepter cette proposition d’une nuit blanche à la pointe de la Douane, à Venise, dans les collections d’art de la Fondation Pinault, qui ne lui parlent guère ?\nAutour de cette « impossibilité » d’un livre, avec un art subtil de digresser dans la nuit vénitienne, Leila Slimani nous parle d’elle, de l’enfermement, du mouvement, du voyage, de l’intimité, de l’identité, de l’entre-deux, entre Orient et Occident, où elle navigue et chaloupe, comme Venise à la pointe de la Douane, comme la cité sur pilotis vouée à la destruction et à la beauté, s’enrichissant et empruntant, silencieuse et raconteuse à la fois.\n\nUne confession discrète, pudique, qui n’appuie jamais, légère, grave, toujours à sa juste place : « Écrire, c’est jouer avec le silence, c’est dire, de manière détournée, des secrets indicibles dans la vie réelle »."
+    }
+  ]
+}

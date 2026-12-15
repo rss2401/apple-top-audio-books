@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1566448717,
+      "collectionId": 6833070593,
+      "artistName": "Isabella M. Weber",
+      "collectionName": "Antifaschistische Wirtschaftspolitik",
+      "collectionCensoredName": "Antifaschistische Wirtschaftspolitik",
+      "artistViewUrl": "https://books.apple.com/de/author/isabella-m-weber/id1566448717?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/antifaschistische-wirtschaftspolitik/id6833070593?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/f0/6c/f0f06c8e-32fb-0420-3ed3-61d3d6b53be1/9783955672881.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/f0/6c/f0f06c8e-32fb-0420-3ed3-61d3d6b53be1/9783955672881.jpg/100x100bb.jpg",
+      "collectionPrice": 21.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 Lagato Verlag",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-11-27T08:00:00Z",
+      "primaryGenreName": "Sachbücher",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/c6/f7/88c6f735-5aba-8ea5-ba06-4333fc14bec5/mzaf_10201480821561296659.std.aac.p.m4a",
+      "description": "Kurz nachdem feststand, dass Donald Trump erneut zum US-Präsidenten gewählt worden war, fragte Isabella Weber auf X: »Können wir jetzt endlich eine ernsthafte Diskussion über eine antifaschistische Wirtschaftspolitik führen?« Die Demokraten hätten die Auswirkungen der dramatisch gestiegenen Lebenshaltungskosten verkannt und so Trump mit seiner Ressentiment-Politik das Feld überlassen. Ihr Tweet ging viral und setzte eine weltweite Debatte in Gang.\nIn ihrem neuen Hörbuch legt Isabella Weber dar, wie die Grundzüge eines solchen Programms aussehen könnten: bezahlbare Güter des alltäglichen Bedarfs, demokratische Kontrolle der Konzernmacht, Kooperation statt Nationalismus. Wenn wir den weiteren Aufstieg der extremen Rechten verhindern wollen, so Weber, brauchen wir eine Wirtschaftspolitik, bei der die Bedürfnisse und die Würde der Menschen im Mittelpunkt stehen."
+    }
+  ]
+}

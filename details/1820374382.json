@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 266306976,
+      "collectionId": 1820374382,
+      "artistName": "Le Roi Lion",
+      "collectionName": "Le roi lion (L'histoire du film Disney)",
+      "collectionCensoredName": "Le roi lion (L'histoire du film Disney)",
+      "artistViewUrl": "https://music.apple.com/fr/artist/le-roi-lion/266306976?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-roi-lion-lhistoire-du-film-disney/id1820374382?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/ab/e3/e8abe33b-648f-8352-473e-cd9b9ef0831d/4069828486249.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/ab/e3/e8abe33b-648f-8352-473e-cd9b9ef0831d/4069828486249.jpg/100x100bb.jpg",
+      "collectionPrice": 5.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Walt Disney Records",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-06-13T07:00:00Z",
+      "primaryGenreName": "Jeunesse",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/d8/59/68d85943-5d97-f218-2f2c-8e297657ec88/mzaf_10186612194959495571.std.aac.p.m4a",
+      "description": "Simba, un fougueux lionceau « voudrait déjà être roi ». Éloigné par son sombre et ambitieux oncle Scar, Simba profite de la vie avec ses drôles de compagnons Timon et Pumbaa, oubliant son rang et ses responsabilités. Mais son destin l'appelle à rentrer auprès des siens et à reprendre sa place dans le Grand Cercle de la Vie."
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1052653284,
+      "collectionId": 1695543536,
+      "artistName": "Michael Greger",
+      "collectionName": "How Not to Age",
+      "collectionCensoredName": "How Not to Age",
+      "artistViewUrl": "https://books.apple.com/jp/author/michael-greger/id1052653284?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/how-not-to-age/id1695543536?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c8/01/e4/c801e4a2-f067-039c-a2de-d09b5bc35ac6/9781529057379.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c8/01/e4/c801e4a2-f067-039c-a2de-d09b5bc35ac6/9781529057379.jpg/100x100bb.jpg",
+      "collectionPrice": 1630,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 3,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2023-12-07T08:00:00Z",
+      "primaryGenreName": "自己啓発",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/fe/c3/78/fec37823-f2ab-eb81-5b25-43fde1fc5fb7/mzaf_4788192879646299746.std.aac.p.m4a",
+      "description": "<b><i>Read by the author, Michael Greger MD.</i><br /><br />'I have never recommended a book as good as this, ever.' - Chris Evans<br /><br />The<i> Sunday Times </i>bestseller and as featured on the trending Netflix show <i>You Are What You Eat.</i><br /><br />Live better for longer with this ultimate guide to longevity from the bestselling author of <i>How Not to Die</i><i>.</i></b><br /><br />We all want to stay healthy as we age but, with so many different claims out there, it can be hard to know the best advice to follow. In <i>How Not to Age</i>, Dr Michael Greger digs into the top peer-reviewed anti-ageing research to deliver a complete and optimal guide with simple steps to extend your lifespan and slow the adverse effects of ageing.<br /><br />Inspired by the dietary and lifestyle patterns of the world’s centenarians and residents of ‘blue zone’ regions where people live the longest, Dr Greger presents easy, evidence-based ways to preserve the body functions that keep us feeling youthful, both physically and mentally. Can an apple a day really keep the doctor away? What’s better for your longevity, jogging for four hours or eating two handfuls of nuts twice a week?<br /><br /><b>Brimming with expertise, <i>How Not to Age</i> lays out practical strategies for living your longest, healthiest life – and for enjoying every moment of it.</b>"
+    }
+  ]
+}

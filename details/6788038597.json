@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1708202614,
+      "collectionId": 6788038597,
+      "artistName": "Nelio Biedermann",
+      "collectionName": "LAZAR",
+      "collectionCensoredName": "LAZAR",
+      "artistViewUrl": "https://books.apple.com/fr/author/nelio-biedermann/id1708202614?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/lazar/id6788038597?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/7a/a1/c47aa1cc-ca74-7952-6c26-33b13a123da0/9791036654374.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/7a/a1/c47aa1cc-ca74-7952-6c26-33b13a123da0/9791036654374.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2026 © Nelio Biedermann, 2025. Tous droits réservés...© Belfond, 2026, pour la traduction française...℗ Lizzie, un département d'Univers Poche, Paris, 2026",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-08-20T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/24/f2/7024f217-5803-027a-e986-6be1370e32c8/mzaf_14984460181951332247.std.aac.p.m4a",
+      "description": "Futur classique de la littérature dans la lignée des Buddenbrook de Thomas Mann, Lázár est LE phénomène de la rentrée littéraire ! Deuxième roman d'un jeune prodige de vingt-trois ans, Lázár est une prouesse littéraire, dans la lignée des Buddenbrook, de Thomas Mann ou de Cent ans de solitude, de Garcia Marquez. Interprétation humaine"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2023891,
+      "collectionId": 6823060605,
+      "artistName": "John Grisham",
+      "collectionName": "L'affaire Pélican",
+      "collectionCensoredName": "L'affaire Pélican",
+      "artistViewUrl": "https://books.apple.com/fr/author/john-grisham/id2023891?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/laffaire-p%C3%A9lican/id6823060605?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/81/bc/3881bca3-d356-05cf-337c-36b9554f5008/9791035426644-001-y.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/81/bc/3881bca3-d356-05cf-337c-36b9554f5008/9791035426644-001-y.jpg/100x100bb.jpg",
+      "collectionPrice": 22.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-12-09T08:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/97/50/e0975066-2bf3-c5a6-0d34-5043b3587803/mzaf_919384382335799602.std.aac.p.m4a",
+      "description": "Quand la nouvelle tombe au petit matin, l’Amérique est sous le choc : Abe Rosenberg et Glenn Jensen, deux hauts magistrats de la Cour suprême, ont été assassinés à quelques heures d’intervalle. Le premier était une figure légendaire de l’institution, le second, le plus jeune et le plus conservateur. Le FBI et la CIA peinent à comprendre, ils ne disposent d’aucun indice.<br />C’est Darby Shaw, jeune étudiante en droit, qui, écoutant son intuition, établit un lien entre les deux victimes. Épaulée par un journaliste du Washington Post, elle mène l’enquête… au péril de leurs vies : les enjeux sont de taille, le suspect a des amis puissants, et le gouvernement semble prêt à tout pour étouffer l’affaire.<br /><br />L’Affaire Pélican a été adapté au cinéma en 1993 par Alan J. Pakula avec Julia Roberts et Denzel Washington.<br /><br />Interprétation humaine"
+    }
+  ]
+}

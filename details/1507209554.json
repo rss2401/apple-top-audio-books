@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 271415883,
+      "collectionId": 1507209554,
+      "artistName": "Camilla Läckberg & Rémi Cassaigne",
+      "collectionName": "La sorcière",
+      "collectionCensoredName": "La sorcière",
+      "artistViewUrl": "https://books.apple.com/fr/author/camilla-l%C3%A4ckberg/id271415883?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-sorci%C3%A8re/id1507209554?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d6/c4/25/d6c42533-db4d-5562-a93f-f9a46793590f/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d6/c4/25/d6c42533-db4d-5562-a93f-f9a46793590f/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 23.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 3,
+      "copyright": "© 2026 Actes Sud",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-06-30T07:00:00Z",
+      "primaryGenreName": "Policier et suspense",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/e6/f7/32/e6f73210-5905-4d2a-f1e4-0e3a31af05fc/mzaf_10223016485529752898.std.aac.p.m4a",
+      "description": "Nea, une fillette de 4 ans, a disparu de la ferme isolée où elle habitait avec ses parents. Elle est retrouvée morte dans la forêt, à l'endroit précis où la petite Stella, même âge, qui habitait la même ferme, a été retrouvée assassinée trente ans plus tôt. Avec l'équipe du commissariat de Tanumshede, Patrik mène l’enquête, tandis qu'Erica prépare un livre sur l’affaire Stella. Sur la piste d'une très ancienne malédiction, les aventures passionnantes d'Erica et de Patrik continuent, pour le plus grand plaisir des lecteurs."
+    }
+  ]
+}

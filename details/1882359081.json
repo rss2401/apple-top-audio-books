@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1875478749,
+      "collectionId": 1882359081,
+      "artistName": "Sergio Cusani",
+      "collectionName": "Il colpevole: Serafino Ferruzzi, Raul Gardini, la maxitangente, i potenti visti da vicino",
+      "collectionCensoredName": "Il colpevole: Serafino Ferruzzi, Raul Gardini, la maxitangente, i potenti visti da vicino",
+      "artistViewUrl": "https://books.apple.com/jp/author/sergio-cusani/id1875478749?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/il-colpevole-serafino-ferruzzi-raul-gardini-la/id1882359081?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/f6/99/e0f699c3-beb7-4bc6-a139-a979dbb83086/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/f6/99/e0f699c3-beb7-4bc6-a139-a979dbb83086/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 1833,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 RIZZOLI LIBRI",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-03-05T08:00:00Z",
+      "primaryGenreName": "伝記／自叙伝",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/3d/9d/d33d9d73-2b66-beeb-a743-76ae46da9e62/mzaf_9057493494210967440.std.aac.p.m4a",
+      "description": "\"Ognuno di noi vive tante vite, spesso anche molto differenti tra loro, ma c'è sempre un filo che le tiene assieme.\" Per Sergio Cusani è il filo della politica, quella intesa nel senso più puro e nobile della parola, però. Sia quando, appena arrivato per studiare a Milano, sceglie il Movimento studentesco della Bocconi per attraversare il Sessantotto. Sia quando più maturo varca i cancelli del carcere per andare incontro alla sua \"nuova libertà\". In mezzo ci sono gli anni spericolati di un Paese dove finanza e industria correvano ancora insieme. Cusani frequenta lo studio di Aldo Ravelli, il più importante commissario di Borsa italiano e si ritrova catapultato nei mercati finanziari. In quella fase incontra Serafino Ferruzzi, il fondatore del gruppo agroindustriale per cui lavorerà fino al drammatico epilogo degli anni Novanta e alla stagione degli arresti di Mani pulite. Anzi, del processo per eccellenza, quello della maxitangente Enimont.<br /><br />All'epoca erano in molti a considerarlo un \"kamikaze\". Mentre tutti gli altri indagati cercavano di scappare, o di rovesciare la colpa su qualcun altro, o di negare, \"io ero lì\" scrive Cusani, come \"testimone privilegiato\". Intorno a lui c'erano ad affannarsi \"politici, esperti di finanza e giocatori sprovveduti, potenti e aspiranti tali, tecnici della colpa e magistrati affamati di popolarità, cronisti prezzolati e molti sbirri\". Ma un solo colpevole. Lui.<br /><br />Con sorprendente sincerità, Sergio Cusani traccia una memoria unica e un monito: \"Se ci si vuole emancipare da quella stagione di gravi errori e reati, occorre sapere con precisione il prima e il dopo. La verità è un mosaico pieno di tasselli vuoti, la verità processuale ancora di più\". Molti di questi tasselli sono raccontati qui."
+    }
+  ]
+}

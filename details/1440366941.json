@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 212351758,
+      "collectionId": 1440366941,
+      "artistName": "Maxime Chattam",
+      "collectionName": "L'appel du néant",
+      "collectionCensoredName": "L'appel du néant",
+      "artistViewUrl": "https://books.apple.com/fr/author/maxime-chattam/id212351758?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/lappel-du-n%C3%A9ant/id1440366941?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e0/97/05/e09705ac-96e3-d2d0-ba00-0ec53c24f36a/9782367625416.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e0/97/05/e09705ac-96e3-d2d0-ba00-0ec53c24f36a/9782367625416.jpg/100x100bb.jpg",
+      "collectionPrice": 20.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2018-02-14T08:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/f5/10/c8/f510c8b4-c62b-bf18-fd7b-de265f311b52/mzaf_5888842406612615124.std.aac.p.m4a",
+      "description": "Tueur en série…<br />Traque infernale.<br />Médecine légale.<br />Services secrets.<br />… Terrorisme.La victoire du Mal est-elle inéluctable ?<br />Ce thriller va détruire vos nuits et hanter vos jours.<br />Après La Conjuration Primitive et La Patience du Diable, ce troisième épisode des enquêtes de la Section de recherches de Paris nous plonge dans le monde des pires criminels et à la racine du Mal moderne."
+    }
+  ]
+}

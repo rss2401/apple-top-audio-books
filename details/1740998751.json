@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 958093226,
+      "collectionId": 1740998751,
+      "artistName": "Virginie Grimaldi",
+      "collectionName": "Plus grand que le ciel. Suivi d’un entretien inédit avec l’autrice",
+      "collectionCensoredName": "Plus grand que le ciel. Suivi d’un entretien inédit avec l’autrice",
+      "artistViewUrl": "https://books.apple.com/fr/author/virginie-grimaldi/id958093226?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/plus-grand-que-le-ciel-suivi-dun-entretien-in%C3%A9dit-avec/id1740998751?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/de/98/5cde98ae-7356-1ca1-adbf-c69bbd3633b0/9782073082138.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/de/98/5cde98ae-7356-1ca1-adbf-c69bbd3633b0/9782073082138.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2024 Éditions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2024-05-01T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/8a/e2/fd8ae21f-7fe4-1727-96f1-ac24ff8f2be9/mzaf_5812653746602237651.std.aac.p.m4a",
+      "description": "Elsa et Vincent se croisent chaque mercredi dans la salle d'attente de leur psychiatre. Elle est écorchée et mordante. Il est rêveur et intranquille. Elle est conseillère funéraire. Il est romancier. Elle vient de perdre son père. Il cache sa plus grande blessure. Elle est en retard. Il est en avance. Ils ont pourtant rendez-vous. \n\nEntre deux éclats de rire, Virginie Grimaldi capte ces instants fragiles où l'empreinte des souvenirs se mêle aux promesses d'une rencontre. \n\nAlysson Paradis, Elodie Huber et Jean-Pierre Michaël forment le trio idéal pour nous transporter dans ce roman savoureux, empreint d’une grande tendresse.\n\nCouverture : Sébastien Pelon © Flammarion"
+    }
+  ]
+}
