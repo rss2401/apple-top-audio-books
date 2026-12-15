@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 87,
+      "artistName": "Blake Pierce",
+      "id": "1526200321",
+      "name": "Condamné à fuir (Un Mystère Adèle Sharp — Volume 2)",
+      "releaseDate": "2020-07-21",
+      "kind": "audio-books",
+      "artistId": "1061299863",
+      "artistUrl": "https://books.apple.com/fr/author/blake-pierce/id1061299863",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a2/43/5e/a2435ed9-6585-273c-6356-0278f3ac7a65/9781094314945_cover.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/condamn%C3%A9-%C3%A0-fuir-un-myst%C3%A8re-ad%C3%A8le-sharp-volume-2/id1526200321"
+    }
+  ]
+}

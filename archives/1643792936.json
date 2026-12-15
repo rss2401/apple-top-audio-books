@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 69,
+      "artistName": "Chloe Walsh",
+      "id": "1643792936",
+      "name": "Binding 13: Part One : Part One (Boys of Tommen)",
+      "releaseDate": "2019-02-07",
+      "kind": "audio-books",
+      "artistId": "826056162",
+      "artistUrl": "https://books.apple.com/gb/author/chloe-walsh/id826056162",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/cd/5b/a2cd5bfe-13a1-eee2-c785-06a5f59960ae/9781528853439.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/gb/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/gb/audiobook/binding-13-part-one-part-one-boys-of-tommen/id1643792936"
+    }
+  ]
+}

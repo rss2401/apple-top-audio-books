@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 100,
+      "artistName": "Maxime Chattam",
+      "id": "1440366941",
+      "name": "L'appel du néant",
+      "releaseDate": "2018-02-14",
+      "kind": "audio-books",
+      "artistId": "212351758",
+      "artistUrl": "https://books.apple.com/fr/author/maxime-chattam/id212351758",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/e0/97/05/e09705ac-96e3-d2d0-ba00-0ec53c24f36a/9782367625416.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000051",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id50000051"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/lappel-du-n%C3%A9ant/id1440366941"
+    }
+  ]
+}

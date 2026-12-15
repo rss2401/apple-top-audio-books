@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 96,
+      "artistName": "Sebastian Fitzek & Josef Ulbig",
+      "id": "6825441065",
+      "name": "Der Nachbar (Das Hörspiel)",
+      "releaseDate": "2026-12-29",
+      "kind": "audio-books",
+      "artistId": "258171023",
+      "artistUrl": "https://books.apple.com/de/author/sebastian-fitzek/id258171023",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/d7/48/67d7484f-1064-fdbf-f496-a90bc1eebd00/9783732494781.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/der-nachbar-das-h%C3%B6rspiel/id6825441065"
+    }
+  ]
+}

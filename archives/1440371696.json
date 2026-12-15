@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 84,
+      "artistName": "Fred Vargas",
+      "id": "1440371696",
+      "name": "Quand sort la recluse - Prix Audiolib 2018",
+      "releaseDate": "2017-11-02",
+      "kind": "audio-books",
+      "artistId": "330928799",
+      "artistUrl": "https://books.apple.com/fr/author/fred-vargas/id330928799",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c5/7c/88/c57c889c-2524-6ffa-12a6-dbb1b6f9c348/9782367625089.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/quand-sort-la-recluse-prix-audiolib-2018/id1440371696"
+    }
+  ]
+}

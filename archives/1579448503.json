@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 46,
+      "artistName": "Devon Price, Ph.D.",
+      "id": "1579448503",
+      "name": "Unmasking Autism: Discovering the New Faces of Neurodiversity (Unabridged)",
+      "releaseDate": "2022-04-05",
+      "kind": "audio-books",
+      "artistId": "1562363744",
+      "artistUrl": "https://books.apple.com/jp/author/devon-price-ph-d/id1562363744",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e7/82/39/e7823984-e075-d593-4b9f-6bb8810be53b/9780593507353.d.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "ノンフィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/unmasking-autism-discovering-the-new-faces/id1579448503"
+    }
+  ]
+}

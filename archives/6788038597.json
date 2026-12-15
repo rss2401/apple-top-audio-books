@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 33,
+      "artistName": "Nelio Biedermann",
+      "id": "6788038597",
+      "name": "LAZAR",
+      "releaseDate": "2026-08-20",
+      "kind": "audio-books",
+      "artistId": "1708202614",
+      "artistUrl": "https://books.apple.com/fr/author/nelio-biedermann/id1708202614",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/7a/a1/c47aa1cc-ca74-7952-6c26-33b13a123da0/9791036654374.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/lazar/id6788038597"
+    }
+  ]
+}

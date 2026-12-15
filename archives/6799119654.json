@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 4,
+      "artistName": "Julie Caplin",
+      "id": "6799119654",
+      "name": "Covent Garden im Schnee",
+      "releaseDate": "2026-10-02",
+      "kind": "audio-books",
+      "artistId": "1231984905",
+      "artistUrl": "https://books.apple.com/de/author/julie-caplin/id1231984905",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/88/27/ba88272c-d39e-1671-5ae6-e3c1e9f350fd/9788727364544.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/covent-garden-im-schnee/id6799119654"
+    }
+  ]
+}

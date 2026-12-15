@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 97,
+      "artistName": "Isabella M. Weber",
+      "id": "6833070593",
+      "name": "Antifaschistische Wirtschaftspolitik",
+      "releaseDate": "2026-11-27",
+      "kind": "audio-books",
+      "artistId": "1566448717",
+      "artistUrl": "https://books.apple.com/de/author/isabella-m-weber/id1566448717",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/f0/6c/f0f06c8e-32fb-0420-3ed3-61d3d6b53be1/9783955672881.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "Sachbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/antifaschistische-wirtschaftspolitik/id6833070593"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 88,
+      "artistName": "Liz Rosen",
+      "id": "6791582616",
+      "name": "Prince of Sins",
+      "releaseDate": "2026-09-02",
+      "kind": "audio-books",
+      "artistId": "1611251383",
+      "artistUrl": "https://books.apple.com/de/author/liz-rosen/id1611251383",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b7/05/ec/b705eca9-519e-4d42-6083-6d27bc788ad8/9783690904902_3000.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/prince-of-sins/id6791582616"
+    }
+  ]
+}

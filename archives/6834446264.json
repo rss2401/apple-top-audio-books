@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 34,
+      "artistName": "Jean-Christian Petitfils",
+      "id": "6834446264",
+      "name": "Le Mystère Jésus",
+      "releaseDate": "2026-12-02",
+      "kind": "audio-books",
+      "artistId": "420891603",
+      "artistUrl": "https://books.apple.com/fr/author/jean-christian-petitfils/id420891603",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/1f/83/691f8373-3d7d-7667-b93d-95f2bdc32ed8/9782384498390.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000053",
+          "name": "Religion et spiritualité",
+          "url": "https://itunes.apple.com/fr/genre/id50000053"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/le-myst%C3%A8re-j%C3%A9sus/id6834446264"
+    }
+  ]
+}

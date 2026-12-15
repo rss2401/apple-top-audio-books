@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 68,
+      "artistName": "Temple Grandin & Richard Panek",
+      "id": "1602711601",
+      "name": "The Autistic Brain",
+      "releaseDate": "2021-10-26",
+      "kind": "audio-books",
+      "artistId": "1575554221",
+      "artistUrl": "https://books.apple.com/jp/author/temple-grandin/id1575554221",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/77/1d/b8/771db8c9-dfed-c3e7-4004-bb08db3d30be/9780358716921.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "ノンフィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/the-autistic-brain/id1602711601"
+    }
+  ]
+}

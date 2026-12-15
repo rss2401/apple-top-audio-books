@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 82,
+      "artistName": "Florian Plettenberg",
+      "id": "6841546445",
+      "name": "Plettigoal (Fußball, Transfers, Wahnsinn | Die Autobiografie | Deutschlands führender Transfer-Experte)",
+      "releaseDate": "2026-12-02",
+      "kind": "audio-books",
+      "artistId": "6841542867",
+      "artistUrl": "https://books.apple.com/de/author/florian-plettenberg/id6841542867",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/93/61/2f936142-2c6b-893c-e948-21eed9cc22c7/cover.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000057",
+          "name": "Sport",
+          "url": "https://itunes.apple.com/de/genre/id50000057"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/plettigoal-fu%C3%9Fball-transfers-wahnsinn-die-autobiografie/id6841546445"
+    }
+  ]
+}

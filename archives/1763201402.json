@@ -2,11 +2,11 @@
   "resultCount": 1,
   "results": [
     {
-      "month": "202610",
+      "month": "202612",
       "country": "de",
       "mediaType": "audio-books",
       "feed": "top-audio-books",
-      "rank": 76,
+      "rank": 37,
       "artistName": "Rebecca Yarros",
       "id": "1763201402",
       "name": "Onyx Storm – Flammengeküsst (Flammengeküsst-Reihe 3)",
@@ -14,7 +14,7 @@
       "kind": "audio-books",
       "artistId": "802770747",
       "artistUrl": "https://books.apple.com/de/author/rebecca-yarros/id802770747",
-      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/5e/e9/3c5ee927-b990-c45b-cb2d-ef583158d3d3/9783844937633.jpg/100x100bb.png",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/25/53/20255354-db50-2fcd-b6b4-9d19b9760873/9783844937633.jpg/100x100bb.png",
       "genres": [
         {
           "genreId": "50000055",

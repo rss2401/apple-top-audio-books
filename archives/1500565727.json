@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 94,
+      "artistName": "Nele Neuhaus",
+      "id": "1500565727",
+      "name": "Eine unbeliebte Frau (Ein Bodenstein-Kirchhoff-Krimi 1)",
+      "releaseDate": "2017-09-29",
+      "kind": "audio-books",
+      "artistId": "411665117",
+      "artistUrl": "https://books.apple.com/de/author/nele-neuhaus/id411665117",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/87/2f/19872f89-9a73-12a9-51fe-a751debd6eee/9783844916751.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/eine-unbeliebte-frau-ein-bodenstein-kirchhoff-krimi-1/id1500565727"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 91,
+      "artistName": "Martin Heimberger",
+      "id": "6820614514",
+      "name": "Mord im Hotel Silberblick - Himmel, Mord und Wolkenbruch, Folge 2 (Schwarzwald-Krimi)",
+      "releaseDate": "2026-11-01",
+      "kind": "audio-books",
+      "artistId": "6789515982",
+      "artistUrl": "https://books.apple.com/de/author/martin-heimberger/id6789515982",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/db/2d/6cdb2d70-610d-45d9-292b-144bb70ab1c7/cover.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/mord-im-hotel-silberblick-himmel-mord-und-wolkenbruch/id6820614514"
+    }
+  ]
+}

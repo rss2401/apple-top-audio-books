@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 71,
+      "artistName": "Le Roi Lion",
+      "id": "1820374382",
+      "name": "Le roi lion (L'histoire du film Disney)",
+      "releaseDate": "2025-06-13",
+      "kind": "audio-books",
+      "artistId": "266306976",
+      "artistUrl": "https://books.apple.com/fr/author/le-roi-lion/id266306976",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/ab/e3/e8abe33b-648f-8352-473e-cd9b9ef0831d/4069828486249.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000044",
+          "name": "Jeunesse",
+          "url": "https://itunes.apple.com/fr/genre/id50000044"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/le-roi-lion-lhistoire-du-film-disney/id1820374382"
+    }
+  ]
+}

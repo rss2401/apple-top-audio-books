@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 44,
+      "artistName": "Leïla Slimani",
+      "id": "1573565901",
+      "name": "Le parfum des fleurs la nuit",
+      "releaseDate": "2021-07-05",
+      "kind": "audio-books",
+      "artistId": "897842904",
+      "artistUrl": "https://books.apple.com/fr/author/le%C3%AFla-slimani/id897842904",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/4a/ea/fb/4aeafbf2-3c66-8782-d849-2c4634ef006f/9782072950476.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000042",
+          "name": "Biographies et mémoires",
+          "url": "https://itunes.apple.com/fr/genre/id50000042"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/le-parfum-des-fleurs-la-nuit/id1573565901"
+    }
+  ]
+}

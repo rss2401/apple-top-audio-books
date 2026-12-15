@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 35,
+      "artistName": "三木清",
+      "id": "1409633447",
+      "name": "人生論ノート",
+      "releaseDate": "2018-07-11",
+      "kind": "audio-books",
+      "artistId": "566856420",
+      "artistUrl": "https://books.apple.com/jp/author/%E4%B8%89%E6%9C%A8%E6%B8%85/id566856420",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b6/02/74/b60274b5-d59c-8b65-4fd2-b5483a3ea38e/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000056",
+          "name": "自己啓発",
+          "url": "https://itunes.apple.com/jp/genre/id50000056"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        },
+        {
+          "genreId": "50000052",
+          "name": "ノンフィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000052"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E4%BA%BA%E7%94%9F%E8%AB%96%E3%83%8E%E3%83%BC%E3%83%88/id1409633447"
+    }
+  ]
+}

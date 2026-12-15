@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 79,
+      "artistName": "Virginie Grimaldi",
+      "id": "1740998751",
+      "name": "Plus grand que le ciel. Suivi d’un entretien inédit avec l’autrice",
+      "releaseDate": "2024-05-01",
+      "kind": "audio-books",
+      "artistId": "958093226",
+      "artistUrl": "https://books.apple.com/fr/author/virginie-grimaldi/id958093226",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/de/98/5cde98ae-7356-1ca1-adbf-c69bbd3633b0/9782073082138.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/plus-grand-que-le-ciel-suivi-dun-entretien-in%C3%A9dit-avec/id1740998751"
+    }
+  ]
+}
