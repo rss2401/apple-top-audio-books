@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 71,
+      "artistName": "Sarah Adams & Chloé Wilde - traducteur",
+      "id": "1748062122",
+      "name": "The Cheat Sheet (French edition)",
+      "releaseDate": "2024-06-06",
+      "kind": "audio-books",
+      "artistId": "1152553",
+      "artistUrl": "https://books.apple.com/fr/author/sarah-adams/id1152553",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/d8/21/04d82147-eb1b-9929-0631-828ffe79dbe9/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/the-cheat-sheet-french-edition/id1748062122"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 62,
+      "artistName": "Greg Dean",
+      "id": "1661323160",
+      "name": "Step by Step to Stand-Up Comedy [French Edition] (Unabridged)",
+      "releaseDate": "2024-07-08",
+      "kind": "audio-books",
+      "artistId": "4303182",
+      "artistUrl": "https://books.apple.com/fr/author/greg-dean/id4303182",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/4c/8f/7c/4c8f7c40-538e-60fe-dede-b72b5d8932c4/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000046",
+          "name": "Comédie",
+          "url": "https://itunes.apple.com/fr/genre/id50000046"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000052",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id50000052"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/step-by-step-to-stand-up-comedy-french-edition-unabridged/id1661323160"
+    }
+  ]
+}

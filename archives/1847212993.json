@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 65,
+      "artistName": "Douglas Stuart",
+      "id": "1847212993",
+      "name": "John of John (Unabridged)",
+      "releaseDate": "2026-05-05",
+      "kind": "audio-books",
+      "artistId": "362054099",
+      "artistUrl": "https://books.apple.com/us/author/douglas-stuart/id362054099",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/d4/d8/7bd4d884-c20a-ca29-3bfb-a5ee625ed4b7/9781668173732.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Fiction",
+          "url": "https://itunes.apple.com/us/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/us/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/us/audiobook/john-of-john-unabridged/id1847212993"
+    }
+  ]
+}

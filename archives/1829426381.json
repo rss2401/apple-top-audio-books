@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 68,
+      "artistName": "Marc Aurèle, Platon & Épictète",
+      "id": "1829426381",
+      "name": "Réfléchissez comme les philosophes: Vers une vie éclairée",
+      "releaseDate": "2025-08-21",
+      "kind": "audio-books",
+      "artistId": "278132486",
+      "artistUrl": "https://books.apple.com/fr/author/marc-aur%C3%A8le/id278132486",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/60/54/31/60543191-fe02-6b29-a2c4-dde824019a43/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000052",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id50000052"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/r%C3%A9fl%C3%A9chissez-comme-les-philosophes-vers-une-vie-%C3%A9clair%C3%A9e/id1829426381"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 75,
+      "artistName": "Guy de Maupassant",
+      "id": "1464582309",
+      "name": "Une Famille",
+      "releaseDate": "2025-06-16",
+      "kind": "audio-books",
+      "artistId": "64434751",
+      "artistUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/e5/5e/11e55ec9-1c2d-742e-1149-3f6efa190705/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000045",
+          "name": "Classiques",
+          "url": "https://itunes.apple.com/fr/genre/id50000045"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/une-famille/id1464582309"
+    }
+  ]
+}

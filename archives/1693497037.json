@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 70,
+      "artistName": "宮部 みゆき",
+      "id": "1693497037",
+      "name": "名もなき毒: 杉村三郎シリーズ2",
+      "releaseDate": "2023-06-23",
+      "kind": "audio-books",
+      "artistId": "1155404344",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%AE%AE%E9%83%A8-%E3%81%BF%E3%82%86%E3%81%8D/id1155404344",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/13/4a/f8134ade-15f5-156d-a9fe-8ff9ed71b250/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E5%90%8D%E3%82%82%E3%81%AA%E3%81%8D%E6%AF%92-%E6%9D%89%E6%9D%91%E4%B8%89%E9%83%8E%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA2/id1693497037"
+    }
+  ]
+}

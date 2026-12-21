@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 26,
+      "artistName": "Daniel Orrett",
+      "id": "6846433251",
+      "name": "The Sojourn | Season Two - Volume Four: The Fate of Glass | Send Not to Know | The Vanished Gardens",
+      "releaseDate": "2026-12-13",
+      "kind": "audio-books",
+      "artistId": "1523464375",
+      "artistUrl": "https://books.apple.com/jp/author/daniel-orrett/id1523464375",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/53/5b/b5/535bb5c1-8b84-1e93-7e45-888979ff5335/9780466333317.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000055",
+          "name": "SF／ファンタジー",
+          "url": "https://itunes.apple.com/jp/genre/id50000055"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/the-sojourn-season-two-volume-four-the-fate-of/id6846433251"
+    }
+  ]
+}

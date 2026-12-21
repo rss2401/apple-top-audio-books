@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 55,
+      "artistName": "津川友介",
+      "id": "1518742426",
+      "name": "世界一シンプルで科学的に証明された究極の食事",
+      "releaseDate": "2018-08-17",
+      "kind": "audio-books",
+      "artistId": "1206343052",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%B4%A5%E5%B7%9D%E5%8F%8B%E4%BB%8B/id1206343052",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/77/fd/d7/77fdd731-f295-4a94-622d-3a3b61574934/square_artwork.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "ノンフィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E4%B8%96%E7%95%8C%E4%B8%80%E3%82%B7%E3%83%B3%E3%83%97%E3%83%AB%E3%81%A7%E7%A7%91%E5%AD%A6%E7%9A%84%E3%81%AB%E8%A8%BC%E6%98%8E%E3%81%95%E3%82%8C%E3%81%9F%E7%A9%B6%E6%A5%B5%E3%81%AE%E9%A3%9F%E4%BA%8B/id1518742426"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 58,
+      "artistName": "Claire Kingsley",
+      "id": "1601176637",
+      "name": "Faking Ms. Right - Dating Desasters, Band 1 (Ungekürzt)",
+      "releaseDate": "2022-02-01",
+      "kind": "audio-books",
+      "artistId": "1202075861",
+      "artistUrl": "https://books.apple.com/de/author/claire-kingsley/id1202075861",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/32/55/9b/32559b1f-9568-b3b4-5052-917d75bdd4a9/9783961055692_3000.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Liebesromane",
+          "url": "https://itunes.apple.com/de/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/faking-ms-right-dating-desasters-band-1-ungek%C3%BCrzt/id1601176637"
+    }
+  ]
+}

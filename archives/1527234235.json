@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 74,
+      "artistName": "Anthony Horowitz",
+      "id": "1527234235",
+      "name": "Moonflower Murders",
+      "releaseDate": "2020-08-20",
+      "kind": "audio-books",
+      "artistId": "81994863",
+      "artistUrl": "https://books.apple.com/jp/author/anthony-horowitz/id81994863",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/ad/85/ecad85c3-8925-7983-0780-533d2d9f1bda/9781473574342.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/moonflower-murders/id1527234235"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 4,
+      "artistName": "村上 龍",
+      "id": "6793028752",
+      "name": "悪魔のパス 天使のゴール: (幻冬舎文庫)",
+      "releaseDate": "2026-07-31",
+      "kind": "audio-books",
+      "artistId": "1868478876",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%9D%91%E4%B8%8A-%E9%BE%8D/id1868478876",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/00/4b/f3004b9d-eae3-5be6-5060-f237f2f667e8/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "ミステリー",
+          "url": "https://itunes.apple.com/jp/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E6%82%AA%E9%AD%94%E3%81%AE%E3%83%91%E3%82%B9-%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%82%B4%E3%83%BC%E3%83%AB-%E5%B9%BB%E5%86%AC%E8%88%8E%E6%96%87%E5%BA%AB/id6793028752"
+    }
+  ]
+}

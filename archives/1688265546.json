@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 97,
+      "artistName": "赤松 中学",
+      "id": "1688265546",
+      "name": "[15巻] 緋弾のアリア 15 力と銀氷: (KADOKAWA)",
+      "releaseDate": "2023-05-26",
+      "kind": "audio-books",
+      "artistId": "1600233539",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%B5%A4%E6%9D%BE-%E4%B8%AD%E5%AD%A6/id1600233539",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/88/b9/a188b9e6-3592-2e8b-697d-da36f457106f/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000093",
+          "name": "ライトノベル",
+          "url": "https://itunes.apple.com/jp/genre/id50000093"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/15%E5%B7%BB-%E7%B7%8B%E5%BC%BE%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%A2-15-%E5%8A%9B%E3%81%A8%E9%8A%80%E6%B0%B7-kadokawa/id1688265546"
+    }
+  ]
+}

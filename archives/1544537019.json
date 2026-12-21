@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 59,
+      "artistName": "Joseph Bédier",
+      "id": "1544537019",
+      "name": "Le roman de Tristan et Iseut",
+      "releaseDate": "2013-09-01",
+      "kind": "audio-books",
+      "artistId": "366182752",
+      "artistUrl": "https://books.apple.com/fr/author/joseph-b%C3%A9dier/id366182752",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/25/0c/3c/250c3c46-5a63-f14b-4878-c15e58980f03/3561302881201.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000045",
+          "name": "Classiques",
+          "url": "https://itunes.apple.com/fr/genre/id50000045"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/le-roman-de-tristan-et-iseut/id1544537019"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 91,
+      "artistName": "高野 秀行",
+      "id": "1728171835",
+      "name": "イラク水滸伝",
+      "releaseDate": "2024-01-26",
+      "kind": "audio-books",
+      "artistId": "1724985178",
+      "artistUrl": "https://books.apple.com/jp/author/%E9%AB%98%E9%87%8E-%E7%A7%80%E8%A1%8C/id1724985178",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/91/95/b191957f-4abc-b30d-6fab-b4da88dc2504/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000042",
+          "name": "伝記／自叙伝",
+          "url": "https://itunes.apple.com/jp/genre/id50000042"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E3%82%A4%E3%83%A9%E3%82%AF%E6%B0%B4%E6%BB%B8%E4%BC%9D/id1728171835"
+    }
+  ]
+}

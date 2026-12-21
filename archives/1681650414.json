@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 95,
+      "artistName": "赤松 中学",
+      "id": "1681650414",
+      "name": "[14巻] 緋弾のアリア 14 招かれざる海霧: (KADOKAWA)",
+      "releaseDate": "2023-04-21",
+      "kind": "audio-books",
+      "artistId": "1600233539",
+      "artistUrl": "https://books.apple.com/jp/author/%E8%B5%A4%E6%9D%BE-%E4%B8%AD%E5%AD%A6/id1600233539",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/d6/3f/c4d63f82-7b10-eca9-df4e-074790e48332/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000093",
+          "name": "ライトノベル",
+          "url": "https://itunes.apple.com/jp/genre/id50000093"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/14%E5%B7%BB-%E7%B7%8B%E5%BC%BE%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%A2-14-%E6%8B%9B%E3%81%8B%E3%82%8C%E3%81%96%E3%82%8B%E6%B5%B7%E9%9C%A7-kadokawa/id1681650414"
+    }
+  ]
+}

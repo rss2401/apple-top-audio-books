@@ -62,7 +62,7 @@
       "country": "de",
       "mediaType": "audio-books",
       "feed": "top-audio-books",
-      "rank": 42,
+      "rank": 35,
       "artistName": "Marc-Uwe Kling & Die Känguru-Werke",
       "id": "1500352078",
       "name": "Die Känguru-Offenbarung (Die Känguru-Werke 3)",
@@ -73,9 +73,9 @@
       "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/c5/97/85c597e7-fb69-1e86-4a1c-dee1cbed9909/9783844908435.jpg/100x100bb.png",
       "genres": [
         {
-          "genreId": "50000040",
-          "name": "Belletristik",
-          "url": "https://itunes.apple.com/de/genre/id50000040"
+          "genreId": "50000046",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/de/genre/id50000046"
         },
         {
           "genreId": "50000024",

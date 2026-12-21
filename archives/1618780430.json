@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 19,
+      "artistName": "Siddharth Kara",
+      "id": "1618780430",
+      "name": "Cobalt Red",
+      "releaseDate": "2023-01-31",
+      "kind": "audio-books",
+      "artistId": "380696344",
+      "artistUrl": "https://books.apple.com/jp/author/siddharth-kara/id380696344",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/37/c0/d1/37c0d160-86e8-96fb-f7d6-3a2eaa58f6f6/9781250882400.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "ノンフィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        },
+        {
+          "genreId": "50000049",
+          "name": "歴史",
+          "url": "https://itunes.apple.com/jp/genre/id50000049"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/cobalt-red/id1618780430"
+    }
+  ]
+}

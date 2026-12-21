@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 40,
+      "artistName": "Ruth-Maria Thomas",
+      "id": "6793917780",
+      "name": "Die zweitgrößte Liebe",
+      "releaseDate": "2026-07-30",
+      "kind": "audio-books",
+      "artistId": "6793910091",
+      "artistUrl": "https://books.apple.com/de/author/ruth-maria-thomas/id6793910091",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/83/06/c083067c-8c10-fb73-11c8-cfa5e9ffe145/9783732488544.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/die-zweitgr%C3%B6%C3%9Fte-liebe/id6793917780"
+    }
+  ]
+}

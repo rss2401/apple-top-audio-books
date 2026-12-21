@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 7,
+      "artistName": "Eric Mercier",
+      "id": "1862458360",
+      "name": "L'Enigme Modigliani",
+      "releaseDate": "2026-04-30",
+      "kind": "audio-books",
+      "artistId": "1112443547",
+      "artistUrl": "https://books.apple.com/fr/author/eric-mercier/id1112443547",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/b9/c9/ceb9c9b6-8531-9fb4-1608-fdd1f7ac6396/9781004245161.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Policier et suspense",
+          "url": "https://itunes.apple.com/fr/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/lenigme-modigliani/id1862458360"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 68,
+      "artistName": "Abby Jimenez",
+      "id": "1596481018",
+      "name": "Part of Your World",
+      "releaseDate": "2022-04-19",
+      "kind": "audio-books",
+      "artistId": "1441285567",
+      "artistUrl": "https://books.apple.com/us/author/abby-jimenez/id1441285567",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/03/54/4d0354e2-f9d3-0cba-e7b2-ac75c22b05f2/9781549135125.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/us/genre/id50000024"
+        },
+        {
+          "genreId": "50000040",
+          "name": "Fiction",
+          "url": "https://itunes.apple.com/us/genre/id50000040"
+        }
+      ],
+      "url": "https://books.apple.com/us/audiobook/part-of-your-world/id1596481018"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 85,
+      "artistName": "峯村健司",
+      "id": "1773209530",
+      "name": "台湾有事と日本の危機 習近平の「新型統一戦争」シナリオ",
+      "releaseDate": "2024-09-25",
+      "kind": "audio-books",
+      "artistId": "1055584756",
+      "artistUrl": "https://books.apple.com/jp/author/%E5%B3%AF%E6%9D%91%E5%81%A5%E5%8F%B8/id1055584756",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/1f/74/521f74fa-2580-5596-b443-da6ebe12783c/square_artwork.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "ノンフィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E5%8F%B0%E6%B9%BE%E6%9C%89%E4%BA%8B%E3%81%A8%E6%97%A5%E6%9C%AC%E3%81%AE%E5%8D%B1%E6%A9%9F-%E7%BF%92%E8%BF%91%E5%B9%B3%E3%81%AE-%E6%96%B0%E5%9E%8B%E7%B5%B1%E4%B8%80%E6%88%A6%E4%BA%89-%E3%82%B7%E3%83%8A%E3%83%AA%E3%82%AA/id1773209530"
+    }
+  ]
+}

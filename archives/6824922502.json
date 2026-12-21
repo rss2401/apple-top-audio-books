@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 83,
+      "artistName": "Omraam Mikhaël Aïvanhov",
+      "id": "6824922502",
+      "name": "La lumière et les couleurs: Puissances créatrices",
+      "releaseDate": "2026-10-20",
+      "kind": "audio-books",
+      "artistId": "507343479",
+      "artistUrl": "https://books.apple.com/fr/author/omraam-mikha%C3%ABl-a%C3%AFvanhov/id507343479",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/e6/3f/97e63f87-a536-eb54-8b95-b3d42c78fe20/9781998602094.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000056",
+          "name": "Santé et bien-être",
+          "url": "https://itunes.apple.com/fr/genre/id50000056"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/la-lumi%C3%A8re-et-les-couleurs-puissances-cr%C3%A9atrices/id6824922502"
+    }
+  ]
+}

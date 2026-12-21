@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 98,
+      "artistName": "Flora Péony",
+      "id": "6822419251",
+      "name": "Santa Cruise",
+      "releaseDate": "2026-10-15",
+      "kind": "audio-books",
+      "artistId": "1597730269",
+      "artistUrl": "https://books.apple.com/fr/author/flora-p%C3%A9ony/id1597730269",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/d6/79/18d67926-6f5c-c92e-2910-cb837666496b/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/santa-cruise/id6822419251"
+    }
+  ]
+}

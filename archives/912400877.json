@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 54,
+      "artistName": "Andrzej Sapkowski",
+      "id": "912400877",
+      "name": "Der Schwalbenturm: The Witcher 4",
+      "releaseDate": "2014-08-28",
+      "kind": "audio-books",
+      "artistId": "281832452",
+      "artistUrl": "https://books.apple.com/de/author/andrzej-sapkowski/id281832452",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/a1/c5/43a1c545-323e-2f28-2a22-1b910624a106/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000055",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id50000055"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/der-schwalbenturm-the-witcher-4/id912400877"
+    }
+  ]
+}

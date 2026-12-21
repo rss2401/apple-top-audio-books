@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 17,
+      "artistName": "Steven L. Peck",
+      "id": "534082010",
+      "name": "A Short Stay in Hell (Unabridged)",
+      "releaseDate": "2012-05-28",
+      "kind": "audio-books",
+      "artistId": "443890417",
+      "artistUrl": "https://books.apple.com/jp/author/steven-l-peck/id443890417",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/53/7c/4d537c40-0c45-0409-f32e-637f291c7a79/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "フィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/a-short-stay-in-hell-unabridged/id534082010"
+    }
+  ]
+}

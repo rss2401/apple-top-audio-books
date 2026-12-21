@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 67,
+      "artistName": "チャールズ・A・オライリー & マイケル・L・タッシュマン",
+      "id": "1675806838",
+      "name": "両利きの経営(増補改訂版) 「二兎を追う」戦略が未来を切り拓く",
+      "releaseDate": "2023-02-03",
+      "kind": "audio-books",
+      "artistId": "1451162985",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%83%81%E3%83%A3%E3%83%BC%E3%83%AB%E3%82%BA-a-%E3%82%AA%E3%83%A9%E3%82%A4%E3%83%AA%E3%83%BC/id1451162985",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/49/fe/ec/49feec58-620a-db8c-68bc-51d2186cd99a/square_artwork.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000043",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id50000043"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E4%B8%A1%E5%88%A9%E3%81%8D%E3%81%AE%E7%B5%8C%E5%96%B6-%E5%A2%97%E8%A3%9C%E6%94%B9%E8%A8%82%E7%89%88-%E4%BA%8C%E5%85%8E%E3%82%92%E8%BF%BD%E3%81%86-%E6%88%A6%E7%95%A5%E3%81%8C%E6%9C%AA%E6%9D%A5%E3%82%92%E5%88%87%E3%82%8A%E6%8B%93%E3%81%8F/id1675806838"
+    }
+  ]
+}

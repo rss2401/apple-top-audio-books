@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 71,
+      "artistName": "C. J. Sansom",
+      "id": "1441219931",
+      "name": "Heartstone (Abridged)",
+      "releaseDate": "2010-09-03",
+      "kind": "audio-books",
+      "artistId": "1114752863",
+      "artistUrl": "https://books.apple.com/gb/author/c-j-sansom/id1114752863",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7b/1f/23/7b1f2359-227f-9345-eb74-27cb808ac9ba/9780230744240.jpg/100x85bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Crime & Thrillers",
+          "url": "https://itunes.apple.com/gb/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/gb/genre/id50000024"
+        },
+        {
+          "genreId": "50000040",
+          "name": "Fiction",
+          "url": "https://itunes.apple.com/gb/genre/id50000040"
+        }
+      ],
+      "url": "https://books.apple.com/gb/audiobook/heartstone-abridged/id1441219931"
+    }
+  ]
+}

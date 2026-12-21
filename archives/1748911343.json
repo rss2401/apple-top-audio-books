@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 70,
+      "artistName": "Claudia Zeisberger, Michael Prahl & Bowen White",
+      "id": "1748911343",
+      "name": "Mastering Private Equity",
+      "releaseDate": "2024-06-04",
+      "kind": "audio-books",
+      "artistId": "1397134976",
+      "artistUrl": "https://books.apple.com/fr/author/claudia-zeisberger/id1397134976",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9e/d0/15/9ed015cc-b982-a9be-5152-577e92c256e7/9781666669350.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000043",
+          "name": "Affaires",
+          "url": "https://itunes.apple.com/fr/genre/id50000043"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/mastering-private-equity/id1748911343"
+    }
+  ]
+}

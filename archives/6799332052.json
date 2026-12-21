@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 69,
+      "artistName": "Katherine Reilly",
+      "id": "6799332052",
+      "name": "Off-Piste",
+      "releaseDate": "2026-12-03",
+      "kind": "audio-books",
+      "artistId": "1169581096",
+      "artistUrl": "https://books.apple.com/gb/author/katherine-reilly/id1169581096",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/ae/30/34ae30f3-a6ae-3016-6441-ad197541d0b6/9781035917815.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/gb/genre/id50000069"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/gb/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/gb/audiobook/off-piste/id6799332052"
+    }
+  ]
+}

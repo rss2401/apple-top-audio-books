@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 85,
+      "artistName": "D. Rus",
+      "id": "6793202309",
+      "name": "AlterWorld (French Edition): Une série LitRPG (Jouer pour survivre, t. 1) (Unabridged)",
+      "releaseDate": "2026-07-07",
+      "kind": "audio-books",
+      "artistId": "1048791189",
+      "artistUrl": "https://books.apple.com/fr/author/d-rus/id1048791189",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/bf/f2/57bff206-5917-70f3-f1c8-a035bcd487c5/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000055",
+          "name": "SF et fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id50000055"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/alterworld-french-edition-une-s%C3%A9rie-litrpg-jouer-pour/id6793202309"
+    }
+  ]
+}

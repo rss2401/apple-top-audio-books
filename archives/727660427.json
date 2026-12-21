@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 52,
+      "artistName": "スティーブン・R・コヴィー",
+      "id": "727660427",
+      "name": "「7つの習慣」実践ストーリー3",
+      "releaseDate": "2013-10-25",
+      "kind": "audio-books",
+      "artistId": "699049094",
+      "artistUrl": "https://books.apple.com/jp/author/%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%96%E3%83%B3-r-%E3%82%B3%E3%83%B4%E3%82%A3%E3%83%BC/id699049094",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/63/79/ae63799a-4619-9d22-1aee-c162247b4212/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000043",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id50000043"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/7%E3%81%A4%E3%81%AE%E7%BF%92%E6%85%A3-%E5%AE%9F%E8%B7%B5%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AA%E3%83%BC3/id727660427"
+    }
+  ]
+}

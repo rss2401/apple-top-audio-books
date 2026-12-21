@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 81,
+      "artistName": "Hervé Latour",
+      "id": "6832186244",
+      "name": "No fap : Arrêtez la masturbation et libérez-vous de l’addiction au porno grâce à l’hypnose du sommeil : Une méditation puissante pour la maîtrise de soi (Unabridged)",
+      "releaseDate": "2026-10-01",
+      "kind": "audio-books",
+      "artistId": "6832186245",
+      "artistUrl": "https://books.apple.com/fr/author/herv%C3%A9-latour/id6832186245",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/49/16/6c/49166c61-1091-b127-58b8-15a930b1ed97/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000056",
+          "name": "Santé et bien-être",
+          "url": "https://itunes.apple.com/fr/genre/id50000056"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/no-fap-arr%C3%AAtez-la-masturbation-et-lib%C3%A9rez-vous-de/id6832186244"
+    }
+  ]
+}

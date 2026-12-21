@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 38,
+      "artistName": "Guy de Maupassant",
+      "id": "1727304875",
+      "name": "La Parure",
+      "releaseDate": "2019-04-04",
+      "kind": "audio-books",
+      "artistId": "64434751",
+      "artistUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/71/3a/dd/713addef-6104-648d-9727-35d39bde8a02/9791090054509.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/la-parure/id1727304875"
+    }
+  ]
+}

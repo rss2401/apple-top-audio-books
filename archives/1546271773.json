@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 86,
+      "artistName": "Natalie Haynes",
+      "id": "1546271773",
+      "name": "A Thousand Ships",
+      "releaseDate": "2021-01-26",
+      "kind": "audio-books",
+      "artistId": "308754596",
+      "artistUrl": "https://books.apple.com/us/author/natalie-haynes/id308754596",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dd/3e/df/dd3edfc5-db53-a292-4afd-c64050fae2f8/9780063065420.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Fiction",
+          "url": "https://itunes.apple.com/us/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/us/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/us/audiobook/a-thousand-ships/id1546271773"
+    }
+  ]
+}

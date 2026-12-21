@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 89,
+      "artistName": "E.T.A. Hoffmann & Brian Sibley",
+      "id": "1441233905",
+      "name": "The Nutcracker and the Mouse King",
+      "releaseDate": "2015-09-03",
+      "kind": "audio-books",
+      "artistId": "14762691",
+      "artistUrl": "https://books.apple.com/fr/author/e-t-a-hoffmann/id14762691",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0b/d4/8f/0bd48f23-b8e8-c9cb-9191-f88a5fb5cdd5/9781785291609.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/the-nutcracker-and-the-mouse-king/id1441233905"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 77,
+      "artistName": "遠越段",
+      "id": "1498438949",
+      "name": "心に火をつける言葉",
+      "releaseDate": "2016-02-08",
+      "kind": "audio-books",
+      "artistId": "903057906",
+      "artistUrl": "https://books.apple.com/jp/author/%E9%81%A0%E8%B6%8A%E6%AE%B5/id903057906",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/35/e2/74/35e2747c-5078-83a4-f6b2-8f098a031d8c/square_artwork.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000056",
+          "name": "自己啓発",
+          "url": "https://itunes.apple.com/jp/genre/id50000056"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E5%BF%83%E3%81%AB%E7%81%AB%E3%82%92%E3%81%A4%E3%81%91%E3%82%8B%E8%A8%80%E8%91%89/id1498438949"
+    }
+  ]
+}

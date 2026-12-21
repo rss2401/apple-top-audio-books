@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 81,
+      "artistName": "森 健",
+      "id": "1416455984",
+      "name": "小倉昌男 祈りと経営: ヤマト「宅急便の父」が闘っていたもの",
+      "releaseDate": "2017-01-10",
+      "kind": "audio-books",
+      "artistId": "587342123",
+      "artistUrl": "https://books.apple.com/jp/author/%E6%A3%AE-%E5%81%A5/id587342123",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/48/11/d4/4811d466-7979-b247-80ee-b364faccf45e/square_artwork.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000043",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id50000043"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        },
+        {
+          "genreId": "50000056",
+          "name": "自己啓発",
+          "url": "https://itunes.apple.com/jp/genre/id50000056"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/%E5%B0%8F%E5%80%89%E6%98%8C%E7%94%B7-%E7%A5%88%E3%82%8A%E3%81%A8%E7%B5%8C%E5%96%B6-%E3%83%A4%E3%83%9E%E3%83%88-%E5%AE%85%E6%80%A5%E4%BE%BF%E3%81%AE%E7%88%B6-%E3%81%8C%E9%97%98%E3%81%A3%E3%81%A6%E3%81%84%E3%81%9F%E3%82%82%E3%81%AE/id1416455984"
+    }
+  ]
+}

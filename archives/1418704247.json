@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 91,
+      "artistName": "Jojo Moyes",
+      "id": "1418704247",
+      "name": "The Last Letter from Your Lover: A Novel (Unabridged)",
+      "releaseDate": "2011-07-07",
+      "kind": "audio-books",
+      "artistId": "252160838",
+      "artistUrl": "https://books.apple.com/us/author/jojo-moyes/id252160838",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/13/65/6e136546-125a-525a-adb7-3f8ebb01c392/9781101483527.d.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Fiction",
+          "url": "https://itunes.apple.com/us/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/us/genre/id50000024"
+        },
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/us/genre/id50000069"
+        }
+      ],
+      "url": "https://books.apple.com/us/audiobook/the-last-letter-from-your-lover-a-novel-unabridged/id1418704247"
+    }
+  ]
+}

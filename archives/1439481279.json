@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 75,
+      "artistName": "David Schwartz",
+      "id": "1439481279",
+      "name": "The Magic of Thinking Big (Unabridged)",
+      "releaseDate": "2015-10-06",
+      "kind": "audio-books",
+      "artistId": "1414952033",
+      "artistUrl": "https://books.apple.com/jp/author/david-schwartz/id1414952033",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/2e/a5/682ea5cd-c214-0555-f988-9037f37935c3/9781442390911.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000056",
+          "name": "自己啓発",
+          "url": "https://itunes.apple.com/jp/genre/id50000056"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/the-magic-of-thinking-big-unabridged/id1439481279"
+    }
+  ]
+}

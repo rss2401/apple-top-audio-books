@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 96,
+      "artistName": "Bas Kast",
+      "id": "1778549470",
+      "name": "Warum ich keinen Alkohol mehr trinke",
+      "releaseDate": "2024-12-11",
+      "kind": "audio-books",
+      "artistId": "412368772",
+      "artistUrl": "https://books.apple.com/de/author/bas-kast/id412368772",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/97/94/c9/9794c977-bdac-71e5-0bed-e8eba9b88142/9783844553642.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "Sachbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/warum-ich-keinen-alkohol-mehr-trinke/id1778549470"
+    }
+  ]
+}

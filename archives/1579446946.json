@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 98,
+      "artistName": "Anil Seth",
+      "id": "1579446946",
+      "name": "Being You: A New Science of Consciousness (Unabridged)",
+      "releaseDate": "2021-10-19",
+      "kind": "audio-books",
+      "artistId": "18475642",
+      "artistUrl": "https://books.apple.com/jp/author/anil-seth/id18475642",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/af/59/c3/af59c3c8-f30c-aadb-4101-81d4787c03ad/9780593211212.d.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000054",
+          "name": "科学",
+          "url": "https://itunes.apple.com/jp/genre/id50000054"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        },
+        {
+          "genreId": "50000052",
+          "name": "ノンフィクション",
+          "url": "https://itunes.apple.com/jp/genre/id50000052"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/being-you-a-new-science-of-consciousness-unabridged/id1579446946"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 52,
+      "artistName": "Robin Hobb",
+      "id": "1322893834",
+      "name": "Le seigneur des Trois Règnes: Les aventuriers de la mer 7",
+      "releaseDate": "2017-12-28",
+      "kind": "audio-books",
+      "artistId": "309950718",
+      "artistUrl": "https://books.apple.com/fr/author/robin-hobb/id309950718",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/a6/a6/23a6a60f-60b8-b6a5-76f7-78b88ad72042/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000055",
+          "name": "SF et fantasy",
+          "url": "https://itunes.apple.com/fr/genre/id50000055"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/le-seigneur-des-trois-r%C3%A8gnes-les-aventuriers-de-la-mer-7/id1322893834"
+    }
+  ]
+}

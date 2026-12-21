@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 100,
+      "artistName": "Marie Vareille",
+      "id": "1625654638",
+      "name": "Désenchantées",
+      "releaseDate": "2022-05-17",
+      "kind": "audio-books",
+      "artistId": "884947563",
+      "artistUrl": "https://books.apple.com/fr/author/marie-vareille/id884947563",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/64/ba/4c64bae6-2246-203f-2254-d6d700bf7401/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/d%C3%A9senchant%C3%A9es/id1625654638"
+    }
+  ]
+}

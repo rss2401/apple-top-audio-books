@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 16,
+      "artistName": "Julia Henchen",
+      "id": "6840923450",
+      "name": "Lust – Macht – Begehren",
+      "releaseDate": "2026-12-21",
+      "kind": "audio-books",
+      "artistId": "1593249200",
+      "artistUrl": "https://books.apple.com/de/author/julia-henchen/id1593249200",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/ef/6c/9def6c94-223c-89ad-00b3-09504edd4323/9783747408773.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000052",
+          "name": "Sachbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000052"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/lust-macht-begehren/id6840923450"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 70,
+      "artistName": "C. S. Lewis",
+      "id": "415655177",
+      "name": "Das Wunder von Narnia (Chroniken von Narnia 1)",
+      "releaseDate": "2005-03-01",
+      "kind": "audio-books",
+      "artistId": "2129151",
+      "artistUrl": "https://books.apple.com/de/author/c-s-lewis/id2129151",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/41/be/e7/41bee7eb-3e3b-0a48-98d8-01a43c3fa9e7/rm_image.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000055",
+          "name": "Science-Fiction und Fantasy",
+          "url": "https://itunes.apple.com/de/genre/id50000055"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        },
+        {
+          "genreId": "50000044",
+          "name": "Kinder und Jugend",
+          "url": "https://itunes.apple.com/de/genre/id50000044"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/das-wunder-von-narnia-chroniken-von-narnia-1/id415655177"
+    }
+  ]
+}

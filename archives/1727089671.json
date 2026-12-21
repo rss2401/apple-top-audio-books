@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 87,
+      "artistName": "Rhys Bowen",
+      "id": "1727089671",
+      "name": "Mord in der Pell Street",
+      "releaseDate": "2021-02-11",
+      "kind": "audio-books",
+      "artistId": "256687683",
+      "artistUrl": "https://books.apple.com/de/author/rhys-bowen/id256687683",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/17/2a/1b/172a1bd1-a4ba-ffb3-9cda-b66bb71a7194/9783987786228_3000.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000051",
+          "name": "Krimis und Thriller",
+          "url": "https://itunes.apple.com/de/genre/id50000051"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/mord-in-der-pell-street/id1727089671"
+    }
+  ]
+}

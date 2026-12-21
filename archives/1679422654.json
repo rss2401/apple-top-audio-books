@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 23,
+      "artistName": "Jose Delgado",
+      "id": "1679422654",
+      "name": "Second World War Diary: 1939-1945: The Complete series day by day",
+      "releaseDate": "2020-12-14",
+      "kind": "audio-books",
+      "artistId": "131875620",
+      "artistUrl": "https://books.apple.com/jp/author/jose-delgado/id131875620",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/d9/68/eed96889-2a55-a807-87cf-9c1712648701/9781664949744.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000049",
+          "name": "歴史",
+          "url": "https://itunes.apple.com/jp/genre/id50000049"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/second-world-war-diary-1939-1945-the-complete-series/id1679422654"
+    }
+  ]
+}

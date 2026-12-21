@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "us",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 92,
+      "artistName": "Anthony Horowitz",
+      "id": "1443067066",
+      "name": "The House of Silk",
+      "releaseDate": "2011-11-01",
+      "kind": "audio-books",
+      "artistId": "81994863",
+      "artistUrl": "https://books.apple.com/us/author/anthony-horowitz/id81994863",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/ee/9c/81ee9c1a-e48b-7fc1-a8c8-f918135ef0ef/9781611136906.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Fiction",
+          "url": "https://itunes.apple.com/us/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/us/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/us/audiobook/the-house-of-silk/id1443067066"
+    }
+  ]
+}

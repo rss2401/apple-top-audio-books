@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 82,
+      "artistName": "A. M. Scarlett",
+      "id": "6828031717",
+      "name": "Relation ouverte (et le frère de mon ex-petite amie): Une romance gay M/M contemporaine mêlant trahison, amour interdit et passion qui couve",
+      "releaseDate": "2026-10-28",
+      "kind": "audio-books",
+      "artistId": "6828031719",
+      "artistUrl": "https://books.apple.com/fr/author/a-m-scarlett/id6828031719",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9f/c2/6b/9fc26b2f-dc58-b346-9d91-6a1375ed0d19/9780466660956.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000069",
+          "name": "Romance",
+          "url": "https://itunes.apple.com/fr/genre/id50000069"
+        },
+        {
+          "genreId": "50000052",
+          "name": "Essais et sciences humaines",
+          "url": "https://itunes.apple.com/fr/genre/id50000052"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/relation-ouverte-et-le-fr%C3%A8re-de-mon-ex-petite-amie/id6828031717"
+    }
+  ]
+}

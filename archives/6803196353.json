@@ -1,5 +1,5 @@
 {
-  "resultCount": 1,
+  "resultCount": 2,
   "results": [
     {
       "month": "202611",
@@ -7,6 +7,34 @@
       "mediaType": "audio-books",
       "feed": "top-audio-books",
       "rank": 100,
+      "artistName": "Martin Suter",
+      "id": "6803196353",
+      "name": "Ein und Alles",
+      "releaseDate": "2026-01-01",
+      "kind": "audio-books",
+      "artistId": "250076409",
+      "artistUrl": "https://books.apple.com/de/author/martin-suter/id250076409",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/07/57/1207576d-d2aa-0c7f-6151-6a2487ae0be6/9783257696769.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Belletristik",
+          "url": "https://itunes.apple.com/de/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Hörbücher",
+          "url": "https://itunes.apple.com/de/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/de/audiobook/ein-und-alles/id6803196353"
+    },
+    {
+      "month": "202612",
+      "country": "de",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 81,
       "artistName": "Martin Suter",
       "id": "6803196353",
       "name": "Ein und Alles",

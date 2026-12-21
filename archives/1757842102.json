@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 12,
+      "artistName": "Yuval Noah Harari",
+      "id": "1757842102",
+      "name": "Nexus",
+      "releaseDate": "2024-09-26",
+      "kind": "audio-books",
+      "artistId": "680533594",
+      "artistUrl": "https://books.apple.com/fr/author/yuval-noah-harari/id680533594",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/99/ad/1b99ad96-6008-d25f-a9c8-ca1e2d8e07ff/9791035417116.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000049",
+          "name": "Histoire",
+          "url": "https://itunes.apple.com/fr/genre/id50000049"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        },
+        {
+          "genreId": "50000054",
+          "name": "Sciences",
+          "url": "https://itunes.apple.com/fr/genre/id50000054"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/nexus/id1757842102"
+    }
+  ]
+}

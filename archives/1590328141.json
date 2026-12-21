@@ -1,0 +1,38 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "gb",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 54,
+      "artistName": "Daisy May Cooper",
+      "id": "1590328141",
+      "name": "Don't Laugh, It'll Only Encourage Her",
+      "releaseDate": "2021-10-28",
+      "kind": "audio-books",
+      "artistId": "1494330041",
+      "artistUrl": "https://books.apple.com/gb/author/daisy-may-cooper/id1494330041",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/74/b8/c5/74b8c5a4-5e6a-35ee-4613-e0236b186936/9780241504499.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000042",
+          "name": "Biography",
+          "url": "https://itunes.apple.com/gb/genre/id50000042"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Audiobooks",
+          "url": "https://itunes.apple.com/gb/genre/id50000024"
+        },
+        {
+          "genreId": "50000046",
+          "name": "Comedy",
+          "url": "https://itunes.apple.com/gb/genre/id50000046"
+        }
+      ],
+      "url": "https://books.apple.com/gb/audiobook/dont-laugh-itll-only-encourage-her/id1590328141"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "jp",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 16,
+      "artistName": "50セント",
+      "id": "1506994920",
+      "name": "Hustle Harder, Hustle Smarter",
+      "releaseDate": "2020-04-28",
+      "kind": "audio-books",
+      "artistId": "112058",
+      "artistUrl": "https://books.apple.com/jp/author/50%E3%82%BB%E3%83%B3%E3%83%88/id112058",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/fb/2b/bb/fb2bbb1d-68cf-3350-281f-8e1b402e6032/9780062953834.jpg/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000042",
+          "name": "伝記／自叙伝",
+          "url": "https://itunes.apple.com/jp/genre/id50000042"
+        },
+        {
+          "genreId": "50000024",
+          "name": "オーディオブック",
+          "url": "https://itunes.apple.com/jp/genre/id50000024"
+        },
+        {
+          "genreId": "50000043",
+          "name": "ビジネス",
+          "url": "https://itunes.apple.com/jp/genre/id50000043"
+        },
+        {
+          "genreId": "50000056",
+          "name": "自己啓発",
+          "url": "https://itunes.apple.com/jp/genre/id50000056"
+        }
+      ],
+      "url": "https://books.apple.com/jp/audiobook/hustle-harder-hustle-smarter/id1506994920"
+    }
+  ]
+}

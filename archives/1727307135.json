@@ -1,0 +1,33 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "month": "202612",
+      "country": "fr",
+      "mediaType": "audio-books",
+      "feed": "top-audio-books",
+      "rank": 78,
+      "artistName": "Guy de Maupassant",
+      "id": "1727307135",
+      "name": "Mademoiselle Fifi",
+      "releaseDate": "2019-04-04",
+      "kind": "audio-books",
+      "artistId": "64434751",
+      "artistUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0f/c8/66/0fc866d9-d0d8-b8a1-43a2-380737a0bd67/9791090054554.png/100x100bb.png",
+      "genres": [
+        {
+          "genreId": "50000040",
+          "name": "Romans et littérature",
+          "url": "https://itunes.apple.com/fr/genre/id50000040"
+        },
+        {
+          "genreId": "50000024",
+          "name": "Livres audio",
+          "url": "https://itunes.apple.com/fr/genre/id50000024"
+        }
+      ],
+      "url": "https://books.apple.com/fr/audiobook/mademoiselle-fifi/id1727307135"
+    }
+  ]
+}
