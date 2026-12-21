@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 64434751,
+      "collectionId": 1470148877,
+      "amgArtistId": 1227792,
+      "artistName": "Guy de Maupassant",
+      "collectionName": "Les Bijoux",
+      "collectionCensoredName": "Les Bijoux",
+      "artistViewUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/les-bijoux/id1470148877?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/db/a8/d7/dba8d752-b17d-71cb-1777-779d30ccf9b5/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/db/a8/d7/dba8d752-b17d-71cb-1777-779d30ccf9b5/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 0.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Audiolude",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-06-16T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/4c/74/b1/4c74b196-0890-f7dd-cfec-bff44ad04774/mzaf_5422466611782029806.std.aac.p.m4a",
+      "description": "M. Lantin ayant rencontré cette jeune fille, dans une soirée, chez son sous-chef de bureau, l'amour l'enveloppa comme un filet... M. Lantin, alors commis municipal au ministère de l'intérieur, aux appointements annuels de trois mille cinq cents francs, la demanda en mariage et l'épousa. Il fut avec elle invraisemblablement heureux. Elle gouverna sa maison avec une économie si adroite qu'ils semblaient vivre dans le luxe. Il n'était point d'attentions, de délicatesses, de chatteries qu'elle n'eût pour son mari ; et la séduction de sa personne était si grande que, six ans après leur rencontre, il l'aimait plus encore qu'aux premiers jours. Il ne blâmait en elle que deux goûts, celui du théâtre et celui des bijouteries fausses."
+    }
+  ]
+}

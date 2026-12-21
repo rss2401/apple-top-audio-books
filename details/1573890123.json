@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 436231566,
+      "collectionId": 1573890123,
+      "artistName": "Anthony Ryan",
+      "collectionName": "Le Seigneur de la Tour",
+      "collectionCensoredName": "Le Seigneur de la Tour",
+      "artistViewUrl": "https://books.apple.com/fr/author/anthony-ryan/id436231566?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-seigneur-de-la-tour/id1573890123?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ea/29/2b/ea292bb1-69c8-5817-b1ca-7de0613436d8/9782374340616.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ea/29/2b/ea292bb1-69c8-5817-b1ca-7de0613436d8/9782374340616.jpg/100x100bb.jpg",
+      "collectionPrice": 21.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "copyright": "© 2016 Hardigan",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2016-05-27T07:00:00Z",
+      "primaryGenreName": "SF et fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c0/0e/82/c00e824a-fc6d-3a5f-cc33-1825c55a05d3/mzaf_4052232385957263588.std.aac.p.m4a",
+      "description": "Qu'on le nomme Sombrelame, frère du Sixième Ordre ou Tueur d'Espoir, Vaelin Al Sorna demeure le plus grand guerrier de son temps, et le plus illustre témoin de la défaite du roi Janus. Écœuré par la guerre, il revient au pays déterminé à ne plus jamais prendre les armes. Nommé Seigneur de la Tour des Hauts Confins par l'héritier de Janus, Vaelin espère trouver la paix dans cette région glaciale et sauvage, loin des intrigues d'un Royaume tourmenté. Mais les êtres dotés de la voix du sang ont rarement l'occasion de mener une vie paisible. Entre les défenseurs de la Foi affaiblie, les adversaires du jeune roi inexpérimenté et les mystérieux assassins de la Ténèbre, Vaelin va découvrir malgré lui que nul ne peut échapper à son destin.\n« De la Fantasy épique proprement captivante, issue d'un nouveau talent majeur. » - Buzzfeed&#xa0;\nCe livre audio est interprété par une voix humaine, dans le respect des engagements d'Hardigan."
+    }
+  ]
+}

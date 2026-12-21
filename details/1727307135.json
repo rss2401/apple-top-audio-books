@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 64434751,
+      "collectionId": 1727307135,
+      "amgArtistId": 1227792,
+      "artistName": "Guy de Maupassant",
+      "collectionName": "Mademoiselle Fifi",
+      "collectionCensoredName": "Mademoiselle Fifi",
+      "artistViewUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/mademoiselle-fifi/id1727307135?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0f/c8/66/0fc866d9-d0d8-b8a1-43a2-380737a0bd67/9791090054554.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0f/c8/66/0fc866d9-d0d8-b8a1-43a2-380737a0bd67/9791090054554.png/100x100bb.jpg",
+      "collectionPrice": 1.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2019-04-04T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e9/ea/c2/e9eac204-fdc3-35ae-28e3-0b0d7d60e91b/mzaf_9836321126847728010.std.aac.p.m4a",
+      "description": "Durant la guerre de 1870, les Prussiens ont envahi la France. Des officiers prussiens, qui logent dans le château d’Uville, en Normandie, s’ennuient, et décident de faire venir des filles de joie…   <br /><br />«&#xa0;Dans la salle ils trouvèrent les trois officiers de moindre grade&#xa0;: un lieutenant, Otto de Grossling&#xa0;; deux sous-lieutenants, Fritz Scheunaubourg et le marquis Wilhem d’Eyrik, un tout petit blondin fier et brutal avec les hommes, dur aux vaincus, et violent comme une arme à feu. Depuis son entrée en France, ses camarades ne l’appelaient plus que&#xa0;Mademoiselle Fifi. Ce surnom lui venait de sa tournure coquette, de sa taille fine qu’on aurait dit tenue en un corset, de sa figure pâle où sa naissante moustache apparaissait à peine, et aussi de l’habitude qu’il avait prise, pour exprimer son souverain mépris des êtres et des choses, d’employer à tout moment la locution française – fi,&#xa0;fi donc, qu’il prononçait avec un léger sifflement.&#xa0;»"
+    }
+  ]
+}

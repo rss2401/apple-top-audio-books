@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1436822761,
+      "collectionId": 1440364733,
+      "artistName": "Stefan Zweig",
+      "collectionName": "Le Joueur d'échecs",
+      "collectionCensoredName": "Le Joueur d'échecs",
+      "artistViewUrl": "https://books.apple.com/fr/author/stefan-zweig/id1436822761?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-joueur-d%C3%A9checs/id1440364733?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/11/e8/82/11e88255-4b24-c354-4237-a5dcb21f8fe6/9782356413277.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/11/e8/82/11e88255-4b24-c354-4237-a5dcb21f8fe6/9782356413277.jpg/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2010-10-13T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c5/b4/10/c5b410f1-6319-a37a-aa55-923fd8882927/mzaf_10759432990291503724.std.aac.p.m4a",
+      "description": "Qui est cet inconnu capable d'en remontrer au grand Czentovic, le champion mondial des échecs, véritable prodige aussi fruste qu'antipathique ? Peut-on croire, comme il l'affirme, qu'il n'a pas joué depuis plus de vingt ans ?<br />Les circonstances dans lesquelles l'homme a acquis sa science du jeu sont terribles. Elles renvoient aux expérimentations nazies sur les effets de l'isolement absolu, lorsque, aux frontières de la folie, le cerveau humain parvient à déployer ses facultés les plus étranges.<br />Dans cette fable inquiétante parue parue en 1943, un an après son suicide, Zweig porte un regard désespéré sur une époque qui ne laisse comme alternative que la démence ou la mort.<br /><br />Edouard Baer donne toute sa dimension à ce grand texte où l’angoisse est sans cesse à fleur de mots."
+    }
+  ]
+}

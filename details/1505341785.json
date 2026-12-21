@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1460317411,
+      "collectionId": 1505341785,
+      "artistName": "米澤 穂信",
+      "collectionName": "愚者のエンドロール",
+      "collectionCensoredName": "愚者のエンドロール",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E7%B1%B3%E6%BE%A4-%E7%A9%82%E4%BF%A1/id1460317411?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E6%84%9A%E8%80%85%E3%81%AE%E3%82%A8%E3%83%B3%E3%83%89%E3%83%AD%E3%83%BC%E3%83%AB/id1505341785?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/91/95/95/9195954d-2e87-5ab0-0db6-ec99315b1452/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/91/95/95/9195954d-2e87-5ab0-0db6-ec99315b1452/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 2852,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "copyright": "© 2019 KADOKAWA",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2019-07-05T07:00:00Z",
+      "primaryGenreName": "フィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/b3/8a/7a/b38a7ad6-22c5-cd0b-7d69-bcf6c8dc111a/mzaf_8129523779007575087.std.aac.p.m4a",
+      "description": "本タイトルには付属資料が用意されています。詳しくは「デジタルブックレットの探し方」ガイドをご参照ください。 https://support.apple.com/ja-jp/HT208929 <br /><br />\n\n古典部のメンバーが先輩から見せられた自主制作のビデオ映画は、廃屋の密室で起きたショッキングな殺人シーンで途切れていた。<br />犯人は? その方法は? 結末探しに乗り出したメンバーが辿り着いた、映像に隠された真意とは――。<br />「クドリャフカの順番」は2019年8月配信予定"
+    }
+  ]
+}

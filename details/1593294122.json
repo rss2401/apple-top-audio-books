@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 869242336,
+      "collectionId": 1593294122,
+      "artistName": "養老 孟司",
+      "collectionName": "バカの壁",
+      "collectionCensoredName": "バカの壁",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E9%A4%8A%E8%80%81-%E5%AD%9F%E5%8F%B8/id869242336?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E3%83%90%E3%82%AB%E3%81%AE%E5%A3%81/id1593294122?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a9/54/5a/a9545ae1-a5bd-8a33-9aac-37933598ed5a/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a9/54/5a/a9545ae1-a5bd-8a33-9aac-37933598ed5a/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 2444,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "copyright": "© 2021 新潮社/ピコハウス",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2021-08-31T07:00:00Z",
+      "primaryGenreName": "ノンフィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/86/84/fd86840f-bfa4-92b9-f92b-e73fa8d98677/mzaf_7627255397439408915.std.aac.p.m4a",
+      "description": "本タイトルには付属資料が用意されています。詳しくは「デジタルブックレットの探し方」ガイドをご参照ください。 https://support.apple.com/ja-jp/HT208929<br />\n<br />見えない「壁」がわかると世の中が見えてくる。気が楽になる。&#xa0;&#xa0;<br /><br />「話せばわかる」なんて大ウソ! イタズラ小僧と父親、イスラム原理主義者と米国、若者と老人。互いに話が通じないのは、そこに「バカの壁」が立ちはだかっているからである。いつの間にか私たちを囲む様々な「壁」。それを知ることで世界の見方が分かってくる。"
+    }
+  ]
+}

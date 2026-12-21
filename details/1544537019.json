@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 366182752,
+      "collectionId": 1544537019,
+      "artistName": "Joseph Bédier",
+      "collectionName": "Le roman de Tristan et Iseut",
+      "collectionCensoredName": "Le roman de Tristan et Iseut",
+      "artistViewUrl": "https://books.apple.com/fr/author/joseph-b%C3%A9dier/id366182752?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-roman-de-tristan-et-iseut/id1544537019?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/25/0c/3c/250c3c46-5a63-f14b-4878-c15e58980f03/3561302881201.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/25/0c/3c/250c3c46-5a63-f14b-4878-c15e58980f03/3561302881201.jpg/100x100bb.jpg",
+      "collectionPrice": 20.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2013 Frémeaux & Associés",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2013-09-01T07:00:00Z",
+      "primaryGenreName": "Classiques",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/6c/4f/ae6c4fc9-16c7-01ee-7eaf-02452fd661b4/mzaf_383337986536982584.std.aac.p.m4a",
+      "description": "« Seigneurs, vous plaît-il d’entendre un beau conte d’amour et de mort ? C’est de Tristan et d’Iseut la reine. Écoutez comment à grand’joie, à grand deuil ils s’aimèrent, puis en moururent un même jour, lui par elle, elle par lui. » Symbole  et mythe de la passion amoureuse, chef d’oeuvre de la littérature médiévale, Tristan et Iseut est une oeuvre intemporelle. Elle happe le lecteur et résonne en chacun d’une étonnante modernité. La présente version, lue par Béatrice Dalle, exerce un pouvoir de fascination accru par la voix grave mais sensuelle, quasi androgyne de la lectrice, incarnant aussi bien la témérité sans cesse renouvelée de Tristan que la sensualité toujours expressive d’Iseut. Claude COLOMBINI FRÉMEAUX"
+    }
+  ]
+}

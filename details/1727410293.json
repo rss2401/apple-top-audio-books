@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 64434751,
+      "collectionId": 1727410293,
+      "amgArtistId": 1227792,
+      "artistName": "Guy de Maupassant",
+      "collectionName": "La Peur",
+      "collectionCensoredName": "La Peur",
+      "artistViewUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-peur/id1727410293?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/67/48/7e/67487ec1-e9b2-0d5e-2133-42daecbd1a43/9782494783003.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/67/48/7e/67487ec1-e9b2-0d5e-2133-42daecbd1a43/9782494783003.png/100x100bb.jpg",
+      "collectionPrice": 1.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2023 Audiolude",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2023-03-14T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/77/0b/74/770b743c-d09f-372b-28f5-a4605921b5ee/mzaf_3706027033482752191.std.aac.p.m4a",
+      "description": "La Peur est une nouvelle fantastique de Guy de Maupassant, parue en 1882.<br /><br />\"La peur (et les hommes les plus hardis peuvent avoir peur), c’est quelque chose d’effroyable, une sensation atroce, comme une décomposition de l’âme, un spasme affreux de la pensée et du cœur, dont le souvenir seul donne des frissons d’angoisse. Mais cela n’a lieu, quand on est brave, ni devant une attaque, ni devant la mort inévitable, ni devant toutes les formes connues du péril : cela a lieu dans certaines circonstances anormales, sous certaines influences mystérieuses en face de risques vagues. La vraie peur, c’est quelque chose comme une réminiscence des terreurs fantastiques d’autrefois. Un homme qui croit aux revenants, et qui s’imagine apercevoir un spectre dans la nuit, doit éprouver la peur en toute son épouvantable horreur.\""
+    }
+  ]
+}

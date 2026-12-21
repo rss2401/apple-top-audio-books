@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2023517,
+      "collectionId": 1441670442,
+      "artistName": "Atul Gawande",
+      "collectionName": "The Checklist Manifesto",
+      "collectionCensoredName": "The Checklist Manifesto",
+      "artistViewUrl": "https://books.apple.com/jp/author/atul-gawande/id2023517?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/the-checklist-manifesto/id1441670442?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2a/dd/a4/2adda4d9-e7fa-c4c4-d486-48e5742f9025/9781427208996.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/2a/dd/a4/2adda4d9-e7fa-c4c4-d486-48e5742f9025/9781427208996.jpg/100x100bb.jpg",
+      "collectionPrice": 2241,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2009-12-22T08:00:00Z",
+      "primaryGenreName": "ノンフィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/ee/dd/88/eedd8888-6ec3-9edb-01ed-312539fcc76b/mzaf_13749369314750179497.std.aac.p.m4a",
+      "description": "<b><i>The</i> <i>New York Times</i> bestselling author of <i>Being Mortal </i>and <i>Complications</i> reveals the surprising power of the ordinary checklist</b> <br /><br />We live in a world of great and increasing complexity, where even the most expert professionals struggle to master the tasks they face. Longer training, ever more advanced technologies—neither seems to prevent grievous errors. But in a hopeful turn, acclaimed surgeon and writer Atul Gawande finds a remedy in the humblest and simplest of techniques: the checklist. First introduced decades ago by the U.S. Air Force, checklists have enabled pilots to fly aircraft of mind-boggling sophistication. Now innovative checklists are being adopted in hospitals around the world, helping doctors and nurses respond to everything from flu epidemics to avalanches. Even in the immensely complex world of surgery, a simple ninety-second variant has cut the rate of fatalities by more than a third. <br /><br />In riveting stories, Gawande takes us from Austria, where an emergency checklist saved a drowning victim who had spent half an hour underwater, to Michigan, where a cleanliness checklist in intensive care units virtually eliminated a type of deadly hospital infection. He explains how checklists actually work to prompt striking and immediate improvements. And he follows the checklist revolution into fields well beyond medicine, from homeland security to investment banking, skyscraper construction, and businesses of all kinds. <br /><br />An intellectual adventure in which lives are lost and saved and one simple idea makes a tremendous difference, <i>The Checklist Manifesto</i> is essential reading for anyone working to get things right."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 187167510,
+      "collectionId": 1568142699,
+      "artistName": "Julia Quinn",
+      "collectionName": "La chronique des Bridgerton (Tome 3) - Benedict",
+      "collectionCensoredName": "La chronique des Bridgerton (Tome 3) - Benedict",
+      "artistViewUrl": "https://books.apple.com/fr/author/julia-quinn/id187167510?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-chronique-des-bridgerton-tome-3-benedict/id1568142699?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/81/88/c4818813-8aac-ad13-c8b3-43d7276377eb/9782072946226.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/81/88/c4818813-8aac-ad13-c8b3-43d7276377eb/9782072946226.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2021 Editions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2021-05-27T07:00:00Z",
+      "primaryGenreName": "Romance",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/e5/07/8d/e5078da5-0784-3a22-ac4d-9e455d28e86c/mzaf_7533469797175114326.std.aac.p.m4a",
+      "description": "\"Comme le rapporte la mystérieuse lady Whistledown dans sa chronique mondaine, on a vu, lors du fameux bal masqué des Bridgerton, le cadet de la famille, Benedict, en compagnie d'une ravissante inconnue vêtue d'une robe argentée. Mais à minuit, la belle s'est enfuie. Depuis, la haute société se perd en conjectures sur son identité. Benedict a beau la chercher dans tout Londres, elle semble s'être évaporée à jamais.\nQui pourrait savoir que sous le masque de soie noire se cachait Sophie Beckett, la fille illégitime du comte de Penwood, haïe par sa marâtre qui la cantonne à l'office ? Quand Benedict croisera de nouveau Sophie, saura-t-il la reconnaître sous ses vilaines nippes de domestique ?"
+    }
+  ]
+}

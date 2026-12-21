@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 64434751,
+      "collectionId": 1464582309,
+      "amgArtistId": 1227792,
+      "artistName": "Guy de Maupassant",
+      "collectionName": "Une Famille",
+      "collectionCensoredName": "Une Famille",
+      "artistViewUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/une-famille/id1464582309?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/e5/5e/11e55ec9-1c2d-742e-1149-3f6efa190705/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/11/e5/5e/11e55ec9-1c2d-742e-1149-3f6efa190705/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 0.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Audiolude",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-06-16T07:00:00Z",
+      "primaryGenreName": "Classiques",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/c9/3e/b9/c93eb942-e346-12d6-a49b-2ded0d6fe95b/mzaf_7241330211195434493.std.aac.p.m4a",
+      "description": "Le narrateur est invité dans une petite ville de province chez un ami, Simon Radevin, qui lui fut autrefois cher. Les deux amis se sont cependant perdus de vue depuis quinze ans.<br /><br />\"Puis il s'était marié. Il avait épousé tout à coup une fillette de province venue à Paris pour chercher un fiancé. Comment cette petite blondasse, maigre, aux mains niaises, aux yeux clairs et vides, à la voix fraîche et bête, pareille à cent mille poupées à marier, avait-elle cueilli ce garçon intelligent et fin&#xa0;? Peut-on comprendre ces choses-là&#xa0;? Il avait sans doute espéré le bonheur, lui, le bonheur simple, doux et long entre les bras d'une femme bonne, tendre et fidèle&#xa0;; et il avait entrevu tout&#xa0;cela, dans le regard transparent de cette gamine aux cheveux pâles. Il n'avait pas songé que l'homme actif, vivant et vibrant, se fatigue de tout dès qu'il a saisi la stupide réalité, à moins qu'il ne s'abrutisse au point de ne plus rien comprendre. Comment allais-je le retrouver&#xa0;? Toujours vif, spirituel, rieur et enthousiaste, ou bien endormi par la vie provinciale&#xa0;? Un homme peut changer en quinze ans&#xa0;!\""
+    }
+  ]
+}

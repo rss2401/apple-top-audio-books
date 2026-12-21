@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2038168,
+      "collectionId": 6849114310,
+      "amgArtistId": 923042,
+      "artistName": "Jules Verne",
+      "collectionName": "Deux ans de vacances",
+      "collectionCensoredName": "Deux ans de vacances",
+      "artistViewUrl": "https://books.apple.com/fr/author/jules-verne/id2038168?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/deux-ans-de-vacances/id6849114310?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/24/4f/94244fee-844c-2546-3bbb-34f5ae341182/9798179358770.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/24/4f/94244fee-844c-2546-3bbb-34f5ae341182/9798179358770.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-12-16T08:00:00Z",
+      "primaryGenreName": "Classiques",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/9b/a0/839ba032-0a8e-caaf-7de9-cb63a3142d08/mzaf_3939898439999463012.std.aac.p.m4a",
+      "description": "This audiobook is narrated by an AI Voice. Un groupe de jeunes collégiens quitte la Nouvelle-Zélande à bord d'un petit navire, le Sloughi, pour une croisière qui devait durer quelques semaines. Une tempête emporte le bateau, et les garçons se retrouvent échoués sur une île déserte du Pacifique, loin de leurs familles et de tout secours.<br /><br />Ils doivent alors apprendre à survivre par eux-mêmes. Il faut trouver de l'eau, se nourrir, construire un abri et se protéger des dangers de la nature. Chacun apporte ses talents et ses faiblesses, et les rivalités comme la solidarité mettent à l'épreuve leur amitié.<br /><br />Le récit suit leur quotidien avec une attention précise aux gestes, aux outils et aux décisions prises en commun. Au fil des saisons, l'île devient à la fois un refuge et une prison, et les jeunes naufragés comprennent peu à peu que leur retour dépendra surtout de leur courage et de leur organisation.<br /><br />Version intégrale, lue par Étienne Garnier."
+    }
+  ]
+}

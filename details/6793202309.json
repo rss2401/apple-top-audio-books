@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1048791189,
+      "collectionId": 6793202309,
+      "artistName": "D. Rus",
+      "collectionName": "AlterWorld (French Edition): Une série LitRPG (Jouer pour survivre, t. 1) (Unabridged)",
+      "collectionCensoredName": "AlterWorld (French Edition): Une série LitRPG (Jouer pour survivre, t. 1) (Unabridged)",
+      "artistViewUrl": "https://books.apple.com/fr/author/d-rus/id1048791189?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/alterworld-french-edition-une-s%C3%A9rie-litrpg-jouer-pour/id6793202309?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/bf/f2/57bff206-5917-70f3-f1c8-a035bcd487c5/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/bf/f2/57bff206-5917-70f3-f1c8-a035bcd487c5/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 Zweihänder Publishing",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-07-07T07:00:00Z",
+      "primaryGenreName": "SF et fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/2d/13/072d1397-1b55-3d54-4d0e-09a3186e4f88/mzaf_17991083844062338634.std.aac.p.m4a",
+      "description": "Une nouvelle pandémie–l'effet perma–a envahi la Terre du futur proche. Chaque fois que vous jouez à votre jeu en ligne préféré, attention : votre esprit pourrait fusionner avec le monde virtuel, laissant derrière lui un corps comateux. Malheur à ceux coincés pour toujours dans Tetris ! Et pourtant, ce sont des chanceux comparés à ceux qui brûlent éternellement dans les carcasses calcinées des simulateurs de chars.<br /><br />Mais certains malchanceux–les handicapés, les malades en phase terminale, les vétérans de guerre traumatisés, les victimes de crimes et autres marginaux–choisissent de fuir la vie réelle de leur plein gré. Ils s'échappent vers l'univers sans limites des MMORPG d'épée et de sorcellerie en ligne.<br /><br />Ancien joueur aguerri, Max est désormais atteint d'un cancer en phase terminale. Il s'accroche à cette dernière chance de préserver sa vie et son identité. Alors il tente le coup–il se lance dans la promesse d'immortalité, entouré de quelques amis fidèles et de la femme qu'il aime. Ensemble, ils parcourent les routes d'AlterWorld et en explorent les tourments et les extases, nés d'une liberté absolue."
+    }
+  ]
+}

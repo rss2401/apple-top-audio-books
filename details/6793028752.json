@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1868478876,
+      "collectionId": 6793028752,
+      "artistName": "村上 龍",
+      "collectionName": "悪魔のパス 天使のゴール: (幻冬舎文庫)",
+      "collectionCensoredName": "悪魔のパス 天使のゴール: (幻冬舎文庫)",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E6%9D%91%E4%B8%8A-%E9%BE%8D/id1868478876?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E6%82%AA%E9%AD%94%E3%81%AE%E3%83%91%E3%82%B9-%E5%A4%A9%E4%BD%BF%E3%81%AE%E3%82%B4%E3%83%BC%E3%83%AB-%E5%B9%BB%E5%86%AC%E8%88%8E%E6%96%87%E5%BA%AB/id6793028752?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/00/4b/f3004b9d-eae3-5be6-5060-f237f2f667e8/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/00/4b/f3004b9d-eae3-5be6-5060-f237f2f667e8/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 3667,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "copyright": "© 2026 Audible Studios/幻冬舎",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-07-31T07:00:00Z",
+      "primaryGenreName": "ミステリー",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/38/a6/cb38a627-2c86-7c23-6cf2-9444591bc83a/mzaf_4985473262024007486.std.aac.p.m4a",
+      "description": "試合で活躍した選手が心臓麻痺で死んだ。セリエAの日本人プレーヤー冬次の依頼で調査に乗り出した小説家・矢崎は、死を招く最強のドーピング剤「アンギオン」の存在を知る。"
+    }
+  ]
+}

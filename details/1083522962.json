@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2684161,
+      "collectionId": 1083522962,
+      "amgArtistId": 32099,
+      "artistName": "Victor Hugo",
+      "collectionName": "Les Misérables",
+      "collectionCensoredName": "Les Misérables",
+      "artistViewUrl": "https://books.apple.com/fr/author/victor-hugo/id2684161?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/les-mis%C3%A9rables/id1083522962?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/f1/2d/15/f12d154d-a48f-28d5-7c8b-b56fbadc1b27/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/f1/2d/15/f12d154d-a48f-28d5-7c8b-b56fbadc1b27/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 6.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2016 Isis",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2016-02-15T08:00:00Z",
+      "primaryGenreName": "Classiques",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/09/76/a3/0976a342-d933-53df-6adc-862cbbf3a8cb/mzaf_14500842513740881833.std.aac.p.m4a",
+      "description": "Description de la vie misérable dans Paris et la France provinciale du milieu du XIXème siècle. Histoire poignante de rêves brisés, d'amour malheureux, de passion, de sacrifice et de rédemption : l'affirmation intemporelle de la force inépuisable de l'âme humaine. Quand l'ancien forçat Jean Valjean promet à Fantine de sauver sa fille Cosette du destin tragique dont elle est elle-même victime, la vie de Valjean et de la petite fille va être changée à tout jamais. <br /><br />Extraits musicaux de Ludwig van Beethoven."
+    }
+  ]
+}

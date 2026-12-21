@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 256687683,
+      "collectionId": 1713198616,
+      "artistName": "Rhys Bowen",
+      "collectionName": "Mord am Broadway",
+      "collectionCensoredName": "Mord am Broadway",
+      "artistViewUrl": "https://books.apple.com/de/author/rhys-bowen/id256687683?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/mord-am-broadway/id1713198616?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/e1/25/eae1256d-257f-2f5a-4d78-306859fa3b86/9783987786150_3000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/e1/25/eae1256d-257f-2f5a-4d78-306859fa3b86/9783987786150_3000.jpg/100x100bb.jpg",
+      "collectionPrice": 4.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2023 dp audiobooks",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2020-11-19T08:00:00Z",
+      "primaryGenreName": "Krimis und Thriller",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/40/ff/27/40ff270c-ad63-3078-fd9a-c604924e65c5/mzaf_10640258691311088592.std.aac.p.m4a",
+      "description": "Molly Murphy im Reich der Illusionen ... Die spannende Cosy-Crime-Reihe von Rhys Bowen geht weiter! Privatdetektivin Molly Murphy ist außer sich vor Freude, als sie Tickets für die Show eines äußerst angesagten Illusionisten-Trios ergattert. Der Star des Abends ist Harry Houdini. Doch noch bevor er die Bühne betreten kann, missglückt der Eröffnungsakt und eine Assistentin wird schwer verletzt. Die Zuschauer sind entsetzt - und Houdini wird verdächtigt, die Geräte manipuliert zu haben. Molly nimmt sich des Falls an, doch wie kann sie einen Mann schützen, der buchstäblich jede Nacht sein Leben riskiert? Und wie will sie aufdecken, ob die Meister der Illusionen nur ihre Tricks anwenden oder ob wirklich eine Verschwörung im Gange ist?"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 216898316,
+      "collectionId": 6788477075,
+      "artistName": "Christian Signol",
+      "collectionName": "Tout le miel de la vie",
+      "collectionCensoredName": "Tout le miel de la vie",
+      "artistViewUrl": "https://books.apple.com/fr/author/christian-signol/id216898316?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/tout-le-miel-de-la-vie/id6788477075?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/b9/6a/f9b96ad9-5451-a510-7b09-333888e1e9bb/9791035424169-001-y.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/b9/6a/f9b96ad9-5451-a510-7b09-333888e1e9bb/9791035424169-001-y.jpg/100x100bb.jpg",
+      "collectionPrice": 17.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-09-16T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/71/ed/3671ed14-3e84-ad7d-f2fc-156e1d59246c/mzaf_1570535542825887602.std.aac.p.m4a",
+      "description": "Quelque part en Dordogne. François, apiculteur, est un coeur simple, une pâte d’homme. Il parle à ses abeilles dans une langue connue de lui seul et possède une sorte de fluide, comme parfois les êtres sans colère et pleins d’innocence, qui a fait de lui guérisseur. Depuis que sa femme a mystérieusement disparu, il élève seul son fils, Alban. Le petit garçon, en butte à l’hostilité de nombreux villageois, a trouvé l’affection qui lui manque auprès d’une famille de réfugiés espagnols, dont les enfants sont devenus ses amis.<br /><br />Jusqu’au jour où une lettre de sa mère, qu’il n’a jamais connue, arrive. Le désir d’aller à sa rencontre devient alors plus fort que tout, et va le conduire au coeur des événements qui ont secoué la France au temps de l’Occupation.<br /><br /><i>Tout le miel de la vie </i>– celui de l’enfance, du bonheur, des heures lentes qui ne reviendront pas...– nous est conté dans ce roman d’une beauté à la fois simple et grave. Christian Signol dit la valeur des liens de filiation ou d’authentique solidarité, au fil d’une histoire qui célèbre les émotions véritables et les vertus secrètes de la nature.<br />Interprétation humaine"
+    }
+  ]
+}

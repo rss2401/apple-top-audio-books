@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 380696344,
+      "collectionId": 1618780430,
+      "artistName": "Siddharth Kara",
+      "collectionName": "Cobalt Red",
+      "collectionCensoredName": "Cobalt Red",
+      "artistViewUrl": "https://books.apple.com/jp/author/siddharth-kara/id380696344?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/cobalt-red/id1618780430?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/37/c0/d1/37c0d160-86e8-96fb-f7d6-3a2eaa58f6f6/9781250882400.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/37/c0/d1/37c0d160-86e8-96fb-f7d6-3a2eaa58f6f6/9781250882400.jpg/100x100bb.jpg",
+      "collectionPrice": 2444,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2023-01-31T08:00:00Z",
+      "primaryGenreName": "ノンフィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/fa/4f/0c/fa4f0c7a-4311-4a64-f347-8a94d9483ab4/mzaf_2278745331997407554.std.aac.p.m4a",
+      "description": "<b>This program includes an author's note read by the author.<br /><br />An unflinching investigation reveals the human rights abuses behind the Congo’s cobalt mining operation—and the moral implications that affect us all.<br /><br /></b><i>Cobalt Red</i> is the searing, first-ever exposé of the immense toll taken on the people and environment of the Democratic Republic of the Congo by cobalt mining, as told through the testimonies of the Congolese people themselves. Activist and researcher Siddharth Kara has traveled deep into cobalt territory to document the testimonies of the people living, working, and dying for cobalt. To uncover the truth about brutal mining practices, Kara investigated militia-controlled mining areas, traced the supply chain of child-mined cobalt from toxic pit to consumer-facing tech giants, and gathered shocking testimonies of people who endure immense suffering and even die mining cobalt.<br /><br />Cobalt is an essential component to every lithium-ion rechargeable battery made today, the batteries that power our smartphones, tablets, laptops, and electric vehicles. Roughly 75 percent of the world’s supply of cobalt is mined in the Congo, often by peasants and children in sub-human conditions. Billions of people in the world cannot conduct their daily lives without participating in a human rights and environmental catastrophe in the Congo. In this stark and crucial audiobook, Kara argues that we must all care about what is happening in the Congo—because we are all implicated.  <br /><br /><b>A Macmillan Audio production from St. Martin’s Press.</b>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1112443547,
+      "collectionId": 1862458360,
+      "artistName": "Eric Mercier",
+      "collectionName": "L'Enigme Modigliani",
+      "collectionCensoredName": "L'Enigme Modigliani",
+      "artistViewUrl": "https://books.apple.com/fr/artist/eric-mercier/1112443547?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/lenigme-modigliani/id1862458360?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/b9/c9/ceb9c9b6-8531-9fb4-1608-fdd1f7ac6396/9781004245161.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ce/b9/c9/ceb9c9b6-8531-9fb4-1608-fdd1f7ac6396/9781004245161.jpg/100x100bb.jpg",
+      "collectionPrice": 8.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 W.F. Howes Ltd",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-04-30T07:00:00Z",
+      "primaryGenreName": "Policier et suspense",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/a2/d5/c0a2d534-60c6-c176-42dc-a8467af575fb/mzaf_3474644112055989693.std.aac.p.m4a",
+      "description": "Maudit, Modigliani ?<br />Derrière les tableaux les plus célèbres se cachent parfois les intentions les plus meurtrières.<br /><br />Un faussaire de renom tout juste sorti de prison est retrouvé pendu dans une décharge en périphérie parisienne. Quelques jours plus tard, c’est le corps d’une spécialiste du peintre Modigliani qui est repêché dans la Marne. Rien n’unit les victimes, si ce n’est leur passion pour l’art. Coïncidence ou sombre machination ? S’engage alors pour le commandant Frédéric Vicaux, de la Brigade criminelle, et Anne, sa compagne historienne de l’art, une enquête qui les plongera près d’un siècle plus tôt. Quand un certain Amedeo Modigliani écumait les bistrots parisiens dans une quête furieuse du modèle parfait…<br /><br />Après Le Secret de Van Gogh, Éric Mercier, docteur en Histoire de l’art et romancier, offre une nouvelle enquête haletante et érudite.<br /><br />\"Bienvenue dans le monde impitoyable de marché de l'art\""
+    }
+  ]
+}

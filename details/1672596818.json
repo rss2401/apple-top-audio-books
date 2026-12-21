@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 250076409,
+      "collectionId": 1672596818,
+      "artistName": "Martin Suter",
+      "collectionName": "Melody",
+      "collectionCensoredName": "Melody",
+      "artistViewUrl": "https://books.apple.com/de/author/martin-suter/id250076409?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/melody/id1672596818?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/14/d2/f014d2d8-ebbc-76ab-652c-3c4ed2ba53e7/9783257695021.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/14/d2/f014d2d8-ebbc-76ab-652c-3c4ed2ba53e7/9783257695021.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2023 Diogenes",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2023-01-01T08:00:00Z",
+      "primaryGenreName": "Belletristik",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/c0/46/1bc04664-283e-7140-0564-96fec87a716e/mzaf_323641534759313549.std.aac.p.m4a",
+      "description": "In einer Villa am Zürichberg wohnt Alt-Nationalrat Dr. Stotz, umgeben von Porträts einer jungen Frau. Melody war einst seine Verlobte, doch kurz vor der Hochzeit – vor über 40 Jahren – ist sie verschwunden. Bis heute kommt Stotz nicht darüber hinweg. Davon erzählt er dem jungen Tom Elmer, der seinen Nachlass ordnen soll. Nach und nach stellt sich Tom die Frage, ob sein Chef wirklich ist, wer er vorgibt zu sein. Zusammen mit Stotz' Großnichte Laura beginnt er, Nachforschungen zu betreiben, die an ferne Orte führen – und in eine Vergangenheit, wo Wahrheit und Fiktion gefährlich nahe beieinanderliegen."
+    }
+  ]
+}

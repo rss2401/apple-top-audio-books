@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 14762691,
+      "collectionId": 1441233905,
+      "amgArtistId": 44253,
+      "artistName": "E.T.A. Hoffmann & Brian Sibley",
+      "collectionName": "The Nutcracker and the Mouse King",
+      "collectionCensoredName": "The Nutcracker and the Mouse King",
+      "artistViewUrl": "https://books.apple.com/fr/author/e-t-a-hoffmann/id14762691?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/the-nutcracker-and-the-mouse-king/id1441233905?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0b/d4/8f/0bd48f23-b8e8-c9cb-9191-f88a5fb5cdd5/9781785291609.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/0b/d4/8f/0bd48f23-b8e8-c9cb-9191-f88a5fb5cdd5/9781785291609.jpg/100x100bb.jpg",
+      "collectionPrice": 5.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2015-09-03T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/3c/de/4b/3cde4b5c-de51-904b-daa2-b39959597349/mzaf_785318202811291973.std.aac.p.m4a",
+      "description": "Tony Robinson stars in this BBC Radio 4 full-cast dramatisation of E.T.A. Hoffmann's renowned Christmas story, which inspired Tchaikovsky's ballet 'The Nutcracker'<br /><br />It is Christmas Eve, and young Mary and Fred are opening presents from their godfather, Drosselmeier the toymaker. Mary’s favourite gift is a nutcracker soldier, and she is disappointed when his jaw breaks on a particularly hard nut.<br /><br />She puts him away carefully, promising that Drosselmeier will mend him – and at that moment he seems to come alive. Surely she is just imagining things? But as the grandfather clock begins to chime midnight, all her toys spring to life! Led by the Nutcracker, they rush into battle with an army of mice who emerge from beneath the floorboards – including the seven-headed Mouse King…<br /><br />Hoffmann's classic children’s tale is adapted by Brian Sibley (who also dramatised 'The Lord of the Rings' and 'The Chronicles of Narnia' for radio). Starring Tony Robinson as the Nutcracker, Edward de Souza as Drosselmeier, Eric Allen as the Mouse King and Angela Shaftoe as Mary, it is sure to delight fans of Tchaikovsy's famous ballet - and anyone who loves the magic of a good fairy tale."
+    }
+  ]
+}

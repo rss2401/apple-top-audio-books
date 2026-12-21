@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 380752842,
+      "collectionId": 1495028508,
+      "artistName": "Frédéric Lenoir",
+      "collectionName": "La Consolation de l'ange",
+      "collectionCensoredName": "La Consolation de l'ange",
+      "artistViewUrl": "https://books.apple.com/fr/author/fr%C3%A9d%C3%A9ric-lenoir/id380752842?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-consolation-de-lange/id1495028508?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/0b/d2/99/0bd299b6-cb78-1abb-24af-4b590c22f93c/9791035401597.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/0b/d2/99/0bd299b6-cb78-1abb-24af-4b590c22f93c/9791035401597.jpg/100x100bb.jpg",
+      "collectionPrice": 15.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2020-02-12T08:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/ce/74/de/ce74de95-4485-2881-00de-2d825703175c/mzaf_15655657719470129098.std.aac.p.m4a",
+      "description": "Après une tentative de suicide, Hugo, 20 ans, est réanimé et placé dans la même&#xa0; chambre d’hôpital que Blanche, une vieille dame au crépuscule de son existence.<br />Entre ce jeune homme qui n’attend rien et cette femme qui mesure le prix de chaque instant, un dialogue se noue autour des grandes questions de la vie et de la mort, de Dieu, du destin et de la liberté, du bonheur, de l’amour… Ce qui aidera peut-être Hugo à trouver un sens à son existence. Surtout lorsque Blanche lui fera part de l’incroyable expérience qu’elle a vécue à l’âge de 17 ans, et qui a transformé sa vie."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 507343479,
+      "collectionId": 1780072437,
+      "artistName": "Omraam Mikhaël Aïvanhov",
+      "collectionName": "Le livre de la magie divine",
+      "collectionCensoredName": "Le livre de la magie divine",
+      "artistViewUrl": "https://books.apple.com/fr/author/omraam-mikha%C3%ABl-a%C3%AFvanhov/id507343479?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-livre-de-la-magie-divine/id1780072437?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/99/aa/a999aa63-787e-60be-0f09-f591176199f2/9781895978872.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/99/aa/a999aa63-787e-60be-0f09-f591176199f2/9781895978872.png/100x100bb.jpg",
+      "collectionPrice": 6.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "copyright": "© 2022 Prosveta inc.",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2024-11-16T08:00:00Z",
+      "primaryGenreName": "Santé et bien-être",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/e0/2f/95e02f9c-890b-b295-7291-86584a99390b/mzaf_16935412425507494132.std.aac.p.m4a",
+      "description": "«La véritable magie, la magie divine, consiste à utiliser toutes ses facultés, toutes ses connaissances pour la réalisation du Royaume de Dieu sur la terre. Très peu de mages sont arrivés à ce degré supérieur où l’on n’a même plus d’intérêt pour les pratiques magiques elles-mêmes, où l’on cesse de vouloir commander aux esprits pour satisfaire des ambitions personnelles, où l’unique idéal est de travailler dans la lumière et pour la lumière. Ceux qui y parviennent sont des théurges, leur travail est absolument désintéressé. Ce sont les véritables bienfaiteurs de l’humanité.» - Omraam Mikhaël Aïvanhov"
+    }
+  ]
+}

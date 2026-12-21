@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 468048326,
+      "collectionId": 1690170881,
+      "artistName": "Jean-Claude Mourlevat",
+      "collectionName": "Terrienne",
+      "collectionCensoredName": "Terrienne",
+      "artistViewUrl": "https://books.apple.com/fr/author/jean-claude-mourlevat/id468048326?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/terrienne/id1690170881?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/6b/71/c26b7180-0a5e-b25c-9904-cefa2d236f46/9782075172981.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/6b/71/c26b7180-0a5e-b25c-9904-cefa2d236f46/9782075172981.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2022 Editions Gallimard Jeunesse",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2022-05-27T07:00:00Z",
+      "primaryGenreName": "Jeunesse",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5a/15/7a/5a157a6c-4f81-984b-62da-abb969a0ef74/mzaf_17532327150967665055.std.aac.p.m4a",
+      "description": "Tout commence sur une route de campagne... Après avoir reçu un message de sa sœur, disparue depuis un an, Anne se lance à sa recherche et passe de l'autre côté. Elle se retrouve dans un monde parrallèle, un ailleurs dépourvu d'humanité, mais où elle rencontrera cependant des alliés inoubliables\n\nMathilde-Édith Mennetrier et Lorenzo Lefebvre portent avec une énergie réjouissante cette dystopie à couper le souffle, accompagnés par Jean-Claude Mourlevat en personne !\n\nCouverture : création, Studio Gallimard Jeunesse ; &#xa0;images Shutterstock, Chipmunk131 pour la silhouette, HappyRichStudio pour le décor."
+    }
+  ]
+}

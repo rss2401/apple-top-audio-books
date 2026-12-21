@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 482540741,
+      "collectionId": 1858856522,
+      "artistName": "Michel Pastoureau",
+      "collectionName": "Histoire d'une couleur - Coffret de trois titres",
+      "collectionCensoredName": "Histoire d'une couleur - Coffret de trois titres",
+      "artistViewUrl": "https://books.apple.com/fr/author/michel-pastoureau/id482540741?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/histoire-dune-couleur-coffret-de-trois-titres/id1858856522?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/71/95/8c719573-392a-9ce2-aa77-48b723160a86/9782387071033.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8c/71/95/8c719573-392a-9ce2-aa77-48b723160a86/9782387071033.jpg/100x100bb.jpg",
+      "collectionPrice": 27.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Cascades",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-12-17T08:00:00Z",
+      "primaryGenreName": "Histoire",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/39/53/3a3953c4-a6c2-7b08-aeee-51162dea6e05/mzaf_5702635781208054610.std.aac.p.m4a",
+      "description": "Laissez-vous conter l'histoire des couleurs de Michel Pastoureau<br /><br />Dans cette compilation, Michel Pastoureau retrace la longue histoire sociale, artistique et symbolique du&#xa0;noir, du vert et du rouge dans les sociétés européennes, de la Grèce antique jusqu’à nos jours.<br /><br />Noir :&#xa0;Couleur des ténèbres, de la mort et de l’enfer, le noir n’a pas toujours été une couleur négative. Au fil de sa longue histoire, il a aussi été associé à la fertilité, à la tempérance, à la dignité, à l’autorité. Et depuis quelques décennies, il incarne surtout l’élégance et la modernité.<br /><br />Vert:&#xa0;Aimez-vous le vert ? À cette question les réponses sont partagées. En Europe, une personne sur six environ a le vert pour couleur préférée ; mais il s’en trouve presque autant pour le détester. Couleur ambivalente, sinon ambiguë, il est symbole de vie, de sève, de chance et d’espérance d’un côté, associé au poison, au malheur, au Diable et à ses créatures de l’autre.<br /><br />Rouge :&#xa0;Le rouge est en Occident la première couleur que l’homme a maîtrisée, aussi bien en peinture qu’en teinture. C’est probablement pourquoi elle est longtemps restée la couleur « par excellence », la plus riche du point de vue matériel, social, artistique, onirique et symbolique."
+    }
+  ]
+}

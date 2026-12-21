@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 680533594,
+      "collectionId": 1757842102,
+      "artistName": "Yuval Noah Harari",
+      "collectionName": "Nexus",
+      "collectionCensoredName": "Nexus",
+      "artistViewUrl": "https://books.apple.com/fr/author/yuval-noah-harari/id680533594?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/nexus/id1757842102?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/99/ad/1b99ad96-6008-d25f-a9c8-ca1e2d8e07ff/9791035417116.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/99/ad/1b99ad96-6008-d25f-a9c8-ca1e2d8e07ff/9791035417116.jpg/100x100bb.jpg",
+      "collectionPrice": 21.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2024-09-26T07:00:00Z",
+      "primaryGenreName": "Histoire",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/ed/d8/5fedd87e-16e5-8c1d-f784-865a33f22e80/mzaf_13934754118253327444.std.aac.p.m4a",
+      "description": "Les histoires nous ont réunis.<br />Les livres ont diffusé nos idées et nos mythologies.<br />Internet nous a promis le savoir infini.<br />Les algorithmes ont découvert nos secrets – et nous ont divisés.<br />Quel monde nous promet l’IA ?&#xa0; <br />Depuis cent mille ans, nous, les Sapiens, avons acquis un gigantesque pouvoir. Mais malgré nos découvertes, inventions et conquêtes, nous sommes aujourd’hui confrontés à une crise existentielle inédite. Le monde est au bord de l’effondrement écologique. Les tensions politiques se multiplient. La désinformation abonde. Et nous entrons de plain-pied dans l’ère de l’IA, un réseau d’information qui sera bientôt capable de nous dominer.<br />&#xa0; <br />Avec ce nouvel ouvrage, Yuval Noah Harari, l’auteur du best-seller mondial Sapiens, revisite l’histoire de l’humanité pour comprendre comment les réseaux d’information ont fait et défait notre monde. Il aborde les choix cruciaux auxquels nous sommes – et serons – confrontés, au moment où l’IA révolutionne la médecine, la guerre, les démocraties, et menace notre existence même. Nexus est un livre capital pour comprendre comment, en faisant des choix éclairés, il nous est encore possible d’empêcher le pire."
+    }
+  ]
+}

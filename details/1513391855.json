@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2079982,
+      "collectionId": 1513391855,
+      "artistName": "Philip Roth",
+      "collectionName": "Pastorale américaine",
+      "collectionCensoredName": "Pastorale américaine",
+      "artistViewUrl": "https://books.apple.com/fr/author/philip-roth/id2079982?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/pastorale-am%C3%A9ricaine/id1513391855?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/47/02/57/4702574d-3fe1-4ef2-6736-d0492524c19d/9782072862274.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/47/02/57/4702574d-3fe1-4ef2-6736-d0492524c19d/9782072862274.jpg/100x100bb.jpg",
+      "collectionPrice": 18.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2020 Editions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2020-05-22T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/06/80/ee/0680eebb-5468-b988-428e-a857a427992e/mzaf_16347863778284731091.std.aac.p.m4a",
+      "description": "Après trente-six ans, Zuckerman l'écrivain retrouve Seymour Levov dit «le Suédois», l'athlète fétiche de son lycée de Newark. Toujours aussi splendide, Levov l'invincible, le généreux, l'idole des années de guerre, le petit-fils d'immigrés juifs devenu un Américain plus vrai que nature.\nLe Suédois a réussi sa vie, faisant prospérer la ganterie paternelle, épousant la très irlandaise Miss New Jersey 1949, régnant loin de la ville sur une vieille demeure de pierre encadrée d'érables centenaires : la pastorale américaine.\nMais la photo est incomplète, car, hors champ, il y a Merry, la fille rebelle. Et avec elle surgit dans cet enclos idyllique le spectre d'une autre Amérique, en pleine convulsion, celle des années soixante, de sainte Angela Davis, des rues de Newark à feu et à sang...\nPassant de l'imprécation au lyrisme, du détail au panorama sans jamais se départir d'un fond de dérision, ce roman de Philip Roth est une somme qui, dans son ambiguïté vertigineuse, restitue l'épaisseur de la vie et les cicatrices intimes de l'Histoire."
+    }
+  ]
+}

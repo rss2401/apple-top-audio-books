@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1600233539,
+      "collectionId": 1681650414,
+      "artistName": "赤松 中学",
+      "collectionName": "[14巻] 緋弾のアリア 14 招かれざる海霧: (KADOKAWA)",
+      "collectionCensoredName": "[14巻] 緋弾のアリア 14 招かれざる海霧: (KADOKAWA)",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E8%B5%A4%E6%9D%BE-%E4%B8%AD%E5%AD%A6/id1600233539?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/14%E5%B7%BB-%E7%B7%8B%E5%BC%BE%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%A2-14-%E6%8B%9B%E3%81%8B%E3%82%8C%E3%81%96%E3%82%8B%E6%B5%B7%E9%9C%A7-kadokawa/id1681650414?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/d6/3f/c4d63f82-7b10-eca9-df4e-074790e48332/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/d6/3f/c4d63f82-7b10-eca9-df4e-074790e48332/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 2852,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2023 KADOKAWA",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2023-04-21T07:00:00Z",
+      "primaryGenreName": "ライトノベル",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/2a/90/df/2a90dfdf-d08e-4c61-0f9a-b76d5bf8f930/mzaf_983090463127864009.std.aac.p.m4a",
+      "description": "修学旅行IIで香港を訪れていたキンジは、藍幇の戦士で武神・孫と遭遇する。そして、以前GIIIを一瞬で葬り去った如意棒【レーザービーム】がキンジたちを襲う。未曾有の大ピンチをキンジたちは乗り切ることができるのか――!? 大スケールアクション&amp;ラブコメディー第14弾!!"
+    }
+  ]
+}

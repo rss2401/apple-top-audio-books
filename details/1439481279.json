@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1414952033,
+      "collectionId": 1439481279,
+      "artistName": "David Schwartz",
+      "collectionName": "The Magic of Thinking Big (Unabridged)",
+      "collectionCensoredName": "The Magic of Thinking Big (Unabridged)",
+      "artistViewUrl": "https://books.apple.com/jp/author/david-schwartz/id1414952033?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/the-magic-of-thinking-big-unabridged/id1439481279?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/2e/a5/682ea5cd-c214-0555-f988-9037f37935c3/9781442390911.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/68/2e/a5/682ea5cd-c214-0555-f988-9037f37935c3/9781442390911.jpg/100x100bb.jpg",
+      "collectionPrice": 2648,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2015-10-06T07:00:00Z",
+      "primaryGenreName": "自己啓発",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/34/70/51/34705137-1a87-7d63-36d3-f2f75b839ec8/mzaf_4554914148496042552.std.aac.p.m4a",
+      "description": "<b>With more than six million copies sold worldwide, David Schwartz’s timeless guide and bestselling phenomenon, <i>The Magic of Thinking Big</i>, is now available for the first time as an unabridged audio edition.</b><br /><br />Millions of people around the world have improved their lives through the timeless advice David Schwartz offers in <i>The Magic of Thinking Big. </i>In this bestselling audiobook, Schwartz proves you don’t need innate talent to become successful, but you do need to understand the habit of thinking and behaving in ways that will get you there.<br /><br />Filled with easy-to-understand advice, this unabridged audio edition—perfect for gift giving—will put you on the road to changing the way you think, helping you work better, manage smarter, earn more money, achieve your goals, and most importantly, live a fuller happier life."
+    }
+  ]
+}

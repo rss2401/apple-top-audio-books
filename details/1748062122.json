@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1152553,
+      "collectionId": 1748062122,
+      "amgArtistId": 2494897,
+      "artistName": "Sarah Adams & Chloé Wilde - traducteur",
+      "collectionName": "The Cheat Sheet (French edition)",
+      "collectionCensoredName": "The Cheat Sheet (French edition)",
+      "artistViewUrl": "https://books.apple.com/fr/artist/sarah-adams/1152553?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/the-cheat-sheet-french-edition/id1748062122?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/d8/21/04d82147-eb1b-9929-0631-828ffe79dbe9/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/d8/21/04d82147-eb1b-9929-0631-828ffe79dbe9/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 17.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2024 Audible Studios",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2024-06-06T07:00:00Z",
+      "primaryGenreName": "Romance",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/d7/73/40d77316-ac44-7bd5-4e19-95c81fb6f95c/mzaf_11658679615300271773.std.aac.p.m4a",
+      "description": "Est-il jamais trop tard pour sortir de la friend zone&#xa0;? — Sérieux, tu ne vois pas le problème&#xa0;? Cette amitié n’a rien de normal&#xa0;! Et tu sais quoi&#xa0;? J’en ai marre d’essayer de rivaliser avec... ça&#xa0;! Il est grand temps que tu choisisses. Non, Kelsey, ne fais pas ça&#xa0;! — C’est elle ou moi. Bree Camden et Nathan Donelson, le nouveau quarterback vedette d’une célèbre équipe de football américain, sont inséparables depuis des années. Amis, juste amis... Vraiment ? Lorsqu’une soirée un peu trop arrosée les contraint à prétendre jusqu’au prochain Super Bowl qu’ils sont en couple, ils s’aventurent sur un terrain glissant."
+    }
+  ]
+}

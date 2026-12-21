@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2129151,
+      "collectionId": 415655177,
+      "artistName": "C. S. Lewis",
+      "collectionName": "Das Wunder von Narnia (Chroniken von Narnia 1)",
+      "collectionCensoredName": "Das Wunder von Narnia (Chroniken von Narnia 1)",
+      "artistViewUrl": "https://books.apple.com/de/author/c-s-lewis/id2129151?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/das-wunder-von-narnia-chroniken-von-narnia-1/id415655177?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/41/be/e7/41bee7eb-3e3b-0a48-98d8-01a43c3fa9e7/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music69/v4/41/be/e7/41bee7eb-3e3b-0a48-98d8-01a43c3fa9e7/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 5.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2005 Brendow Verlag",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2005-03-01T08:00:00Z",
+      "primaryGenreName": "Science-Fiction und Fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/f2/54/b4/f254b48b-8e6d-29a3-915b-612fb0818f71/mzaf_350766230832061623.std.aac.p.m4a",
+      "description": "Hätte es nicht den ganzen Sommer geregnet, hätten Polly und Digory ganz sicher nicht auf dem Dachboden gespielt. Dann hätten sie auch die verborgene Tür nicht entdeckt, die zu Onkel Andrews geheimem Arbeitszimmer führte. In diesem Zimmer hätten sie dann auch nicht das rote Tablett mit zwei gelben und zwei grünen Ringen gefunden. Und dann wäre diese Geschichte nie passiert. <br />\"Das Wunder von Narnia\" führt die Kinder in das geheimnisvolle Reich des Löwen Aslan, der es mit einem Lied erschaffen hat. Doch in der Gestalt der furchtbaren Königen Jadis schleicht sich bereits das Böse ein..."
+    }
+  ]
+}

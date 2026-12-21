@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 370937078,
+      "collectionId": 6771101434,
+      "artistName": "Götz Aly",
+      "collectionName": "Wie konnte das geschehen? Deutschland 1933 bis 1945",
+      "collectionCensoredName": "Wie konnte das geschehen? Deutschland 1933 bis 1945",
+      "artistViewUrl": "https://books.apple.com/de/author/g%C3%B6tz-aly/id370937078?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/wie-konnte-das-geschehen-deutschland-1933-bis-1945/id6771101434?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/03/be/3203be29-2620-3ce7-6c68-b0f2a8e6ae10/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/32/03/be/3203be29-2620-3ce7-6c68-b0f2a8e6ae10/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 34.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 3,
+      "copyright": "© 2026 Der Audio Verlag",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-05-20T07:00:00Z",
+      "primaryGenreName": "Geschichte",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/9e/3d/e19e3d21-08df-ca5c-7eb8-bce767d11b8e/mzaf_11357741674851591194.std.aac.p.m4a",
+      "description": "In einer schweren Krise wurde die NSDAP 1932 zur mit Abstand stärksten Partei gewählt. Bald konnte sie die Macht übernehmen und auf wachsende gesellschaftliche Zustimmung bauen. Hitler brauchte den Krieg – das Volk fürchtete sich davor. Dennoch terrorisierten schließlich 18 Millionen deutsche Soldaten Europa. Wie kam es dazu? Warum beteiligten sich Hunderttausende an beispiellosen Massenmorden? Tiefgründig analysiert Götz Aly die Herrschaftsmethoden, mit denen die NS-Machthaber Millionen Deutsche in gefügige Vollstrecker oder in vom Krieg abgestumpfte Mitmacher verwandelten."
+    }
+  ]
+}

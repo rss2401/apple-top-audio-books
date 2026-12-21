@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 281832452,
+      "collectionId": 912400877,
+      "artistName": "Andrzej Sapkowski",
+      "collectionName": "Der Schwalbenturm: The Witcher 4",
+      "collectionCensoredName": "Der Schwalbenturm: The Witcher 4",
+      "artistViewUrl": "https://books.apple.com/de/author/andrzej-sapkowski/id281832452?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/der-schwalbenturm-the-witcher-4/id912400877?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/a1/c5/43a1c545-323e-2f28-2a22-1b910624a106/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/a1/c5/43a1c545-323e-2f28-2a22-1b910624a106/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 22.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 3,
+      "copyright": "© 2014 Audible Studios",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2014-08-28T07:00:00Z",
+      "primaryGenreName": "Science-Fiction und Fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/cc/56/6ccc56c3-9f6e-093d-0721-81adfe76549b/mzaf_17761495870904515408.std.aac.p.m4a",
+      "description": "Hexer Geralt und seine Gefährten sind bei der Suche nach Ciri, der verschwundenen Prinzessin von Cintra, bisher erfolglos geblieben. Jetzt will die rivische Königin sie als Partisanenkämpfer in dem blutigen Krieg gegen Nilfgaard verpflichten. Doch sie setzen sich ab, um ihre unterbrochene Reise zu den Druiden wieder aufzunehmen. Bei einem Überfall gerät Geralts Wolfsmedaillon, das Insignium seines Hexertums, in fremde Hände.<br /><br />Ciri, die so hartnäckig Gesuchte, ist von dem gelehrten Einsiedler Vysogota aufgenommen worden. Ihr ganzes Sinnen und Trachten richtet sich jetzt auf den legendären Schwalbenturm, denn dies muss der Ort sein, von dem in der alten Prophezeiung die Rede ist. Allerdings ist der Schwalbenturm nur noch eine Ruine..."
+    }
+  ]
+}

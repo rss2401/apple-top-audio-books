@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2024797,
+      "collectionId": 1441902834,
+      "amgArtistId": 178415,
+      "artistName": "Stephen King",
+      "collectionName": "La Tour Sombre (Tome 1) - Le Pistolero",
+      "collectionCensoredName": "La Tour Sombre (Tome 1) - Le Pistolero",
+      "artistViewUrl": "https://books.apple.com/fr/author/stephen-king/id2024797?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-tour-sombre-tome-1-le-pistolero/id1441902834?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4e/9c/e5/4e9ce55d-9600-3635-a488-1e508d4566f8/9782072706769.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/4e/9c/e5/4e9ce55d-9600-3635-a488-1e508d4566f8/9782072706769.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2016 Editions Gallimard",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2017-06-22T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/40/bb/43/40bb43a7-3b67-59e8-5359-2262df50b65b/mzaf_7240872868037240848.std.aac.p.m4a",
+      "description": "'L’homme en noir fuyait à travers le désert, et le Pistolero le suivait...' Ce Pistolero, c’est Roland de Gilead, dernier justicier et aventurier d’un monde qui a 'changé' et dont il cherche à inverser la destruction programmée. Pour ce faire, il doit arracher au sorcier vêtu de noir les secrets qui le mèneront vers la Tour Sombre, à la croisée de tous les temps et de tous les lieux. Roland surmontera-t-il les pièges diaboliques de cette créature? A-t-il conscience que son destin est inscrit dans trois cartes d’un jeu de tarot bien particulier? Le Pistolero devra faire le pari de le découvrir et d’affronter la folie et la mort. Car il sait depuis le commencement que les voies de la Tour Sombre sont\nimpénétrables... \n\nJacques Frantz nous transporte dans l’un des romans les plus énigmatiques et déroutants de l’auteur. Palpitant."
+    }
+  ]
+}

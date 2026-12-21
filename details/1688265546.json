@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1600233539,
+      "collectionId": 1688265546,
+      "artistName": "赤松 中学",
+      "collectionName": "[15巻] 緋弾のアリア 15 力と銀氷: (KADOKAWA)",
+      "collectionCensoredName": "[15巻] 緋弾のアリア 15 力と銀氷: (KADOKAWA)",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E8%B5%A4%E6%9D%BE-%E4%B8%AD%E5%AD%A6/id1600233539?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/15%E5%B7%BB-%E7%B7%8B%E5%BC%BE%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%A2-15-%E5%8A%9B%E3%81%A8%E9%8A%80%E6%B0%B7-kadokawa/id1688265546?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/88/b9/a188b9e6-3592-2e8b-697d-da36f457106f/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a1/88/b9/a188b9e6-3592-2e8b-697d-da36f457106f/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 2852,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2023 KADOKAWA",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2023-05-26T07:00:00Z",
+      "primaryGenreName": "ライトノベル",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/07/f9/54/07f95479-bc0f-f41f-d406-e29b2bf5b1a1/mzaf_14725789292895396856.std.aac.p.m4a",
+      "description": "孫の如意棒をアリアとの共闘により攻略し、藍幇に勝ったキンジだったが、対戦の直後、ヨーロッパで猛威を振るっているカツェの急襲を受ける。ヴィクトリア湾に停泊していた石油タンカーがジャックされたのだ。キンジとアリアはこのピンチを乗り切り、香港の街を救うことができるのか――!?"
+    }
+  ]
+}

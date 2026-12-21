@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 64434751,
+      "collectionId": 1468344443,
+      "amgArtistId": 1227792,
+      "artistName": "Guy de Maupassant",
+      "collectionName": "Le Trou",
+      "collectionCensoredName": "Le Trou",
+      "artistViewUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-trou/id1468344443?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/90/f0/40/90f040f6-33b0-55cb-c218-ce119c2acd12/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/90/f0/40/90f040f6-33b0-55cb-c218-ce119c2acd12/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 0.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2025 Audiolude",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2025-06-16T07:00:00Z",
+      "primaryGenreName": "Classiques",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/b4/d1/d8/b4d1d88c-d518-4b6e-41b5-1e90f0c47656/mzaf_6569479674954894634.std.aac.p.m4a",
+      "description": "Un commerçant, Léopold Renard, se rend tous les dimanches avec sa femme à Poissy pour une journée de pêche. Il a déniché l'endroit idéal, un \"trou\". Mais, ce jour-là , tout ne se passe pas comme prévu...<br /><br />\"Donc, sûr de mon endroit, j'y revenais comme un propriétaire. À peine arrivé, le samedi, je montais dans&#xa0;Dalila, avec mon épouse. -&#xa0;Dalila&#xa0;c'est ma norvégienne, un bateau que j'ai fait construire chez Fournaise, quéque chose de léger et de sûr. - Je dis que nous montons dans&#xa0;Dalila, et nous allons amorcer. Pour amorcer, il n'y a que moi, et ils le savent bien, les camaraux. - Vous me demanderez avec quoi j'amorce&#xa0;? Je n'peux pas répondre. Ça ne touche point à l'accident&#xa0;; je ne peux pas répondre, c'est mon secret. - Ils sont plus de deux cents qui me&#xa0;l'ont demandé. On m'en a offert des petits verres, et des fritures, et des matelotes pour me faire causer&#xa0;!! Mais va voir s'ils viennent, les chevesnes. Ah&#xa0;! oui, on m'a tapé sur le ventre pour la connaître, ma recette... Il n'y a que ma femme qui la sait… et elle ne la dira pas plus que moi&#xa0;!... Pas vrai, Mélie&#xa0;?...\""
+    }
+  ]
+}

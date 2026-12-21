@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 79595314,
+      "collectionId": 1741784037,
+      "artistName": "J・K・ローリング",
+      "collectionName": "ハリー・ポッターと死の秘宝",
+      "collectionCensoredName": "ハリー・ポッターと死の秘宝",
+      "artistViewUrl": "https://books.apple.com/jp/author/j-k-%E3%83%AD%E3%83%BC%E3%83%AA%E3%83%B3%E3%82%B0/id79595314?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E3%83%8F%E3%83%AA%E3%83%BC-%E3%83%9D%E3%83%83%E3%82%BF%E3%83%BC%E3%81%A8%E6%AD%BB%E3%81%AE%E7%A7%98%E5%AE%9D/id1741784037?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/12/4f/52124ffd-398e-0963-72ff-562732f8d91a/9781781108581.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/12/4f/52124ffd-398e-0963-72ff-562732f8d91a/9781781108581.jpg/100x100bb.jpg",
+      "collectionPrice": 5704,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2019-04-05T07:00:00Z",
+      "primaryGenreName": "キッズ／ヤングアダルト",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f9/d6/d5/f9d6d563-45b9-708e-6114-257b0c5bb555/mzaf_8578467413879535662.std.aac.p.m4a",
+      "description": "ハリー・ポッターシリーズ最終巻。7巻におよぶ壮大な物語がここに完結。「一方が生きるかぎり、他方は生きられぬ」。逃れえぬ宿命に敢然と立ち向かうハリーの前に、真実が次々に明かされる。闇の帝王と、愛と信頼を失わぬハリーに「死の秘宝」はなにをもたらすか!<br /><br />テーマミュージック作曲者: ジェイムズ・ハニガン"
+    }
+  ]
+}

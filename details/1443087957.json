@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2087446,
+      "collectionId": 1443087957,
+      "artistName": "James Patterson",
+      "collectionName": "Merry Christmas, Alex Cross",
+      "collectionCensoredName": "Merry Christmas, Alex Cross",
+      "artistViewUrl": "https://books.apple.com/us/author/james-patterson/id2087446?uo=4",
+      "collectionViewUrl": "https://books.apple.com/us/audiobook/merry-christmas-alex-cross/id1443087957?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/08/75/8a087529-d403-bf8b-9ad4-b9c21ce24e28/9781611130287.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/08/75/8a087529-d403-bf8b-9ad4-b9c21ce24e28/9781611130287.jpg/100x100bb.jpg",
+      "collectionPrice": 4.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2012-11-12T08:00:00Z",
+      "primaryGenreName": "Mysteries & Thrillers",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/4c/55/524c55b5-80aa-a31b-f285-ed4b7706c640/mzaf_6747503015741981855.std.aac.p.m4a",
+      "description": "It's Christmas Eve and Detective Alex Cross has been called out to catch someone who's robbing his church's poor box. That mission behind him, Alex returns home to celebrate with Bree, Nana, and his children. The tree decorating is barely underway before his phone rings again--a horrific hostage situation is quickly spiraling out of control. Away from his own family on the most precious of days, Alex calls upon every ounce of his training, creativity, and daring to save another family. Alex risks everything--and he may not make it back alive on this most sacred of family days. Alex Cross is a hero for our time, and never more so than in this story of family, action, and the deepest moral choices. MERRY CHRISTMAS, ALEX CROSS will be a holiday classic for years to come."
+    }
+  ]
+}

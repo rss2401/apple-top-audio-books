@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1436734481,
+      "collectionId": 1818763092,
+      "amgArtistId": 520311,
+      "artistName": "Dan Brown",
+      "collectionName": "Illuminati (Ungekürzt)",
+      "collectionCensoredName": "Illuminati (Ungekürzt)",
+      "artistViewUrl": "https://books.apple.com/de/author/dan-brown/id1436734481?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/illuminati-ungek%C3%BCrzt/id1818763092?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/e6/61/e3e6618b-a1cc-5dea-ee5b-c74a9bda2da7/9783785741078_3000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/e6/61/e3e6618b-a1cc-5dea-ee5b-c74a9bda2da7/9783785741078_3000.jpg/100x100bb.jpg",
+      "collectionPrice": 11.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2009 by Lübbe Audio, Verlagsgruppe Lübbe GmbH Co. KG, Bergisch Gladbach",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2009-04-14T07:00:00Z",
+      "primaryGenreName": "Belletristik",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/0e/59/680e59f4-6fa2-f6a1-3a12-2893115406a8/mzaf_17059236138345572341.std.aac.p.m4a",
+      "description": "Ein Kernforscher wird in seinem Schweizer Labor ermordet aufgefunden. Auf seiner Brust finden sich merkwürdige Symbole eingraviert, Symbole, die nur der Harvardprofessor Robert Langdon zu entziffern vermag. Was er dabei entdeckt, erschreckt ihn zutiefst: Die Symbole gehören zu der legendären Geheimgesellschaft der Illuminati. Diese Gemeinschaft scheint wieder zum Leben erweckt zu sein, und sie verfolgt einen finsteren Plan, denn aus dem Labor des ermordeten Kernforschers wurde Antimaterie entwendet."
+    }
+  ]
+}

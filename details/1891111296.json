@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 2087446,
+      "collectionId": 1891111296,
+      "artistName": "James Patterson & Adam Hamdy",
+      "collectionName": "Private Monaco",
+      "collectionCensoredName": "Private Monaco",
+      "artistViewUrl": "https://books.apple.com/us/author/james-patterson/id2087446?uo=4",
+      "collectionViewUrl": "https://books.apple.com/us/audiobook/private-monaco/id1891111296?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/1b/a6/4d1ba6fa-43c4-8b34-7ba6-a62cb475889f/9781668660546.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/1b/a6/4d1ba6fa-43c4-8b34-7ba6-a62cb475889f/9781668660546.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "USA",
+      "currency": "USD",
+      "releaseDate": "2026-12-14T08:00:00Z",
+      "primaryGenreName": "Fiction",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/94/24/6e9424e6-09b6-0de1-2c30-99b7c97bd207/mzaf_9843122661750215018.std.aac.p.m4a",
+      "description": "<b>From the world's #1 bestselling author, the Private series travels to Monaco, where elite investigator Jack Morgan must risk big—or lose it all.</b><br /><br /><b>\"Breathtaking twists and turns.” —Anthony Horowitz, author of </b><i><b>Magpie Murders</b></i><br /><br />     Monte Carlo, Monaco, is home to high-end casinos, the most beautiful beaches on the French Riviera—and soon, a new Private office. PI Jack Morgan’s attempts to combine business and pleasure are immediately dashed. The woman he loves is abducted. Morgan receives a gun and a demand: To save one life he must take another. <br /><br />     Why is someone trying to blackmail Morgan into committing murder? And who is the real target? ?On the floor of the casino, Jack Morgan must gamble everything to prove his innocence."
+    }
+  ]
+}

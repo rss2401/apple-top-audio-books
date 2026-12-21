@@ -1,0 +1,28 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 129924788,
+      "collectionId": 1715276108,
+      "amgArtistId": 31655,
+      "artistName": "Ursula K. Le Guin",
+      "collectionName": "Le Dit d'Aka",
+      "collectionCensoredName": "Le Dit d'Aka",
+      "artistViewUrl": "https://books.apple.com/fr/author/ursula-k-le-guin/id129924788?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-dit-daka/id1715276108?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/50/73/62/507362d9-f186-7939-87cc-26867e1ba241/9791036621857.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/50/73/62/507362d9-f186-7939-87cc-26867e1ba241/9791036621857.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2023 Le Dit d'Aka..Titre original : THE TELLING..© Ursula K. Le Guin, 2000..℗ Lizzie, un département d'Univers Poche, Paris, 2023",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2023-11-02T07:00:00Z",
+      "primaryGenreName": "SF et fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/49/08/a1/4908a18d-08e0-ae8d-8836-138eaa522f84/mzaf_1721135276528042353.std.aac.p.m4a",
+      "description": "Sutty, une Terrienne, est envoyée par la confédération galactique sur une planète récemment contactée, Aka. Aka connaît un équilibre fragile. La découverte de l'existence d'une civilisation galactique, l'Ekumen, a tiré Aka de sa culture demeurée statique depuis des millénaires. Une société furieusement scientiste a entrepris de rattraper ce qu'elle tient pour son retard, et est allée jusqu'à éradiquer les anciens contes et livres, vecteurs de superstition selon ses dirigeants. Sutty elle-même vient de la Terre, un monde qui a connu une violente réaction fondamentaliste et antiscientifique dont il s'extrait à peine. Peut-être, pour cette raison, est-elle la mieux placée pour retrouver et sauver ce qui peut l'être de la vieille culture contenue dans le Dit d'Aka. Et réconcilier le passé et l'avenir.Le Dit d'Aka a obtenu le prix Locus du meilleur roman de science-fiction 2001."
+    }
+  ]
+}

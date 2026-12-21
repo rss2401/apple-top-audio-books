@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 373671268,
+      "collectionId": 1276732366,
+      "artistName": "Patrick Bauwen",
+      "collectionName": "Le jour du chien: Chris Kovac 1",
+      "collectionCensoredName": "Le jour du chien: Chris Kovac 1",
+      "artistViewUrl": "https://books.apple.com/fr/author/patrick-bauwen/id373671268?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/le-jour-du-chien-chris-kovac-1/id1276732366?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/ee/41/00ee41d4-eae5-06e6-c81d-5b93760b2e22/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/ee/41/00ee41d4-eae5-06e6-c81d-5b93760b2e22/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 17.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2017 Audible Studios",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2017-08-31T07:00:00Z",
+      "primaryGenreName": "Policier et suspense",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/23/4f/20/234f20fc-5e2e-462c-cdd4-a277e93a75c8/mzaf_5452571263967471354.std.aac.p.m4a",
+      "description": "Les ténèbres sont mon domaine. Le métro, ma cité des morts. La souffrance de mes victimes, mon plaisir. Je suis le Chien. Inquisiteur ou Guerrier Saint, comme vous voudrez. Dieu est avec moi. Djeen, je croyais l'avoir tuée. C'était il y a trois ans. Déchiquetée par les roues du métro. Et voilà qu'elle me menace... Je dois la retrouver avant que Kovak ne le fasse. Et ce jour-là signera l'apogée du mal. <br /><br />Sur les traces d'un tueur psychopathe, dans un Paris souterrain plus hallucinant que l'Enfer, le nouveau thriller de Patrick Bauwen, un des maîtres du genre depuis <i>L'Œil de Caine. </i><br /><br />&gt;&gt; Ce livre audio en version intégrale vous est proposé en exclusivité par Audible et est uniquement disponible en téléchargement."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 64434751,
+      "collectionId": 1727307123,
+      "amgArtistId": 1227792,
+      "artistName": "Guy de Maupassant",
+      "collectionName": "Mademoiselle Cocotte",
+      "collectionCensoredName": "Mademoiselle Cocotte",
+      "artistViewUrl": "https://books.apple.com/fr/author/guy-de-maupassant/id64434751?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/mademoiselle-cocotte/id1727307123?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/57/8d/37/578d3794-f769-1e45-b05f-7d27ac20e202/9791090054608.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/57/8d/37/578d3794-f769-1e45-b05f-7d27ac20e202/9791090054608.png/100x100bb.jpg",
+      "collectionPrice": 1.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2019-04-04T07:00:00Z",
+      "primaryGenreName": "Romans et littérature",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/b2/5e/b4/b25eb4fd-e1ce-cf27-c5ba-46f896693766/mzaf_8781195501879754677.std.aac.p.m4a",
+      "description": "\"Dans la banlieue de Paris vivait une famille de bourgeois riches. Ils habitaient une élégante villa au milieu d’un parc, au bord de la Seine. Le cocher était ce François, gars de campagne, un peu lourdaud, bon cœur, niais, facile à duper.   <br /><br />Comme il rentrait un soir chez ses maîtres, un chien se mit à le suivre. Il n’y prit point garde d’abord ; mais l’obstination de la bête à marcher sur ses talons le fit bientôt se retourner. Il regarda s’il connaissait ce chien. — Non, il ne l’avait jamais vu.   <br /><br />C’était une chienne d’une maigreur affreuse, avec de grandes mamelles pendantes. Elle trottinait derrière l’homme d’un air lamentable et affamé, la queue entre les pattes, les oreilles collées contre la tête, et s’arrêtait quand il s’arrêtait, repartant quand il repartait.\""
+    }
+  ]
+}

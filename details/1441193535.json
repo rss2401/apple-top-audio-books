@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 16594234,
+      "collectionId": 1441193535,
+      "amgArtistId": 27365,
+      "artistName": "Michael Palin",
+      "collectionName": "Erebus: The Story of a Ship",
+      "collectionCensoredName": "Erebus: The Story of a Ship",
+      "artistViewUrl": "https://books.apple.com/gb/author/michael-palin/id16594234?uo=4",
+      "collectionViewUrl": "https://books.apple.com/gb/audiobook/erebus-the-story-of-a-ship/id1441193535?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/30/91/4a/30914ae2-01ac-04bf-968b-11eb6bf4f469/9781473554269.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/30/91/4a/30914ae2-01ac-04bf-968b-11eb6bf4f469/9781473554269.jpg/100x100bb.jpg",
+      "collectionPrice": 7.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "GBR",
+      "currency": "GBP",
+      "releaseDate": "2018-09-20T07:00:00Z",
+      "primaryGenreName": "Travel & Adventure",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/1d/2f/69/1d2f6945-6404-d6b6-0679-57523d954405/mzaf_15155030563974573100.std.aac.p.m4a",
+      "description": "<b>Random House presents the audiobook edition of <i>Erebus</i>, written and read by Michael Palin. </b><br /><br /><b>N</b><b>_______________</b><br /><b>THE </b><i><b>SUNDAY TIMES</b></i><b> BESTSELLER</b><br /><br />In the early years of Queen Victoria's reign, HMS <i>Erebus </i>undertook two of the most ambitious naval expeditions of all time.<br /><br />On the first, she ventured further south than any human had ever been. On the second, she vanished with her 129-strong crew in the wastes of the Canadian Arctic, along with the HMS <i>Terror.</i><br /><br />Her fate remained a mystery for over 160 years.<br /><br />Then, in 2014, she was found.<br /><br />This is her story.<br /><b>_______________</b><br /><b>Now available: Michael Palin's <i>North Korea Journals</i></b><br /><b>_______________</b><br /><b>A BBC RADIO 4 BOOK OF THE WEEK</b><br /><br />'<b>Beyond terrific</b> . . . I didn't want it to end.' <b>Bill Bryson</b><br /><br />'Illuminated by flashes of gentle wit . . . It's <b>a fascinating story</b> that [Palin] brings full-bloodedly to life.' <b><i>Guardian</i></b><br /><br />'This is an <b>incredible </b>book . . . The <i>Erebus</i> story is the Arctic epic we've all been waiting for.' <b>Nicholas Crane</b><br /><br />'Thoroughly absorbs the reader. . . <b>Carefully researched and well-crafted</b>, it brings the story of a ship vividly to life.' <i><b>Sunday Times</b></i><br /><br />'<b>A great story</b> . . . Told in a very relaxed and sometimes - as you might expect - very funny Palin style.' <b>David Baddiel, <i>Daily Mail<br /></i></b><br />'<b>Magisterial </b>. . . Brings energy, wit and humanity to a story that has never ceased to tantalise people since the 1840s.' <i><b>The Times</b></i>"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 454934768,
+      "collectionId": 1447702789,
+      "artistName": "Daniel Priestley",
+      "collectionName": "Key Person of Influence",
+      "collectionCensoredName": "Key Person of Influence",
+      "artistViewUrl": "https://books.apple.com/jp/author/daniel-priestley/id454934768?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/key-person-of-influence/id1447702789?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6a/71/06/6a71068c-366d-e0b7-6d46-defaf29542bc/9781908807342_cover.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6a/71/06/6a71068c-366d-e0b7-6d46-defaf29542bc/9781908807342_cover.jpg/100x100bb.jpg",
+      "collectionPrice": 1884,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2016 Creative Content",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2016-05-29T07:00:00Z",
+      "primaryGenreName": "ビジネス",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/4b/b0/44/4bb04436-3ee2-ccd2-575d-e1409214b830/mzaf_11805983364466441537.std.aac.p.m4a",
+      "description": "Every industry revolves around KEY PEOPLE OF INFLUENCE<br />• Their names come up in conversation<br />• They attract opportunity<br />• They earn more money<br />Many people think it takes decades of hard work, academic qualifications and a generous measure of good luck to become a KEY PERSON OF INFLUENCE. This audio book shows that there is a strategy for fast-tracking your way to the inner circle of the industry you love.<br />Your ability to succeed depends on your ability to influence. Start now by listening to this book."
+    }
+  ]
+}

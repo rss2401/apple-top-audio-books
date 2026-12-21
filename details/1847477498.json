@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1239210724,
+      "collectionId": 1847477498,
+      "artistName": "Sylvester Stallone",
+      "collectionName": "Los escalones",
+      "collectionCensoredName": "Los escalones",
+      "artistViewUrl": "https://books.apple.com/jp/author/sylvester-stallone/id1239210724?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/los-escalones/id1847477498?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/2d/95/412d959f-a074-69d9-518a-ffcb51736bb2/9788401036996.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/41/2d/95/412d959f-a074-69d9-518a-ffcb51736bb2/9788401036996.jpg/100x100bb.jpg",
+      "collectionPrice": 2139,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 Penguin Random House Grupo Editorial, S.A.U.",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2026-10-08T07:00:00Z",
+      "primaryGenreName": "伝記／自叙伝",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/3b/8e/6d3b8edb-8e0c-f8f9-93f7-2d5e8da85c72/mzaf_12711205279172068174.std.aac.p.m4a",
+      "description": "Las descarnadas, inspiradoras y emocionantes memorias en las que Sylvester Stallone, icono del cine y legendario ganador de varios premios Oscar, narra su increíble camino al estrellato y la creación de Rocky, la mejor historia de superación jamás contada.\nEn los cincuenta años transcurridos desde que Sylvester Stallone subió corriendo los escalones del Museo de Arte de Filadelfia, él mismo y esos escalones se han convertido en símbolos de resiliencia y determinación, y han inspirado a millones de personas de todo el mundo para perseguir sus sueños. En Los escalones, Stallone relata cómo persiguió sus propios sueños. Culminando un proceso de reflexión de décadas, Sly cuenta sus orígenes -un nacimiento difícil, una infancia aún más difícil, años de problemas en el colegio por no ser comprendido- y explica cómo la historia real de una vida exitosa se construye afrontando, asumiendo y, en último término, superando nuestras dificultades. La clave está en la distancia que estamos dispuestos a recorrer y en los pasos que debemos dar para pasar de donde estamos a donde queremos llegar.\nEn una narración enmarcada entre su llegada a Nueva York en 1969 y el triunfo de Rocky en los Oscar de 1977, Sly teje un vívido y apasionante relato de lucha, subsistencia y, finalmente, éxito. Escribe sobre sus inicios y también sobre los años posteriores, así como sobre la persistencia, creatividad y resiliencia que lo llevaron no solamente a crear Rocky, sino a labrarse una carrera repleta de papeles icónicos. Los escalones constituye un testimonio de la extraordinaria vida de Stallone y una profunda meditación sobre la importancia de la fuerza de voluntad, la visión y el trabajo duro.\nLa crítica ha dicho...\n«Unas memorias sorprendentes de un tipo duro que se abre ahora en canal».\nEl País"
+    }
+  ]
+}

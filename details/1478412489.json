@@ -1,0 +1,26 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 294867534,
+      "collectionId": 1478412489,
+      "artistName": "Lafcadio Hearn & Paul Murray",
+      "collectionName": "Japanese Ghost Stories",
+      "collectionCensoredName": "Japanese Ghost Stories",
+      "artistViewUrl": "https://books.apple.com/jp/author/lafcadio-hearn/id294867534?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/japanese-ghost-stories/id1478412489?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d4/12/01/d41201b8-0c55-11df-e1d8-36af077f3983/9780241426050.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d4/12/01/d41201b8-0c55-11df-e1d8-36af077f3983/9780241426050.jpg/100x100bb.jpg",
+      "collectionPrice": 1273,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2019-09-26T07:00:00Z",
+      "primaryGenreName": "フィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f6/b3/9b/f6b39b1e-b930-d807-0a64-87318bb8d27c/mzaf_5365281112221807683.std.aac.p.m4a",
+      "description": "<b>Brought to you by Penguin.</b><br /><br /><b>This Penguin Classic is performed by Eleanor Matsuura, known for AMC's <i>The Walking Dead </i>and <i>Spooks</i>. This definitive recording includes an Introduction by Paul Murray.</b><br /><br />In this collection of classic ghost stories from Japan, beautiful princesses turn out to be frogs, paintings come alive, deadly spectral brides haunt the living and a samurai delivers the baby of a Shinto goddess with mystical help. Here are all the phantoms and ghouls of Japanese folklore: 'rokuro-kubi', whose heads separate from their bodies at night; 'jikininki', or flesh-eating goblins; and terrifying faceless 'mujina' who haunt lonely neighbourhoods. Lafcadio Hearn, a master storyteller, drew on traditional Japanese folklore, infused with memories of his own haunted childhood in Ireland, to create these chilling tales. They are today regarded in Japan as classics in their own right."
+    }
+  ]
+}

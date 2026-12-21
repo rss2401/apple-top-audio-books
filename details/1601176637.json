@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 1202075861,
+      "collectionId": 1601176637,
+      "artistName": "Claire Kingsley",
+      "collectionName": "Faking Ms. Right - Dating Desasters, Band 1 (Ungekürzt)",
+      "collectionCensoredName": "Faking Ms. Right - Dating Desasters, Band 1 (Ungekürzt)",
+      "artistViewUrl": "https://books.apple.com/de/author/claire-kingsley/id1202075861?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/faking-ms-right-dating-desasters-band-1-ungek%C3%BCrzt/id1601176637?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/32/55/9b/32559b1f-9568-b3b4-5052-917d75bdd4a9/9783961055692_3000.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/32/55/9b/32559b1f-9568-b3b4-5052-917d75bdd4a9/9783961055692_3000.jpg/100x100bb.jpg",
+      "collectionPrice": 9.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2021 Spotting Image GmbH",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2022-02-01T08:00:00Z",
+      "primaryGenreName": "Liebesromane",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/81/30/8b/81308bc4-5354-4b83-2e79-fa74a5937089/mzaf_8173447977135120830.std.aac.p.m4a",
+      "description": "Mein Liebesleben ist eine komplette Katastrophe. Ein schlimmes Date nach dem anderen und kein Traumprinz in Sicht. Dafür läuft es in meinem Job umso besser. Keine Assistentin hat es je so lange wie ich bei meinem Boss Shepherd Calloway ausgehalten. Er sieht gut aus und besitzt ein eigenes Firmenimperium, ist aber schrecklich übellaunig. Dann bringt ihn seine Ex-Freundin in Schwierigkeiten und Shepherd bittet mich um einen Gefallen: Ich soll ein paar Wochen bei ihm einziehen und seine neue Freundin spielen. Wir verbringen eh den ganzen Tag im Büro miteinander und er weiß, wie professionell ich bin.\nKlingt nach einem guten Plan und sein Vorschlag kommt mir gerade recht, denn auch ich möchte Shepherd um einen Gefallen bitten ..."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 81994863,
+      "collectionId": 1527234235,
+      "amgArtistId": 87928,
+      "artistName": "Anthony Horowitz",
+      "collectionName": "Moonflower Murders",
+      "collectionCensoredName": "Moonflower Murders",
+      "artistViewUrl": "https://books.apple.com/jp/author/anthony-horowitz/id81994863?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/moonflower-murders/id1527234235?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/ad/85/ecad85c3-8925-7983-0780-533d2d9f1bda/9781473574342.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/ad/85/ecad85c3-8925-7983-0780-533d2d9f1bda/9781473574342.jpg/100x100bb.jpg",
+      "collectionPrice": 1528,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2020-08-20T07:00:00Z",
+      "primaryGenreName": "ミステリー",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5c/44/9a/5c449ac0-d364-94ca-c355-7ab33b1003ae/mzaf_1976091485395386339.std.aac.p.m4a",
+      "description": "<b>Brought to you by Penguin</b><br /><br /><b>NOW A MAJOR BBC SERIES STARRING LESLEY MANVILLE. SEASON 3, <i>MARBLE HALL MURDERS,</i> COMING SOON....</b><br /><br />Featuring his famous literary Detective Atticus Pund and Susan Ryeland, hero of the worldwide best seller Magpie Murders, a brilliantly brain-teasing literary thriller by Anthony Horowitz. The follow-up to Magpie Murders.<br /><br />Retired publisher Susan Ryeland is living the good life. She is running a small hotel on a Greek island with her long-term boyfriend, Andreas. It should be everything she's always wanted - but is it? She's exhausted with the responsibilities of making everything work on an island where nothing ever does, and truth be told she's beginning to miss her old life in London.<br /><br />And then a couple - the Trehearnes - come to stay, and the story they tell about an unfortunate murder that took place on the same day and in the same hotel in which their daughter was married is such a strange and mysterious one that Susan finds herself increasingly fascinated by it. And when the Trehearnes tell her that their daughter is now missing, Susan knows that she must return to London and find out what really happened....<br /><br />©2020 Anthony Horowitz (P)2020 Penguin Audio"
+    }
+  ]
+}

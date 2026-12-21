@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 943258522,
+      "collectionId": 1621409094,
+      "artistName": "Karsten Dusse",
+      "collectionName": "Achtsam morden am Rande der Welt (3)",
+      "collectionCensoredName": "Achtsam morden am Rande der Welt (3)",
+      "artistViewUrl": "https://books.apple.com/de/author/karsten-dusse/id943258522?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/achtsam-morden-am-rande-der-welt-3/id1621409094?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/58/b1/30/58b130a4-fbe4-5822-980c-cfba17614cba/9783837155297.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/58/b1/30/58b130a4-fbe4-5822-980c-cfba17614cba/9783837155297.jpg/100x100bb.jpg",
+      "collectionPrice": 16.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2021 Random House Audio",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2021-04-26T07:00:00Z",
+      "primaryGenreName": "Belletristik",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/78/c2/1878c237-83df-d54f-7704-362f7a5dc709/mzaf_8641655548889200170.std.aac.p.m4a",
+      "description": "<b>Finde dich selbst. Bevor es ein anderer tut.</b><br /><br />Um der Midlifecrisis zu entgehen, begibt sich Björn Diemel auf Anraten seines Therapeuten auf Pilgerreise. Schnell stellt sich als Erkenntnis auf dem Jakobsweg heraus, dass Björns Leben die Mitte bereits längst überschritten haben könnte: Ein unbekannter Mitpilger versucht, ihn zu töten.<br />Während bei den scheiternden Anschlägen auf ihn ein Pilger nach dem anderen seinen Lebensweg verlässt, versucht Björn ganz achtsam, sich seiner Haut zu wehren. Seine Pilger-Fragen nach Leben, Tod und Erfüllung bekommen plötzlich eine sehr praxisnahe Relevanz.<br /><br />Ungekürzte Lesung mit Karsten Dusse<br />7h 26min"
+    }
+  ]
+}

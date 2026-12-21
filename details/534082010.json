@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 443890417,
+      "collectionId": 534082010,
+      "artistName": "Steven L. Peck",
+      "collectionName": "A Short Stay in Hell (Unabridged)",
+      "collectionCensoredName": "A Short Stay in Hell (Unabridged)",
+      "artistViewUrl": "https://books.apple.com/jp/author/steven-l-peck/id443890417?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/a-short-stay-in-hell-unabridged/id534082010?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/53/7c/4d537c40-0c45-0409-f32e-637f291c7a79/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/53/7c/4d537c40-0c45-0409-f32e-637f291c7a79/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 1273,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2012 Strange Violin Editions",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2012-05-28T07:00:00Z",
+      "primaryGenreName": "フィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/01/28/3c0128ce-968a-1144-f304-cc0a6d5294fe/mzaf_13311488580860681092.std.aac.p.m4a",
+      "description": "An ordinary family man, geologist, and Mormon, Soren Johansson has always believed he'll be reunited with his loved ones after death in an eternal hereafter. Then, he dies. Soren wakes to find himself cast by a God he has never heard of into a Hell whose dimensions he can barely grasp: a vast library he can only escape from by finding the book that contains the story of his life. <br /><br />In this haunting existential novella, author, philosopher, and ecologist Steven L. Peck explores a subversive vision of eternity, taking the reader on a journey through the afterlife of a world where everything everyone believed in turns out to be wrong."
+    }
+  ]
+}

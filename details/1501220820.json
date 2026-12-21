@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 296898111,
+      "collectionId": 1501220820,
+      "artistName": "Frank Herbert",
+      "collectionName": "Dune - Tome 3 : Les enfants de Dune",
+      "collectionCensoredName": "Dune - Tome 3 : Les enfants de Dune",
+      "artistViewUrl": "https://books.apple.com/fr/author/frank-herbert/id296898111?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/dune-tome-3-les-enfants-de-dune/id1501220820?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/7c/c4/e07cc4e5-e71c-d3f9-1c70-e4dcef081cf9/9791036604379.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e0/7c/c4/e07cc4e5-e71c-d3f9-1c70-e4dcef081cf9/9791036604379.jpg/100x100bb.jpg",
+      "collectionPrice": 26.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "2019 © Frank Herbert, 1976.© Éditions Robert Laffont, S.A., 1978 pour la traduction française.℗ Lizzie, un département d'Univers Poche, Paris, 2019",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2019-07-11T07:00:00Z",
+      "primaryGenreName": "SF et fantasy",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/d1/d5/b4/d1d5b424-c424-931f-1f45-5a6448e94407/mzaf_574083829691736255.std.aac.p.m4a",
+      "description": "La saga culte de Frank Herbert enfin en audio ! Sur Dune, la planète des sables, les prophéties s'accomplissent : le désert devient jardin. Mais les vers géants se font rares et l'Épice de prescience vient à manquer. Tout ce qui reste de l'épopée de Muad'Did, c'est un empire conquis, des guerriers déchus, des prêtres tentés par la théocratie. Et les jumeaux Leto et Ghanima, qui portent en eux les souvenirs d'innombrables générations dont, peut-être, ceux de l'antique Abomination, redoutée par les sœurs du Bene Gesserit et prête à revenir du passé génétique pour faire basculer l'univers dans le cauchemar. Les morts dominent les vivants. Leto devra affronter les uns et les autres en un combat sans merci dont l'enjeu est plus que la prescience, plus que la longévité : au moins la toute-puissance, et peut-être l'immortalité."
+    }
+  ]
+}

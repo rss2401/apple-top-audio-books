@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 581175101,
+      "collectionId": 1146360906,
+      "artistName": "吉川英治",
+      "collectionName": "三国志 03: 草奔の巻",
+      "collectionCensoredName": "三国志 03: 草奔の巻",
+      "artistViewUrl": "https://books.apple.com/jp/author/%E5%90%89%E5%B7%9D%E8%8B%B1%E6%B2%BB/id581175101?uo=4",
+      "collectionViewUrl": "https://books.apple.com/jp/audiobook/%E4%B8%89%E5%9B%BD%E5%BF%97-03-%E8%8D%89%E5%A5%94%E3%81%AE%E5%B7%BB/id1146360906?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/5a/9f/78/5a9f78bd-0f1b-cb6c-377a-a2a66a05783e/rm_image.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/5a/9f/78/5a9f78bd-0f1b-cb6c-377a-a2a66a05783e/rm_image.jpg/100x100bb.jpg",
+      "collectionPrice": 2546,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2015 Audible Studios",
+      "country": "JPN",
+      "currency": "JPY",
+      "releaseDate": "2015-11-13T08:00:00Z",
+      "primaryGenreName": "フィクション",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/7b/34/10/7b341075-f18f-9472-6621-a215470a4018/mzaf_4366326152970991501.std.aac.p.m4a",
+      "description": "董卓亡き後さらに苦境に陥った帝を助けた曹操は、丞相に。孫策は江東を平定し、小覇王と称される。淮南では、強大な勢力を誇る袁術が、帝王と自称する。草莽の人は、国家の危機に地位を求めずただ忠誠心によってのみうごく人は、いずこ―—吉川英治畢生の大作「三国志」第三巻『草莽の巻』(全3/10巻)"
+    }
+  ]
+}

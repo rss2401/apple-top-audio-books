@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 507343479,
+      "collectionId": 6824922502,
+      "artistName": "Omraam Mikhaël Aïvanhov",
+      "collectionName": "La lumière et les couleurs: Puissances créatrices",
+      "collectionCensoredName": "La lumière et les couleurs: Puissances créatrices",
+      "artistViewUrl": "https://books.apple.com/fr/author/omraam-mikha%C3%ABl-a%C3%AFvanhov/id507343479?uo=4",
+      "collectionViewUrl": "https://books.apple.com/fr/audiobook/la-lumi%C3%A8re-et-les-couleurs-puissances-cr%C3%A9atrices/id6824922502?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/e6/3f/97e63f87-a536-eb54-8b95-b3d42c78fe20/9781998602094.png/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/e6/3f/97e63f87-a536-eb54-8b95-b3d42c78fe20/9781998602094.png/100x100bb.jpg",
+      "collectionPrice": 12.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 2,
+      "copyright": "© 2021 Prosveta inc.",
+      "country": "FRA",
+      "currency": "EUR",
+      "releaseDate": "2026-10-20T07:00:00Z",
+      "primaryGenreName": "Santé et bien-être",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/04/02/040402e5-4b09-dc5d-7f1e-170a4c27a21e/mzaf_16243317711111836929.std.aac.p.m4a",
+      "description": "«La science de l’avenir sera celle de la lumière et des couleurs, car la lumière est la plus grande puissance qui existe; c’est grâce à elle que vivent les pierres, les plantes, les animaux, les hommes, et que les mondes tournent dans l’espace. Quant aux couleurs, il ne faut jamais oublier qu’elles sont des variations de la lumière. En nous appliquant à nous concentrer sur elles, nous arrivons à les rendre vivantes en nous: elles nous aident à manifester les vertus dont elles sont l’expression, elles nous soutiennent dans nos efforts. Car de même que les couleurs sont des variations de la lumière, les vertus sont des variations de la perfection divine qui les contient toutes.» - Omraam Mikhaël Aïvanhov"
+    }
+  ]
+}

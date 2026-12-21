@@ -1,0 +1,27 @@
+{
+  "resultCount": 1,
+  "results": [
+    {
+      "wrapperType": "audiobook",
+      "artistId": 6793910091,
+      "collectionId": 6793917780,
+      "artistName": "Ruth-Maria Thomas",
+      "collectionName": "Die zweitgrößte Liebe",
+      "collectionCensoredName": "Die zweitgrößte Liebe",
+      "artistViewUrl": "https://music.apple.com/de/artist/ruth-maria-thomas/6793910091?uo=4",
+      "collectionViewUrl": "https://books.apple.com/de/audiobook/die-zweitgr%C3%B6%C3%9Fte-liebe/id6793917780?uo=4",
+      "artworkUrl60": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/83/06/c083067c-8c10-fb73-11c8-cfa5e9ffe145/9783732488544.jpg/60x60bb.jpg",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c0/83/06/c083067c-8c10-fb73-11c8-cfa5e9ffe145/9783732488544.jpg/100x100bb.jpg",
+      "collectionPrice": 13.99,
+      "collectionExplicitness": "cleaned",
+      "trackCount": 1,
+      "copyright": "© 2026 Argon Verlag AVE GmbH",
+      "country": "DEU",
+      "currency": "EUR",
+      "releaseDate": "2026-07-30T07:00:00Z",
+      "primaryGenreName": "Belletristik",
+      "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/0e/2a/c50e2a92-ddc0-ec51-9355-383b1890d8d5/mzaf_3266940647523225822.std.aac.p.m4a",
+      "description": "Reicht die Liebe im Zweifel?\nMichelle ist Anfang dreißig, als ihr Leben im Osten des Landes auseinanderbricht. Sie lässt alles hinter sich und fängt von vorne an: Als Rezeptionistin eines Hotels trifft sie auf Luxus, westdeutschen Reichtum und – Henry. Einer, der ganz andere Startmöglichkeiten hatte als sie, dem es nie an irgendetwas gemangelt hat. Sie verlieben sich, allen Unterschieden zum Trotz. Es erscheint Michelle zum ersten Mal möglich, ein sorgloses Leben. Aber es wäre kein Buch von Ruth-Maria Thomas, wenn nicht alle schönen Gewissheiten irgendwann gehörig ins Wanken gerieten ...\nMit großer Sogkraft und berückender Leichtigkeit erzählt das Hörbuch von Aufstiegswünschen, Abstiegsängsten und von der Frage, was Freiheit und Sorglosigkeit für einen Preis haben."
+    }
+  ]
+}
